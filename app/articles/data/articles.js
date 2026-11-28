@@ -4,6 +4,144 @@
 
 export const articles = [
   {
+    slug: 'took-buyout-voluntary-separation-early-retirement-can-you-get-unemployment-2026',
+    title: 'Offered a Buyout or Early Retirement? Can You Still Get Unemployment If You Take It?',
+    description: 'Thinking about a buyout, voluntary separation or early retirement offer? Learn when states pay unemployment, when they deny, and what to check before you sign.',
+    author: 'BenefitsPath Editorial Team',
+    publishedAt: '2026-11-28',
+    updatedAt: '2026-11-28',
+    category: 'Unemployment Eligibility',
+    tags: ['buyout unemployment', 'voluntary separation unemployment', 'early retirement unemployment benefits', 'voluntary layoff option', 'severance incentive unemployment', 'quit vs layoff unemployment'],
+    readTime: '9 min read',
+    content: `
+**Maybe, but it depends heavily on your state and on why the offer was made.** Many states treat taking a buyout or early retirement as quitting, which usually means no benefits unless you had "good cause." But some states have a written exception for workers who accept a separation because of a lack of work, and others will look closely at whether your job was going away anyway.
+
+So the best time to think about unemployment is **before** you sign. This checklist walks you through what states look at, what to ask your employer, and what to do if you have already taken the offer and been denied.
+
+This is general information, not legal advice. Rules differ by state and change over time, so confirm the details with your state unemployment agency.
+
+## Why Is a Buyout Treated Differently From a Layoff?
+
+Unemployment is meant for people who lose work through no fault of their own. The U.S. Department of Labor explains that, in general, people must have "separated from work through no fault of their own" to qualify, and that states sort job separations into two groups: voluntary and involuntary (U.S. Department of Labor, Comparison of State Unemployment Insurance Laws, 2023).
+
+A layoff is involuntary. Your employer decided to end the job. A buyout is different because you had a choice. You could have stayed, at least for a while, and you chose to leave in exchange for money or retirement benefits. That choice is why many states start from the idea that you quit.
+
+But "you had a choice" is not the end of the story. States also ask what the real choice was. Staying in a job that is safe is very different from staying in a job that will be cut in six weeks no matter what you do.
+
+## Checklist: 7 Questions to Answer Before You Accept
+
+Work through these before the signing deadline. Write down the answers and keep copies of anything in writing.
+
+### 1. Is the company cutting jobs because there is not enough work?
+
+This is the single most important question. Ask whether the offer is part of a workforce reduction, a restructuring, a plant or office closing, or a budget cut. Get the answer in writing if you can, such as in the offer letter, an HR memo or an email.
+
+Why it matters: some state laws protect people who take a separation because of a lack of work. Ohio is a clear example. Ohio law says the quit disqualification does not apply to a "separation from employment pursuant to a labor-management contract or agreement, or pursuant to an established employer plan, program, or policy, which permits the employee, because of lack of work, to accept a separation from employment" (Ohio Revised Code 4141.29, current version effective 2025).
+
+In plain words, if you are in Ohio and your employer has a formal program that lets workers volunteer to leave because there is not enough work, taking that offer should not be treated like an ordinary quit. The state still checks every other eligibility rule.
+
+### 2. Would your own job actually be eliminated if you said no?
+
+In states without a special exception, this question often decides the case. California is a good example of how this works. The California Employment Development Department's guide says a person who takes early retirement "ordinarily leaves the most recent work without good cause in the absence of other factors" (California EDD, Benefit Determination Guide VQ 360).
+
+The same guide lists the "other factors" that can change the outcome, including:
+
+- Whether your job will be abolished, and the date it will be abolished
+- How much time there is between your retirement and that date
+- Whether your supervisor encouraged you to retire
+- Whether the employer offered you a transfer
+- Whether a leave of absence was available
+- Your age, health and wage at the time
+
+The guide also explains that a money incentive by itself is not good cause. The decision has to be driven by more than the payment, and a reasonable person who truly wanted to keep working would have made the same choice (California EDD, VQ 360).
+
+So ask your employer directly: "If I don't take this, is my position being eliminated? When?" A clear yes with a date is much stronger than "we can't promise anything."
+
+### 3. Is continued work actually available to you?
+
+California's guide describes a case where a worker chose a resignation payment instead of four weeks of guaranteed pay while looking for another position inside the company. The decision found he was "the moving party" because "work remained available to the claimant at his option at the time of leaving" (California EDD, VQ 360, discussing precedent decision P-B-456).
+
+The lesson: if you can keep working for a known period, many states expect you to keep working rather than choose immediate unemployment.
+
+### 4. Is this mandatory retirement, or is it optional?
+
+These are not the same. California's guide says a person who leaves "due to mandatory retirement provisions does so involuntarily," so the quit rules do not apply in that situation (California EDD, VQ 360). The U.S. Department of Labor notes that states differ here: some treat compulsory retirement as a voluntary separation and others treat it as involuntary (U.S. Department of Labor, 2023).
+
+If the offer is truly optional, expect your state to look at it more closely.
+
+### 5. Are you being asked to leave before a layoff date that was already announced?
+
+Sometimes a company announces layoffs for a future date, then offers people a chance to leave early. Timing matters. California's guide says that if you leave before your scheduled layoff date **without the employer's permission**, the separation is usually treated as a voluntary quit. But if the employer offers the option to leave early and you accept it, "normally the claimant would not become the moving party to the separation by accepting the option to leave immediately" (California EDD, Benefit Determination Guide VQ 135).
+
+If you have already been told your job is ending, do not just stop showing up early. Get written permission or a written early-release offer from your employer first.
+
+### 6. How will the buyout payment affect your weekly benefits?
+
+Even if you qualify, the money you receive can delay or reduce benefits in some states. The U.S. Department of Labor reports that many states treat dismissal payments, such as severance payments, separation allowances or termination allowances, as deductible income, and people receiving them may be considered not unemployed, or not totally unemployed, for the weeks those payments cover. Other states do not deduct these payments (U.S. Department of Labor, 2023).
+
+Retirement money is its own issue. Federal law requires every state to reduce benefits for certain pension payments that are paid out regularly and come from a base period employer. That rule applies to periodic payments, not lump sums, and it does not apply to money rolled over into another retirement account (U.S. Department of Labor, 2023).
+
+Ask HR whether the payment is a lump sum or paid over time, and whether any part of it is pay in lieu of notice. Then report it honestly when you file. You can get a rough idea of your weekly amount with the [BenefitsPath unemployment benefits calculator](/unemployment-benefits-calculator).
+
+### 7. Does the agreement say anything about unemployment?
+
+Read the separation agreement carefully. Some agreements say the employer "will not contest" an unemployment claim. That can help, but it does not bind the state. The agency makes its own decision based on the facts. Also check whether the agreement describes your separation as a "layoff," "reduction in force" or "voluntary resignation." The wording is not the final word, but it is evidence, and it is worth asking HR to describe it accurately.
+
+## What Do States Usually Decide? Three Common Situations
+
+Every case depends on its facts, but here is how these situations often play out.
+
+**Situation A: Your job was being cut, and the buyout was offered instead of a forced layoff.** This is the strongest case for benefits. In a state like Ohio, a formal lack-of-work program falls under a specific exception. In states like California, a definite job elimination date is one of the main factors that can support good cause.
+
+**Situation B: The company wanted fewer people, but your job was not targeted.** This is a closer call. If you could have kept working indefinitely, many states will treat the buyout as a quit. In California, the guide describes a precedent case where a worker whose own job was unaffected, and who could have continued working, was found to have quit without good cause by retiring for an annuity (California EDD, VQ 360, discussing P-B-97).
+
+**Situation C: You took early retirement mainly because the package was good.** This is the hardest case. California's guide says a money inducement alone does not create good cause, and most states that start from the quit rule will reach a similar result.
+
+## Already Took the Buyout and Got Denied? What to Do Now
+
+A denial is not the end. Many denials in this area happen because the agency did not have the full picture. Here is what to do:
+
+1. **Read the denial notice closely.** Find the reason and the appeal deadline. Deadlines are short in most states, so act right away.
+2. **File the appeal on time.** You can file even while you gather documents. Our guide on [how to appeal an unemployment denial](/how-to-appeal-unemployment-denial) walks through the process.
+3. **Gather proof that the job was going away.** Useful items include the offer letter, any company announcement about layoffs or restructuring, emails saying your position would be eliminated, and notes from meetings with dates and names.
+4. **Explain the real choice you faced.** At the hearing, describe in simple terms what would have happened if you said no. For example: "My department was closing on March 31. I was told my position would not continue."
+5. **Keep certifying every week** while your appeal is pending, if your state allows it. If you win, you may be paid for weeks you claimed.
+
+If your claim was denied and the stakes are high, it can help to talk with someone who handles these cases. BenefitsPath can help you [find an employment attorney](/legal-help) near you.
+
+## Frequently Asked Questions
+
+### Is a buyout the same as severance?
+
+Not exactly. Severance is usually paid when an employer ends your job. A buyout is usually offered to people who choose to leave. The payment may look similar, but the reason you left is what states focus on when deciding whether you qualify.
+
+### Can my employer promise me I will get unemployment?
+
+No. Your employer can agree not to fight your claim, but only the state agency decides whether you qualify. Be cautious about relying on verbal promises from HR.
+
+### I am in Ohio. Am I automatically approved if I take a buyout?
+
+No. Ohio's exception applies to a separation under a labor-management agreement or an established employer plan, program or policy that lets workers leave because of a lack of work. You still have to meet the other requirements, like having enough past wages and being able, available and looking for work. If you are denied, you can appeal and show the agency the program details.
+
+### Should I apply even if I think I won't qualify?
+
+In most cases, yes. Filing is free, and the agency, not you or your employer, makes the decision. Be honest about the buyout and how it came about. If you wait too long, you could lose weeks of benefits you might have received.
+
+### Does taking a buyout affect my health insurance?
+
+It can. Leaving a job usually ends employer coverage, but you may have options such as COBRA, the ACA Marketplace or Medicaid. Check the offer for any health coverage it includes, and compare costs before you sign.
+
+## Sources
+
+- Ohio Revised Code 4141.29, Eligibility and qualification for benefits: https://codes.ohio.gov/ohio-revised-code/section-4141.29
+- California Employment Development Department, Benefit Determination Guide, Voluntary Quit VQ 360 (retirement and severance incentives): https://edd.ca.gov/en/UIBDG/Voluntary_Quit_VQ_360
+- California Employment Development Department, Benefit Determination Guide, Voluntary Quit VQ 135: https://edd.ca.gov/en/UIBDG/Voluntary_Quit_VQ_135
+- U.S. Department of Labor, Comparison of State Unemployment Insurance Laws 2023, Chapter 5, Nonmonetary Eligibility: https://oui.doleta.gov/unemploy/pdf/uilawcompar/2023/nonmonetary.pdf
+
+*Unemployment rules change. Before you sign a buyout or file a claim, confirm the current rules with your state unemployment agency.*
+`,
+  },
+  {
     slug: 'employer-says-i-quit-but-i-was-fired-unemployment-dispute-2026',
     title: 'Your Employer Says You Quit, But You Were Fired: What to Do About Your Unemployment Claim',
     description: 'Employer told unemployment you quit when you were really let go? How states decide quit vs. fired, who has to prove it, and how to appeal a denial.',
