@@ -4,6 +4,173 @@
 
 export const articles = [
   {
+    slug: 'laid-off-what-happens-to-life-insurance-from-work-convert-or-port-2026',
+    title: 'Laid Off? What Happens to Your Life Insurance From Work, and How to Keep It',
+    description: 'Life insurance through your job usually ends when the job does. Learn how conversion and portability work, the 31-day deadline, and what to do before it passes.',
+    author: 'BenefitsPath Editorial Team',
+    publishedAt: '2026-11-29',
+    updatedAt: '2026-11-29',
+    category: 'Job Loss Finance',
+    tags: ['life insurance after job loss', 'group life insurance conversion', 'life insurance portability', '31-day conversion period', 'FEGLI conversion', 'benefits after layoff', 'money while unemployed'],
+    readTime: '8 min read',
+    content: `
+**Life insurance you get through work usually ends when your job ends, but you often have a short window to keep some of it.** Most group life policies let you turn your coverage into an individual policy without a medical exam, and the standard deadline in many state laws is **31 days** after your coverage ends. If you have people who depend on your income, look at your options this week, not next month.
+
+This guide explains what "conversion" and "portability" mean, what the law generally requires, and a simple step-by-step plan for the next 31 days.
+
+This is general information, not legal or financial advice. Your plan documents and your state's insurance laws control the details, so confirm your exact deadline with your plan or insurer.
+
+## Does Your Life Insurance Really End When You Lose Your Job?
+
+Usually, yes. Group life insurance is tied to being an eligible employee. When you are laid off, fired or quit, you stop being in the eligible group, and the coverage typically ends on your last day or at the end of that month.
+
+The good news is that you are not simply cut off. State laws based on a national model require most group life policies to include a **conversion right**: the right to buy an individual policy from the same insurer when your group coverage ends because your job ended.
+
+According to the National Association of Insurance Commissioners (NAIC) Group Life Insurance Standard Provisions Model Act (2005), if your coverage ends "because of termination of employment," you are entitled to an individual life policy "without evidence of insurability." In plain terms, the insurer cannot make you take a medical exam or turn you down because of your health.
+
+States write their own versions of this rule. For example, the Texas Insurance Code (Section 1131.110) says the individual policy "must be issued without evidence of insurability," and that you must apply and pay the first premium no later than the 31st day after your employment ends.
+
+## Doesn't COBRA Cover Life Insurance?
+
+No. This is a common mix-up after a layoff.
+
+The U.S. Department of Labor (2026) describes COBRA as a law that lets workers and their families "temporarily keep their health coverage." It is about health plans. Your life insurance runs on a separate set of rules, and the COBRA paperwork you get usually will not mention it.
+
+That means you may get a thick COBRA packet in the mail and still have nothing telling you that a separate life insurance deadline is running. Ask for it. (For your health coverage options, see our [COBRA guide](/articles/cobra-health-insurance-after-job-loss-2026-guide).)
+
+## What Is the Difference Between Conversion and Portability?
+
+You may see two options. They sound similar but work differently.
+
+### Conversion
+
+Conversion turns your group coverage into an **individual permanent policy**, usually whole life, from the same insurer.
+
+- **No medical exam or health questions are required to qualify.** The NAIC model act says the policy is issued without evidence of insurability.
+- **It is often expensive.** Under the NAIC model act, the premium is the insurer's "then customary rate" for your age and the type of policy. Permanent coverage bought at your current age often costs much more than you paid at work.
+- **Term insurance may not be an option.** The model act lets the group policy exclude term insurance, and Texas law says you can choose any policy the insurer normally sells except term life.
+- **The amount is capped.** You can usually convert up to the amount of coverage you lost, minus any new group coverage you become eligible for within 31 days.
+
+### Portability
+
+Portability, when your plan offers it, lets you keep **group term coverage** by paying the premiums yourself, often at group rates. It is a plan feature, not something every policy has. Portability can cost less than conversion, but it may have age limits, may require that you are in good health or actively at work on your last day, and the rates can change over time.
+
+### Which one is better?
+
+There is no single answer. Portability is often the cheaper way to keep the same amount of term coverage for a while. Conversion is the safety net for people who cannot qualify for a new policy because of their health. If you are healthy, it is also worth comparing a brand-new individual term policy from the open market.
+
+## How Long Do You Have to Decide?
+
+Short. The window is the most important thing to know.
+
+- **Many state laws use 31 days.** The NAIC model act requires that you apply and pay the first premium "within thirty-one (31) days after termination." Texas law uses the same 31-day deadline.
+- **Your plan may differ.** Some policies give more time, and the start date of the clock (your last day of work, or the day coverage ends) depends on your plan. Check your certificate of coverage.
+- **Late notice can extend the window in some states.** The NAIC model includes an optional provision for states: if you are not told about your conversion right at least 15 days before the deadline, you get extra time. That extra period ends 15 days after you get notice, but never more than 60 days after the original deadline. Not every state has adopted this, so do not count on it.
+
+### What if you die during the 31 days before you convert?
+
+Under the NAIC model act, if an insured person dies during the conversion window, the amount they could have converted "shall be payable as a claim under the group policy," even if they had not applied yet. Many state laws include a similar rule. This protects your family during the gap, but only for the length of that window.
+
+## What If You Were a Federal Employee?
+
+Federal workers covered by Federal Employees' Group Life Insurance (FEGLI) have their own rules. According to the U.S. Office of Personnel Management (OPM, 2026):
+
+- Your employing office "must give you a Notice of Conversion Privilege (SF 2819)."
+- The deadline to convert is **60 days after the terminating event, or 31 days after you receive notice from your agency, whichever is sooner.**
+- "No medical examination is required."
+- The conversion policy will be a cash-value type of policy. You cannot convert to term insurance.
+- Conversion is available when coverage ends involuntarily, not when you cancel it yourself.
+
+If you lost a federal job, see our guide to [unemployment for federal employees (UCFE)](/articles/unemployment-benefits-for-federal-employees-ucfe-rif-2026).
+
+## Your 31-Day Plan, Step by Step
+
+### Step 1: Find out exactly when your coverage ends (days 1 to 3)
+
+Ask HR or your benefits portal for the date your group life insurance ends. Ask for it in writing or by email so you have a record. Write that date on your calendar, then count forward to find your conversion deadline.
+
+### Step 2: Get the right documents (days 1 to 7)
+
+Ask HR, or call the insurer named on your benefits statement, for:
+
+- Your **certificate of coverage** (the booklet that explains your group life plan)
+- The **conversion application** and, if offered, the **portability application**
+- Premium quotes for each option, in writing
+
+Many employers also offer extra "supplemental" or "voluntary" life coverage that you paid for yourself. Ask about each policy separately, including any coverage on your spouse or children. The NAIC model act extends conversion rights to covered dependents in some situations too.
+
+### Step 3: Decide how much coverage you actually need (days 7 to 20)
+
+Think about who would struggle if your income stopped for good: a spouse, children, someone you help support. Also think about debts that would fall on your family, like a mortgage.
+
+If no one depends on your income, you may decide you do not need to keep this coverage right now. That is a reasonable choice. If people do depend on you, it is usually better to keep some coverage than none.
+
+### Step 4: Compare your options (days 7 to 25)
+
+Line up the monthly cost of:
+
+1. **Portability** (if offered)
+2. **Conversion** to an individual policy
+3. **A new individual term policy** on the open market, if you are in good health
+4. **Coverage through a new employer**, if you expect to start a job soon. The NAIC model act notes that new group coverage you become eligible for within 31 days can reduce the amount you are allowed to convert.
+
+Money is tight when you are between jobs. A smaller amount of coverage you can afford is better than a large policy you have to drop in three months.
+
+### Step 5: Apply and pay before the deadline (no later than day 31)
+
+Under the NAIC model act and laws like Texas's, you must both **apply and pay the first premium** within the window. Sending the form without the payment may not be enough.
+
+- Send it in a way you can track, or apply online if the insurer allows it.
+- Keep copies of the application, the payment receipt and any emails.
+- Call to confirm the insurer received it.
+
+### Step 6: Budget for the premium
+
+Add the new premium to your monthly budget alongside rent, food and health coverage. If you are applying for unemployment, our free [unemployment benefits calculator](/unemployment-benefits-calculator) can give you a rough idea of your weekly benefit so you can plan. It is an estimate; your state agency makes the final decision.
+
+## What If You Lost Your Job Because of an Illness or Disability?
+
+If you stopped working because you are sick or disabled, ask the insurer two specific questions before you convert:
+
+1. **Does the plan have a "waiver of premium" or disability provision?** Some group policies keep coverage in force without premiums if you become totally disabled.
+2. **Can you continue coverage during disability?** The NAIC model act says that where active employment is a condition of coverage, the policy must let a totally disabled person keep coverage by paying premiums for six months from the start of the disability, with some limits.
+
+These options can be worth far more than a conversion policy, so ask before the 31 days run out.
+
+## Frequently Asked Questions
+
+### Do I need a medical exam to convert my work life insurance?
+
+Generally, no. Under the NAIC model act and state laws such as Texas's, a conversion policy is issued without proof of good health. You may be offered optional health questions that could lower your price, as OPM describes for FEGLI.
+
+### My employer never told me about converting. Is it too late?
+
+Not always. Some states give extra time if you were not notified, based on the NAIC model's notice rule (up to 60 extra days in that model). Call the insurer right away, explain when you found out, and ask in writing what your deadline is.
+
+### Can my employer keep paying for my life insurance after a layoff?
+
+Some employers continue benefits for a period as part of a severance package. If you are negotiating severance, it is fair to ask. Our guide on [negotiating a severance package](/articles/how-to-negotiate-severance-package-after-layoff-2026-guide) covers what to ask for.
+
+### Does keeping my life insurance affect my unemployment benefits?
+
+No. Paying for a life insurance policy does not change your eligibility for unemployment. Your unemployment claim depends on your work history and why your job ended. If your claim is denied, BenefitsPath can help you understand the [appeal process](/how-to-appeal-unemployment-denial) or connect you with an employment attorney.
+
+### Is AD&D (accidental death) coverage included when I convert?
+
+Usually not. The NAIC model act describes the conversion policy as an individual life policy "without disability or other supplementary benefits." Ask the insurer what, if anything, can be kept.
+
+*Insurance laws and plan terms vary. Always confirm your deadline and options with your plan administrator, your insurer or your state's department of insurance.*
+
+## Sources
+
+- National Association of Insurance Commissioners, Group Life Insurance Definition and Group Life Insurance Standard Provisions Model Act (2005): https://content.naic.org/sites/default/files/model-law-565.pdf
+- Texas Insurance Code, Section 1131.110, Right to Individual Policy on Termination of Employment or Membership: https://texas.public.law/statutes/tex._ins._code_section_1131.110
+- U.S. Department of Labor, Employee Benefits Security Administration, COBRA: https://www.dol.gov/agencies/ebsa/laws-and-regulations/laws/cobra
+- U.S. Office of Personnel Management, "What is a conversion policy? Who is eligible to convert their FEGLI life insurance benefit?": https://opm.gov/frequently-asked-questions/insure-faq/life/what-is-a-conversion-policy-who-is-eligible-to-convert-their-fegli-life-insurance-benefit
+- U.S. Office of Personnel Management, "How will I know if I am eligible to convert my FEGLI life insurance to a private individual policy?": https://opm.gov/frequently-asked-questions/insure-faq/life/how-will-i-know-if-i-am-eligible-to-convert-my-fegli-life-insurance-to-a-private-individual-policy
+`,
+  },
+  {
     slug: 'took-buyout-voluntary-separation-early-retirement-can-you-get-unemployment-2026',
     title: 'Offered a Buyout or Early Retirement? Can You Still Get Unemployment If You Take It?',
     description: 'Thinking about a buyout, voluntary separation or early retirement offer? Learn when states pay unemployment, when they deny, and what to check before you sign.',
