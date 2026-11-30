@@ -4,6 +4,169 @@
 
 export const articles = [
   {
+    slug: 'dol-proposed-rule-five-work-search-activities-per-week-unemployment-2026',
+    title: 'Will You Have to Do 5 Job Searches a Week? The Labor Department\'s Unemployment Proposal Explained',
+    description: 'The Labor Department proposed requiring 5 work search activities a week for unemployment. Here is what would change, who is exempt, and what to do now.',
+    author: 'BenefitsPath Editorial Team',
+    publishedAt: '2026-11-30',
+    updatedAt: '2026-11-30',
+    category: 'Unemployment News',
+    tags: ['unemployment work search requirements', 'five work searches per week', 'Department of Labor proposed rule', 'unemployment rule change 2027', 'work search exemptions', 'unemployment news'],
+    readTime: '8 min read',
+    content: `
+**No, you do not have to do five job searches a week yet because of this federal proposal. It is not final.** On November 10, 2026, the U.S. Department of Labor published a proposed rule that would require people on unemployment to complete and report at least **five qualifying work search activities every week** in every state. Until a final rule is issued and your state changes its own rules, keep following your state's current work search requirement exactly as it is written today.
+
+This Q&A explains what the proposal would change, who would be exempt, when it could take effect, and what you can do now to protect your benefits.
+
+This is general information, not legal advice. Work search rules are set by each state and can change, so always confirm your current requirement with your state unemployment agency.
+
+## What Did the Department of Labor Propose?
+
+According to the Federal Register notice published by the Department of Labor's Employment and Training Administration (2026), the proposed rule would require states to make people claiming unemployment:
+
+- Complete **at least five qualifying work search activities** each week they claim benefits, or meet a state points-based system worth the same as five activities
+- **Report those activities as part of their weekly certification, before payment is issued**
+- Get credit for more than just employer contacts, since state law could no longer limit work search to contacting employers
+
+The notice says the goal is to reduce differences between states in how they require people to look for work. Labor Secretary Keith Sonderling said the rule "helps job seekers find work faster and ensures efficient use of taxpayer resources," as reported by SHRM (2026).
+
+The official name is "Unemployment Insurance Program National Minimum Weekly Work Search Requirements," docket number ETA-2026-0100.
+
+## Is This Already in Effect?
+
+No. This is a **proposed rule**, which means it is a draft. The Federal Register notice (2026) says the public can submit comments **on or before January 11, 2027**. After that, the Department of Labor reviews the comments and decides whether to issue a final rule, change it, or drop it.
+
+Even if a final rule comes out, the notice proposes giving states **one year from the effective date of the final rule** to comply, because many states would need their legislatures to change state law first.
+
+So for now, nothing about your weekly claim changes because of this proposal. Your state's current rules still apply.
+
+## How Many Work Searches Do States Require Now?
+
+It varies a lot. Federal law already says people on unemployment must be "actively seeking work," but each state decides what that means.
+
+According to CNBC (2026), only **four states** currently require at least five work searches per week, based on figures from Michele Evermore of the National Employment Law Project. SHRM (2026) reports that most states require two or three.
+
+The Federal Register notice (2026) also says state rules range from set numbers to more flexible standards, and in some states the number depends on your local job market or your situation.
+
+Not sure what your state requires? Our guide to [unemployment work search requirements](/articles/unemployment-work-search-requirements-2026) explains how these rules work and how to stay eligible.
+
+## What Would Count as a "Work Search Activity"?
+
+The proposal says states would **have to** give you credit for these activities, according to the Federal Register notice (2026):
+
+- **Employer contacts**, including submitting a job application, doing a job interview, or taking a skills, aptitude or competency test for a specific employer
+- **Registering with and staying in contact with placement agencies** to look for work
+- **Contacting your union** for a job referral
+
+States could also choose to count other activities. The proposal lists examples such as:
+
+- Attending job fairs or hiring events
+- Using career center or employment services
+- Attending workshops, training or skill-building events
+- Taking professional assessments or certification exams
+- Other activities the state decides are reasonably likely to lead to a job
+
+You could also repeat the same type of activity. The notice gives the example of someone who makes five separate employer contacts in one week, or someone who does two interviews, attends a job fair, takes an assessment and submits an application.
+
+### What is a points-based system?
+
+Some states could choose a points system instead of a simple count. Under the proposal, activities could be worth different numbers of points, but you would still need the equivalent of **five points** a week. SHRM (2026) reports that activities could be assigned one to three points each.
+
+## Who Would Be Exempt From the Five-Activity Rule?
+
+The proposal lists several situations where you would be treated as meeting the work search requirement. According to the Federal Register notice (2026), these include people who are:
+
+- In **state-approved training**
+- In a **Self-Employment Assistance** program
+- On a **Short-Time Compensation** (work-sharing) plan
+- In a **Registered Apprenticeship** program
+- Union members in good standing whose union uses a **hiring hall**, if they follow the union's rules for contacting it
+
+States could also choose to excuse a week when:
+
+- You have a **definite return-to-work date** with your old employer within 8 weeks of being separated
+- You are a **federal employee out of work because of a government shutdown** (a lapse in appropriations) and expected to return
+- You filed your first claim **less than 72 hours before the end of the week**
+- **Jury duty** kept you from doing your work searches
+- You were **hospitalized for an emergency or life-threatening condition** and it kept you from doing your searches
+
+The notice also lets states adjust work search rules after a **federally declared major disaster**, if state law allows it.
+
+## Would I Still Get a Warning If I Miss a Week?
+
+Probably not. This is one of the biggest changes in the proposal. Some states now give people a warning the first time they fall short on work searches. The Federal Register notice (2026) says states would have to **stop giving formal or informal warnings** and instead find a person ineligible for any week they do not meet the requirement.
+
+In plain terms: under the proposal, missing your work searches could cost you that week's payment, even the first time.
+
+## What Are Critics Saying?
+
+Not everyone supports the plan. Michele Evermore of the National Employment Law Project told CNBC (2026) that the five-activity baseline is higher than most states require and could make it harder for many people to qualify. She also said states would likely face costs updating forms and technology, and many would need to rewrite their laws.
+
+Evermore told SHRM (2026) that the rule could be especially hard on people in rural areas "where work options run out pretty quick."
+
+The Department of Labor says it "strongly encourages" states to allow a wide variety of activities so people have more ways to meet the requirement.
+
+## Can I Comment on the Proposed Rule?
+
+Yes. Anyone can. According to the Federal Register notice (2026), you can submit a comment at regulations.gov by searching for docket number **ETA-2026-0100**, opening the proposed rule, and choosing "Comment." The deadline is **January 11, 2027**.
+
+A few tips if you choose to comment:
+
+- Describe your real situation, such as how many jobs in your field are posted near you each week
+- Be specific about what would be easy or hard for you
+- Do not include private details like your Social Security number or claim number, since comments are posted publicly
+
+## What Should I Do Right Now?
+
+Here is a simple checklist to protect your benefits today, no matter what happens with the federal proposal:
+
+1. **Find your state's current rule.** Check your state agency's website or claimant handbook for the exact number of weekly activities and what counts.
+2. **Keep a work search log every week.** Write down the date, employer or activity, how you made contact, the job title, and the result.
+3. **Save proof.** Screenshot application confirmations and keep emails from employers and job fairs.
+4. **Spread activities across the week.** Some states require contacts on different days.
+5. **Answer certification questions honestly.** If you did not meet the requirement, say so. A false answer can lead to an overpayment and penalties.
+6. **Watch for messages from your state.** If your state changes its rules, it should notify you. Read every letter and portal message.
+
+## What If I Was Denied for Not Doing Enough Work Searches?
+
+If your state denied a week or your whole claim for not meeting work search requirements, you usually have the right to appeal, and the deadline can be short. Your work search log and saved proof are often your best evidence.
+
+Our guide on [how to appeal an unemployment denial](/how-to-appeal-unemployment-denial) walks you through the steps. If you want help, you can also find an employment attorney through BenefitsPath on our [legal help page](/legal-help).
+
+## Frequently Asked Questions
+
+### Do I have to do five work searches a week starting now?
+
+Not because of the federal proposal. It is not final. Follow your state's current requirement, which could already be five in some states.
+
+### When could the five-activity rule start?
+
+There is no date yet. Comments are due January 11, 2027. If a final rule is issued, the proposal would give states one year from its effective date to comply.
+
+### Will applying to jobs online count?
+
+Under the proposal, submitting a job application to a specific employer would be a required qualifying activity, so it should count. How you report it depends on your state.
+
+### I am on temporary layoff with a recall date. Would I have to search?
+
+The proposal would let states excuse people with a definite return-to-work date with their old employer within 8 weeks of separation. Check your state's current rules for temporary layoffs.
+
+### Does this affect my weekly benefit amount?
+
+No. The proposal is about work search requirements, not how much you are paid. You can estimate your weekly amount with our [unemployment benefits calculator](/unemployment-benefits-calculator).
+
+*Rules change. Confirm all details with your state unemployment agency before relying on them.*
+
+## Sources
+
+- U.S. Department of Labor, Employment and Training Administration, "Unemployment Insurance Program National Minimum Weekly Work Search Requirements," Federal Register, Vol. 91, No. 216 (November 10, 2026): https://www.federalregister.gov/documents/2026/11/10/2026-22903/unemployment-insurance-program-national-minimum-weekly-work-search-requirements
+- Federal Register notice PDF via GovInfo: https://www.govinfo.gov/content/pkg/FR-2026-11-10/pdf/2026-22903.pdf
+- Regulations.gov docket ETA-2026-0100: https://www.regulations.gov/docket/ETA-2026-0100
+- CNBC, "Labor Department proposes 5-work-search rule for unemployment benefits" (November 9, 2026): https://www.cnbc.com/2026/11/09/trump-unemployment-work-search-rule.html
+- SHRM, "DOL Proposes New Job Search Standard for Unemployment Benefits" (November 16, 2026): https://www.shrm.org/topics-tools/news/dol-proposes-five-weekly-job-searches-for-unemployment-benefits
+`,
+  },
+  {
     slug: 'laid-off-what-happens-to-life-insurance-from-work-convert-or-port-2026',
     title: 'Laid Off? What Happens to Your Life Insurance From Work, and How to Keep It',
     description: 'Life insurance through your job usually ends when the job does. Learn how conversion and portability work, the 31-day deadline, and what to do before it passes.',
