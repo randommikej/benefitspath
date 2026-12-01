@@ -4,6 +4,216 @@
 
 export const articles = [
   {
+    slug: 'how-to-file-unemployment-wisconsin-2026-guide',
+    title: 'Filing for Unemployment in Wisconsin? 9 Mistakes That Can Delay or Cost You Benefits (2026)',
+    description: 'Filing for unemployment in Wisconsin? Avoid 9 common mistakes with deadlines, work searches, Job Center registration and reporting pay that delay benefits.',
+    author: 'BenefitsPath Editorial Team',
+    publishedAt: '2026-12-01',
+    updatedAt: '2026-12-01',
+    category: 'State Guides',
+    tags: ['Wisconsin unemployment', 'how to file unemployment Wisconsin', 'Wisconsin DWD', 'Wisconsin weekly claim', 'Wisconsin work search', 'Job Center of Wisconsin', 'unemployment mistakes'],
+    readTime: '9 min read',
+    content: `
+**To file for unemployment in Wisconsin, apply online at my.unemployment.wisconsin.gov within 7 days of the end of the first week you want paid, register with the Job Center of Wisconsin within 14 days, and then file a weekly claim and do at least four work search actions every week.** Most delays come from small mistakes, like waiting too long to apply or reporting pay the wrong way. Wisconsin's maximum weekly benefit is $370, according to the Wisconsin Department of Workforce Development (DWD, 2026).
+
+Below are nine common mistakes that slow down or reduce Wisconsin claims, and how to avoid each one.
+
+This is general information, not legal advice. Rules and amounts can change, so confirm details with Wisconsin DWD before you rely on them.
+
+## Who Can File for Unemployment in Wisconsin?
+
+According to the DWD Claimant Handbook (2026), you can apply if you are out of work and worked for an employer covered by unemployment insurance (UI) in the last 18 months. You can also apply if your weekly earnings were cut, or if you expect to be laid off within the next 13 weeks.
+
+To keep getting paid, DWD says you must be able to work, available for work, legally allowed to work in the U.S., and actively looking for a job. DWD also looks at why you left your last job.
+
+## Mistake 1: Waiting Too Long to Apply
+
+**Why it matters:** Wisconsin does not pay for weeks you did not claim in time.
+
+The DWD Claimant Handbook (2026) says you must file your initial claim **within 7 days of the end of the calendar week** you want a payment for. For example, if you lost your job on a Monday, you can file that day, any day that week, or during the following week. DWD warns that if you wait, "you could lose benefits."
+
+**What to do instead:** Apply the week you lose your job, even if you are not sure you qualify.
+
+### How do I apply?
+
+According to DWD (2026), the steps are:
+
+1. Go to my.unemployment.wisconsin.gov.
+2. Read and accept the terms and conditions.
+3. Create a username and password. You may need to verify your identity first.
+4. Log on to the Claimant Portal.
+5. Complete your initial claim application.
+
+If you cannot apply online, call the Wisconsin Unemployment Help Center at (414) 435-7069 or toll-free at (844) 910-3661.
+
+## Mistake 2: Starting the Application Without Your Information Ready
+
+**Why it matters:** Wrong or missing details can trigger reviews that hold up payment.
+
+DWD (2026) says to have these ready:
+
+- Your Social Security number and current address
+- A valid email address or mobile phone number
+- Your Wisconsin driver license or ID number, if you have one
+- Work history for the last 18 months: each employer's name, address with zip code, phone number, your first and last day, and why you left
+- Bank routing and account numbers, if you want direct deposit
+- If they apply to you: your union local number, military DD-214, federal SF-50 or SF-8, or immigration document details
+
+**What to do instead:** Gather everything first and answer every question fully and honestly. DWD may check your answers with your employers.
+
+## Mistake 3: Forgetting to Register With the Job Center of Wisconsin
+
+The DWD Claimant Handbook (2026) says you must register with the Job Center of Wisconsin **within 14 days** of completing your initial claim. If you miss that deadline, you may be denied benefits for the weeks before you registered.
+
+**What to do instead:** Register the same day you file and save the confirmation email. It also counts as a work search action.
+
+## Mistake 4: Missing a Weekly Claim
+
+**Why it matters:** Filing your first claim does not get you paid on its own. You must ask for each week.
+
+According to DWD (2026), you must submit each weekly claim by **3:00 p.m. on the Saturday that is 14 days after the end of the week** you are claiming. The first day you can file is the Sunday after your initial claim. Late weekly claims can be delayed or denied.
+
+**What to do instead:** File on the same day every week. Keep filing even while you wait on a decision or an appeal, because DWD only pays weeks you claimed.
+
+## Mistake 5: Not Doing (or Not Documenting) Four Work Search Actions
+
+**Why it matters:** Work search is one of the most common reasons weeks go unpaid.
+
+DWD (2026) says you must complete **at least four work search actions each week**, unless DWD tells you the requirement is waived. The work must be suitable for your training and experience.
+
+### What counts as a work search action in Wisconsin?
+
+DWD lists actions such as:
+
+- Applying to an employer with openings, including government jobs
+- Having a job interview or meeting with a career counselor
+- Registering with a staffing agency, or posting your resume on a job site, for the first time
+- Attending a professional networking event
+
+### What does not count?
+
+According to DWD (2026), these do **not** count:
+
+- Looking at job listings without applying
+- Contacting an employer only to learn there are no openings
+- Reapplying to the same employer within 4 weeks when no new job is open
+- Reposting the same resume unless you are applying for a specific job
+- Applying for jobs that do not make sense for your training and experience
+
+**What to do instead:** Log each action with the date, employer name, phone number, and contact person. You can enter them through the Weekly Work Search Entry Form in your Claimant Portal. DWD says to **keep proof for one year**, because it audits work searches. Falsely reporting actions can be treated as fraud.
+
+### When is the work search waived?
+
+DWD (2026) lists waivers for situations such as expecting to return to your employer within 8 weeks, starting a new job within 4 weeks, jury duty, approved training, or working 32 or more hours that week. Do not assume a waiver applies until DWD confirms it.
+
+## Mistake 6: Reporting Pay the Wrong Way
+
+**Why it matters:** Reporting errors can lead to overpayments you may have to pay back.
+
+The DWD Claimant Handbook (2026) says to:
+
+- Report **gross** pay (before taxes), not take-home pay
+- Report wages **in the week you did the work**, even if you have not been paid yet
+- Multiply hours by your pay rate. For example, 30 hours at $20 an hour is $600 gross.
+
+### How does part-time work change my Wisconsin benefit?
+
+You can work part time and still get a partial payment. DWD (2026) uses this formula:
+
+1. Subtract $30 from your gross pay for the week.
+2. Multiply what is left by 0.67.
+3. Subtract that amount from your weekly benefit rate.
+4. Round down to the nearest dollar. If the result is under $5, no payment is made.
+
+**Example:** Say your weekly benefit rate is $300 and you earn $200 gross. $200 minus $30 is $170. $170 times 0.67 is $113.90. $300 minus $113.90 is $186.10, so you would be paid $186 that week.
+
+DWD also says no benefits are paid in a week when you work **32 or more hours**, or when your gross pay from work, holiday, vacation, termination or sick pay is **more than $500**. Holiday, vacation, and severance (dismissal) pay are counted as income in the week you receive them.
+
+You can test different scenarios with the [BenefitsPath unemployment benefits calculator](/unemployment-benefits-calculator).
+
+## Mistake 7: Expecting a Payment for the First Week
+
+According to DWD (2026), "For every new benefit year, no UI is payable for the first week you would otherwise be eligible for UI." This is called the waiting week. You still need to file a weekly claim for it.
+
+After that, DWD says payments are generally made within seven days after you file a weekly claim, unless something is missing or there is an eligibility issue to investigate.
+
+## Mistake 8: Guessing How Much You Will Get
+
+### How is the Wisconsin weekly benefit figured?
+
+According to DWD (2026):
+
+- Your base period is usually the first four of the last five completed calendar quarters before you file.
+- Your weekly benefit rate is **4% of your wages in your highest-paid quarter** of the base period.
+- The **minimum** rate is $54 and the **maximum** is $370. If your rate would be under $54, you do not qualify.
+- You also need wages in at least two quarters and total base period wages of at least 35 times your weekly rate. If you fall short, DWD may use an alternate base period of your last four completed quarters.
+
+For example, if you earned $7,500 in your best quarter, 4% would be a $300 weekly rate. You would need about $9,250 in your best quarter to reach the $370 maximum.
+
+### How long can benefits last?
+
+Under Wisconsin law (Wis. Stat. 108.06), total benefits in a benefit year generally cannot be more than **26 times your weekly rate or 40% of your base period wages, whichever is lower**. At the $370 maximum, 26 weeks would be $9,620.
+
+Your DWD benefit computation letter shows your actual rate. If an employer is missing, contact DWD right away.
+
+## Mistake 9: Ignoring a Determination or Missing the Appeal Deadline
+
+**Why it matters:** If you were fired or quit, DWD reviews why. DWD (2026) says that for separations other than a layoff, no payments can be made until it issues a determination.
+
+### What can disqualify me in Wisconsin?
+
+According to the DWD Claimant Handbook (2026):
+
+- **Quitting without good cause:** you must earn six times your weekly rate in new work before you can qualify again. Some quits have good-cause exceptions.
+- **Fired for misconduct or "substantial fault":** you are generally barred for seven weeks after the job ends and until you earn 14 times your weekly rate. For misconduct, wages from that employer cannot be used.
+- **Turning down suitable work without good cause:** you must earn six times your weekly rate before you are eligible again.
+
+### How do I appeal a Wisconsin unemployment denial?
+
+DWD (2026) says your appeal must be **received or postmarked by the last appeal date printed on the front of the determination**. Each determination has its own deadline, so you need a separate appeal for each one you disagree with.
+
+You can appeal:
+
+- **Online** in the Claimant Portal: choose Determinations, then File an Appeal
+- **By mail** to the UI Hearing Office, P.O. Box 7975, Madison, WI 53707
+- **By fax** to (608) 327-6498
+
+DWD says hearings may be scheduled as soon as six days after you ask, so start preparing right away. Postponements are generally granted only for extraordinary circumstances. If you disagree with the judge's decision, you have **21 days from the date the decision is mailed** to petition the Labor and Industry Review Commission (LIRC).
+
+Our step-by-step guide on [how to appeal an unemployment denial](/how-to-appeal-unemployment-denial) explains how to build your case. If your Wisconsin claim was denied, you can also find an employment attorney through BenefitsPath for help with a hearing. See the [Wisconsin unemployment benefits page](/unemployment-benefits-wisconsin) for a quick overview of the state's rules.
+
+## Frequently Asked Questions
+
+### How long do I have to file my weekly claim in Wisconsin?
+
+DWD says you must file by 3:00 p.m. on the Saturday that is 14 days after the end of the week you are claiming. Filing on the same day each week is the easiest way to avoid missing it.
+
+### Do I get paid for my first week of unemployment in Wisconsin?
+
+No. Wisconsin has a waiting week. DWD says no benefits are paid for the first week you would otherwise be eligible in each new benefit year. You still need to file a weekly claim for it.
+
+### How long do I have to appeal a denial in Wisconsin?
+
+The deadline is printed on the front of each determination, and your appeal must be received or postmarked by that date. If you lose at the hearing, you have 21 days from the mailing date of the decision to ask LIRC to review it.
+
+*Rules, amounts and deadlines can change. Always confirm the current details with the Wisconsin Department of Workforce Development before making decisions about your claim.*
+
+## Sources
+
+- Wisconsin DWD, UI Claimant Handbook, Section 2: To Apply for Benefits: https://www.dwd.wisconsin.gov/uiben/handbook/apply.htm
+- Wisconsin DWD, UI Claimant Handbook, Section 3: Eligibility for UI: https://www.dwd.wisconsin.gov/uiben/handbook/eligibility.htm
+- Wisconsin DWD, UI Claimant Handbook, Section 4: Payment of Benefits: https://www.dwd.wisconsin.gov/uiben/handbook/payments.htm
+- Wisconsin DWD, UI Claimant Handbook, Section 5: Maintaining Your UI Eligibility: https://www.dwd.wisconsin.gov/uiben/handbook/maintaining.htm
+- Wisconsin DWD, UI Claimant Handbook: https://www.dwd.wisconsin.gov/uiben/handbook/
+- Wisconsin DWD, Qualifying Wages: https://www.dwd.wisconsin.gov/uiben/qualifying-wages.htm
+- Wisconsin DWD, Reductions to Benefits: https://www.dwd.wisconsin.gov/uiben/reductions.htm
+- Wisconsin DWD, Work Search Requirements: https://www.dwd.wisconsin.gov/uiben/worksearch-requirements.htm
+- Wisconsin DWD, Appeals and Petitions: https://www.dwd.wisconsin.gov/uiben/appeals-and-petitions.htm
+- Wisconsin DWD, Eligibility FAQs: https://www.dwd.wisconsin.gov/uiben/faqs/eligibility.htm
+- Wisconsin Statutes, s. 108.06 (Benefit limitations): https://docs.legis.wisconsin.gov/statutes/statutes/108/06
+`,
+  },
+  {
     slug: 'dol-proposed-rule-five-work-search-activities-per-week-unemployment-2026',
     title: 'Will You Have to Do 5 Job Searches a Week? The Labor Department\'s Unemployment Proposal Explained',
     description: 'The Labor Department proposed requiring 5 work search activities a week for unemployment. Here is what would change, who is exempt, and what to do now.',
