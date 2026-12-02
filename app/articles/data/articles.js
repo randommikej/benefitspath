@@ -4,6 +4,201 @@
 
 export const articles = [
   {
+    slug: 'laid-off-cant-pay-mortgage-forbearance-loan-modification-options-2026',
+    title: "Laid Off and Can't Pay Your Mortgage? What to Do Before You Miss a Payment",
+    description: "Lost your job and worried about your mortgage? Learn how to ask your servicer for forbearance or a repayment plan, the 120-day foreclosure rule, and free help.",
+    author: 'BenefitsPath Editorial Team',
+    publishedAt: '2026-12-02',
+    updatedAt: '2026-12-02',
+    category: 'Job Loss Finance',
+    tags: ['mortgage after job loss', 'mortgage forbearance', 'loan modification', 'avoid foreclosure', 'HUD housing counselor', 'money while unemployed', 'VA loan help'],
+    readTime: '8 min read',
+    content: `
+**If you lost your job and can't pay your mortgage, call your mortgage servicer right away, ideally before you miss a payment, and ask what hardship options they offer, such as forbearance, a repayment plan or a loan modification.** You can also get free, one-on-one help from a HUD-approved housing counselor. Under federal rules, your servicer generally can't start foreclosure until you are more than 120 days behind, so acting early gives you the most choices.
+
+This guide walks you through what to do, step by step, in plain language.
+
+This is general information, not legal or financial advice. Programs and rules can change, so confirm details with your servicer, a housing counselor or the agencies listed below.
+
+## Why Should I Call My Servicer Before I Fall Behind?
+
+Your servicer is the company you send your mortgage payment to. It may not be the bank that first gave you the loan.
+
+The Consumer Financial Protection Bureau (CFPB, 2026) says that if you can't pay or expect to miss a payment, you should "call your mortgage servicer right away." The Federal Trade Commission (FTC) gives the same advice and warns that waiting can reduce your options.
+
+Calling early helps because:
+
+- You may avoid late fees and damage to your credit that starts once you are behind.
+- You have more time to send paperwork.
+- More options may be open to you while your loan is still current or only a little behind.
+
+You do not need to have a new job lined up or know exactly how long you will be out of work before you call.
+
+## Step 1: Gather the Facts About Your Money
+
+Before you call, take 15 minutes to write down a few things. According to the CFPB (2026), your servicer will want to know:
+
+- **Why you can't pay.** For example, "I was laid off on November 14."
+- **Whether the problem is temporary or long-term.** Be honest. If you expect to be back at work soon, say so. If not, say that too.
+- **Your income.** Include unemployment benefits, severance, a spouse's pay and any other money coming in.
+- **Your expenses.** Rent or mortgage, utilities, car, insurance, food, debts.
+- **Cash on hand.** Savings and checking balances.
+
+If you have not filed for unemployment yet, do it now. Unemployment benefits are income your servicer can count, and they may help you qualify for a plan you can afford. Our [unemployment benefits calculator](/unemployment-benefits-calculator) can give you a rough idea of your weekly amount.
+
+## Step 2: Call Your Servicer and Ask the Right Questions
+
+Find the phone number on your monthly statement or your servicer's website. When you call, say clearly that you lost your job and want to learn about **loss mitigation** or **hardship** options. Loss mitigation is the industry term for ways to avoid foreclosure.
+
+Questions to ask:
+
+1. What options do I qualify for right now?
+2. Do I need to fill out an application? What documents do you need?
+3. If you pause my payments, how will I repay them later?
+4. Will interest keep building while payments are paused?
+5. Will this be reported to the credit bureaus?
+6. Who is my contact person, and how do I reach them?
+
+Write down the date, the name of the person you spoke with and what they said. The FTC suggests keeping notes of every contact and sending follow-up letters by certified mail so you have a paper trail.
+
+## What Options Might My Servicer Offer?
+
+According to the CFPB (2026), options your servicer might offer include refinancing, a loan modification, a repayment plan, forbearance, a short sale, or a deed-in-lieu of foreclosure. What you can get depends on your loan type and your servicer's rules.
+
+### What is forbearance?
+
+The CFPB (2026) describes forbearance as a way your servicer or lender lets you temporarily pause your payments or make smaller payments. It can buy you time while you look for work.
+
+But forbearance is not forgiveness. In the CFPB's words, "You still owe the full amount, and you pay back the difference later." Depending on the plan, you may have to repay:
+
+- In one lump sum when payments restart,
+- By adding the missed payments to the end of the loan, or
+- Through higher monthly payments for a set time.
+
+**Before you agree, ask how the paused amount will be repaid.** A lump sum can be very hard to pay if you are still out of work.
+
+### What is a repayment plan?
+
+A repayment plan lets you get caught up over time. The CFPB explains that you add a portion of the past-due amount to your regular payment for a fixed period. This tends to work best if you missed only a few payments and you now have steady income again.
+
+### What is a loan modification?
+
+The CFPB says a loan modification is a permanent change to one or more terms of your mortgage so that your payments are easier to manage. This is often discussed when the money problem is not going away soon, such as a new job that pays less than your old one.
+
+### What if I can't keep the house?
+
+If no plan will make the home affordable, the CFPB lists two ways to leave without going through foreclosure:
+
+- **Short sale:** you sell the home for less than you owe, with the lender's approval.
+- **Deed-in-lieu of foreclosure:** you give the home back to the lender.
+
+These are big decisions. Talk with a housing counselor, and get any agreement in writing, as the FTC recommends.
+
+## Step 3: Send a Complete Application, and Watch the Deadlines
+
+Most servicers ask you to fill out a loss mitigation application with proof of income and expenses. Send everything they ask for as fast as you can, and keep copies.
+
+Federal rules give you some important protections:
+
+- **The 120-day rule.** The CFPB (2024) says that, except in rare cases, "your servicer can't start the foreclosure process until at least 120 days after you become delinquent."
+- **The 37-day rule.** If your servicer receives your complete application more than 37 days before a scheduled foreclosure sale, the CFPB says you should hear back in writing within 30 days.
+- **Reasons for a denial.** If your request is denied, the CFPB says the servicer must explain why.
+
+The safest plan is to send a complete application long before any of these deadlines matter.
+
+## Step 4: Get Free Help From a HUD-Approved Housing Counselor
+
+You do not have to figure this out alone, and you do not have to pay for help.
+
+The CFPB says housing counselors can build a plan of action for your situation and help you work with your mortgage company, at no cost to you. To find one:
+
+- Call HUD's housing counselor line at **(800) 569-4287** and enter your ZIP code, according to the CFPB's mortgage help page.
+- Call the HOPE Hotline at **(888) 995-HOPE (4673)**, which both the CFPB (2026) and FTC list.
+- Use the "Find a housing counselor" tool at consumerfinance.gov/mortgagehelp.
+
+A counselor can review your budget, help with your application and explain the options in plain language.
+
+## Do VA Loans Have Special Options?
+
+Yes. If you have a VA-backed home loan, the U.S. Department of Veterans Affairs (2026) says to "contact your loan servicer right away." You can also ask a VA loan technician for help. VA says its loan technicians are available Monday through Friday, 8:00 a.m. to 6:00 p.m. Eastern Time.
+
+VA lists several options your servicer may offer, including:
+
+- **Special forbearance**, which gives you extra time to repay missed payments.
+- **A repayment plan**, where you add an extra amount to your regular payment.
+- **A VA traditional loan modification**, which adds missed payments to your loan balance with a new payment schedule.
+- **A 30-year or 40-year modification**, which stretches out your loan term.
+- **A VA partial claim**, where VA works with your servicer to bring the loan current. VA says you must first complete a 3-month trial payment plan.
+
+VA also notes that a short sale or deed-in-lieu could reduce your future home loan benefit, so ask about that before you choose one.
+
+If you have an FHA, USDA, Fannie Mae or Freddie Mac loan, those programs have their own hardship rules. Ask your servicer which ones apply to you, or ask a housing counselor to check.
+
+## How Do I Spot a Foreclosure Rescue Scam?
+
+People who are worried about losing their home are prime targets for scams. The CFPB (2026) lists these warning signs:
+
+- You are asked to **pay up front**.
+- A company **guarantees** it can change your loan or that you won't lose your home.
+- You are asked to **sign over your title** or sign papers you don't understand.
+- You are told to **send payments to someone other than your servicer**.
+- You are offered a **"forensic audit"**.
+- You are told to **stop paying your mortgage**.
+- A company claims to be part of the government, or uses a seal that looks almost official.
+
+The FTC says, "No one can guarantee they can make the lender stop foreclosure," and warns against paying anyone who charges up-front fees. You can report scams at ReportFraud.ftc.gov.
+
+## What Else Can I Do to Protect My Home While I'm Out of Work?
+
+A few other moves can help:
+
+- **Keep filing your weekly unemployment claims.** Missing a week can stop your payments, which hurts your plan with your servicer.
+- **Look at your full budget.** Our guide on [covering rent, utilities and bills while you wait for your first unemployment payment](/articles/waiting-for-first-unemployment-payment-how-to-cover-rent-utilities-bills-2026) has more ideas.
+- **Check food and health help.** Programs like SNAP can free up money for housing. See our guide to [SNAP after job loss](/articles/snap-food-stamps-after-job-loss-2026-guide).
+- **Open every letter.** Foreclosure notices and servicer requests often have short deadlines.
+
+If you were served with court papers or a foreclosure sale is close, the CFPB suggests considering a talk with an attorney.
+
+## What If My Unemployment Claim Was Denied?
+
+Losing unemployment benefits can make a mortgage plan fall apart. A denial is not always the final word. Most states let you appeal, but deadlines are short. Our step-by-step guide on [how to appeal an unemployment denial](/how-to-appeal-unemployment-denial) can help, and if you want support, you can find an employment attorney through BenefitsPath's [legal help page](/legal-help).
+
+## Frequently Asked Questions
+
+### Will my lender foreclose right after I miss one payment?
+
+Generally, no. According to the CFPB (2024), except in rare cases, your servicer can't start the foreclosure process until at least 120 days after you become delinquent. Late fees and credit reporting can still happen sooner, so call before you miss a payment if you can.
+
+### Does forbearance mean I don't have to pay those months back?
+
+No. The CFPB (2026) says forbearance does not reduce what you owe. You will need to repay the missed or reduced payments later, through a lump sum, a repayment plan, a modification or by adding them to the end of the loan.
+
+### Do I have to pay someone to help me with my servicer?
+
+No. HUD-approved housing counselors can help for free. The CFPB says you should not have to pay anyone to help you avoid foreclosure, and asking for money up front is a warning sign of a scam.
+
+### Should I wait until I have a new job before calling?
+
+No. Call as soon as you know money will be tight. The FTC and CFPB both say to contact your servicer early, because waiting can leave you with fewer options.
+
+### Can unemployment benefits count as income for a mortgage plan?
+
+Your servicer decides what income it will count, but you should list your unemployment benefits along with any other money coming in. Ask your servicer how they will use it when reviewing your application.
+
+*Rules and programs can change. Always confirm details with your mortgage servicer, a HUD-approved housing counselor, or your state unemployment agency before making decisions.*
+
+## Sources
+
+- Consumer Financial Protection Bureau, If I can't pay my mortgage loan, what are my options? (reviewed 2026): https://www.consumerfinance.gov/ask-cfpb/slug-en-268/
+- Consumer Financial Protection Bureau, What is mortgage forbearance? (reviewed 2026): https://www.consumerfinance.gov/ask-cfpb/what-is-mortgage-forbearance-en-289/
+- Consumer Financial Protection Bureau, What happens to my mortgage if I am late or stop making payments? (2024): https://www.consumerfinance.gov/ask-cfpb/what-happens-to-my-mortgage-if-i-am-late-or-stop-making-payments-en-1851/
+- Consumer Financial Protection Bureau, Mortgage help: https://www.consumerfinance.gov/mortgagehelp/
+- Federal Trade Commission, Trouble Paying Your Mortgage or Facing Foreclosure?: https://consumer.ftc.gov/trouble-paying-your-mortgage-or-facing-foreclosure
+- U.S. Department of Veterans Affairs, Help to avoid foreclosure (updated 2026): https://www.va.gov/housing-assistance/home-loans/trouble-making-payments/
+- U.S. Department of Housing and Urban Development, Talk to a housing counselor: https://hud.gov/i_want_to/talk_to_a_housing_counselor
+`,
+  },
+  {
     slug: 'how-to-file-unemployment-wisconsin-2026-guide',
     title: 'Filing for Unemployment in Wisconsin? 9 Mistakes That Can Delay or Cost You Benefits (2026)',
     description: 'Filing for unemployment in Wisconsin? Avoid 9 common mistakes with deadlines, work searches, Job Center registration and reporting pay that delay benefits.',
