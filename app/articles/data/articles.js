@@ -4,6 +4,147 @@
 
 export const articles = [
   {
+    slug: 'unemployment-denied-identity-not-verified-id-me-what-to-do-2026',
+    title: "Unemployment Denied Because Your Identity Couldn't Be Verified? Your Questions Answered",
+    description: "Claim held or denied over identity verification? Learn why ID checks fail, your non-digital options, document lists, deadlines and how to appeal.",
+    author: 'BenefitsPath Editorial Team',
+    publishedAt: '2026-12-03',
+    updatedAt: '2026-12-03',
+    category: 'Unemployment Appeals',
+    tags: ['identity verification', 'ID.me', 'unemployment denied', 'unemployment appeal', 'claim on hold', 'Login.gov'],
+    readTime: '8 min read',
+    content: `
+**If your unemployment claim was denied or put on hold because the state "could not verify your identity," it usually does not mean you are ineligible for benefits. It means the agency is missing proof that you are who you say you are.** In most cases you can fix it by finishing verification another way (online, by video call, in person or with mailed documents), and if a formal denial was already issued, you can file an appeal before the deadline on your notice.
+
+Below are the questions people ask most about identity verification denials, with plain answers.
+
+## What does "unable to verify identity" actually mean?
+
+Before paying benefits, state unemployment agencies check that the person filing is the real worker whose wages are on record. This step became much stricter after the wave of fraudulent claims during the pandemic.
+
+The U.S. Department of Labor explained in March 2026 that it is investing in identity verification services so that benefits "are provided only to eligible individuals" (U.S. Department of Labor, UIPL 10-26, 2026). Many states use a private service such as ID.me or a government service such as Login.gov, and some states use their own tools.
+
+When this step fails or is never completed, the agency may:
+
+- Hold your claim and not pay any weeks until you verify, or
+- Send a formal decision (often called a determination or disqualification) saying you are not eligible until your identity is confirmed.
+
+Either way, the issue is about **proof of identity**, not about why you lost your job or how much you earned. That is good news, because it is usually one of the easier problems to fix.
+
+## Is this a denial, or just a hold?
+
+Read your notice carefully. It matters which one you have.
+
+**A hold or "pending" issue.** Your claim is waiting on you. For example, New Jersey's labor department says you can still apply, but "we will not make any benefit payments to you until we confirm that your identity has been verified" (New Jersey Department of Labor, 2026).
+
+**A formal decision or disqualification.** Some states issue a written decision when you miss the verification deadline. California's Employment Development Department (EDD) says that if you do not send identity documents in time, you will not be eligible, you will receive a Notice of Determination by mail, and "you will need to file an appeal to get benefits" (California EDD, 2026). Maryland also says that if you do not complete verification within 7 days, "you will receive a decision," and that you have the right to appeal it (Maryland Department of Labor, 2026).
+
+If your notice has the words "determination," "decision," "disqualified," or "appeal rights," treat it as a denial and note the appeal deadline right away.
+
+## Why did my identity verification fail?
+
+Most failures come from small, fixable problems. Pennsylvania's labor department lists common reasons a self-guided check fails, including an expired driver's license, a blurry photo of your ID, a utility bill older than 60 days, or a name that does not match (Pennsylvania Department of Labor and Industry, 2026).
+
+Other common causes include:
+
+- **A different email address.** New Jersey advises signing up for ID.me with the same email you used on your unemployment application, if possible (New Jersey Department of Labor, 2026).
+- **A name mismatch.** A married name, a hyphen, or a missing middle name can cause your ID and your wage records to look like two different people.
+- **Creating more than one account.** Pennsylvania warns not to create a second ID.me account with different information and not to repeat the process more than once, because it can cause more delays (Pennsylvania Department of Labor and Industry, 2026).
+- **Running out of attempts.** Maryland allows only 2 online attempts at its TrueID check (Maryland Department of Labor, 2026).
+- **Missing the deadline.** Deadlines are short, often 7 to 10 days, and the clock can start on the date the notice was mailed, not the date you read it.
+
+## How long do I have to verify?
+
+It depends on your state, so go by the date on your notice. Two examples:
+
+- **California:** EDD says it must receive your identity documents "within 10 calendar days of the Mail Date." If you need more time, the request must also arrive within that 10-day window (California EDD, 2026).
+- **Maryland:** You have 7 days to complete the online or in-person check, and if you pass in person, you must enter your 8-digit confirmation code in your online account within 48 hours (Maryland Department of Labor, 2026).
+
+If you are close to the deadline, act today. If the deadline has passed, you may still be able to appeal (see below).
+
+## What if I can't verify online?
+
+You are not stuck with the app or selfie process. The Department of Labor reminded states in 2026 that they "are required to provide a non-digital ID verification option" to everyone who applies for, receives or keeps unemployment benefits, or who needs an accommodation (U.S. Department of Labor, UIPL 10-26, 2026).
+
+Here is what that looks like in a few states:
+
+- **California:** If you can't verify through ID.me online, you can apply by phone, fax or mail instead. If EDD asks for more proof, you send one photo ID and one other identity document, such as last year's W-2 or a recent pay stub (California EDD, 2026).
+- **New Jersey:** You can verify online, by video chat, at a One-Stop Career Center, or at a participating UPS store (New Jersey Department of Labor, 2026).
+- **Pennsylvania:** If the self-guided check fails, you can verify on a live video call with an ID.me "Trusted Referee," or in person at a PA CareerLink office or select UPS stores (Pennsylvania Department of Labor and Industry, 2026).
+- **Maryland:** You can complete verification in person at an American Job Center. Staff can help with the process but cannot decide your claim (Maryland Department of Labor, 2026).
+
+If you don't see an option that works for you, for example because of a disability, no smartphone, or no current photo ID, call your state unemployment agency and ask, in these words, for "the non-digital identity verification option" or "an accommodation."
+
+## What documents should I gather?
+
+Requirements differ by state, but California's list is a useful starting point. EDD asks for:
+
+- **One photo ID** that shows your name, date of birth and photo, such as a driver's license, state ID, U.S. passport or Permanent Resident Card.
+- **One other identity document**, such as last year's W-2, a pay stub from the last 12 months, a utility or bank bill, a lease, or a Social Security statement. EDD notes that a Social Security card is **not** accepted for this second document (California EDD, 2026).
+
+Tips that prevent repeat failures:
+
+- Use original documents, not photocopies, and do not upload an expired ID (Pennsylvania Department of Labor and Industry, 2026).
+- Take photos in good light, flat on a dark surface, with all four corners showing.
+- Make sure the name on your ID matches the name on your claim. If it changed, gather proof such as a marriage certificate.
+- Keep copies of everything you send and write down the date.
+
+## My claim was already denied. How do I appeal?
+
+If you received a formal decision, an appeal is how you ask the state to reverse it. Here is a simple plan:
+
+1. **Find the deadline.** It is printed on your notice. Appeal windows are short and vary by state, so don't wait.
+2. **Finish verification anyway.** If you can still complete the check or send documents, do it now. Many claimants find the problem goes away once the agency has proof.
+3. **File the appeal in writing.** Say that you are the person who filed the claim, explain what went wrong (for example, "my license was expired," "I did not have a smartphone," or "I never received the notice"), and list the documents you are including.
+4. **Attach proof.** Include your photo ID, a second identity document, and anything showing why you missed the deadline.
+5. **Keep filing weekly claims** while the appeal is pending, if your state requires it, so you don't lose weeks you might be owed.
+
+Our guide on [how to appeal an unemployment denial](/how-to-appeal-unemployment-denial) walks through the appeal process step by step, and our [appeal letter example](/unemployment-appeal-letter-example) shows how to put your explanation in writing. If you want help, you can also find an employment attorney through BenefitsPath on our [legal help page](/legal-help).
+
+## What if I never filed a claim at all?
+
+If you got a notice about identity verification for a claim you did not file, someone may have used your information. Do not complete verification for a claim that isn't yours. Instead, report it to your state unemployment agency's fraud unit and follow the steps in our guide to [unemployment identity theft](/articles/unemployment-identity-theft-fraudulent-claim-what-to-do).
+
+## Will verifying my identity guarantee I get paid?
+
+No. Verification clears one hurdle, but your claim still has to meet the usual rules about why you lost your job, your past wages, and being able and available to work. New Jersey says it plainly: "Even if you successfully verify your identity, your unemployment claim may be denied for other eligibility reasons" (New Jersey Department of Labor, 2026).
+
+Once your identity is cleared, check your account for any other open issues so you can respond to them quickly.
+
+## Frequently asked questions
+
+### Can I get back pay once my identity is verified?
+
+Often yes, for weeks you were otherwise eligible and properly claimed, but it depends on your state's rules and whether a formal denial was issued. Keep filing weekly certifications while the issue is open, if your state requires it, and ask the agency which weeks will be released once you are verified.
+
+### Do I have to use ID.me or take a selfie?
+
+Not necessarily. The U.S. Department of Labor says states must offer a non-digital option (U.S. Department of Labor, UIPL 10-26, 2026). In-person, mail and video options exist in many states. Ask your agency what it offers.
+
+### Can the unemployment office help me log in to my ID.me account?
+
+Usually not. New Jersey notes that its staff cannot access your ID.me account, so account problems go to ID.me support (New Jersey Department of Labor, 2026). The state agency can help with the claim itself and with other verification options.
+
+### What if I missed the verification deadline because I didn't get the letter?
+
+Explain that in your appeal and include any proof, such as a change of address or a note that the notice went to an old email. In California, you can also ask for more time if the request arrives within 10 calendar days of the mail date (California EDD, 2026).
+
+### Where can I check my state's rules?
+
+Go to your state unemployment agency's website and search for "identity verification." You can also start from your state's page on BenefitsPath, such as our [California unemployment benefits page](/unemployment-benefits-california).
+
+*This article is general information, not legal advice. Identity verification rules and deadlines change and differ by state, so always confirm the details with your state unemployment agency.*
+
+## Sources
+
+- U.S. Department of Labor, Unemployment Insurance Program Letter No. 10-26, Enhancements to Identity Verification Services (March 31, 2026): https://www.dol.gov/sites/dolgov/files/ETA/advisories/UIPL/2026/UIPL%2010-26/UIPL%2010-26.pdf
+- California Employment Development Department, Identity Verification (2026): https://edd.ca.gov/en/UNEMPLOYMENT/identity-verification
+- New Jersey Department of Labor and Workforce Development, Verify Your Identity (2026): https://www.nj.gov/labor/myunemployment/before/about/identity/
+- Maryland Department of Labor, Help With Identity Verification and TrueID (2026): https://www.labor.maryland.gov/unemployment-insurance/technical-support/identity-verification.shtml
+- Pennsylvania Department of Labor and Industry, Identity Verification with ID.me (2026): https://pa.gov/en/agencies/dli/resources/for-claimants-workers/benefits-information/identity-verification-with-id-me-.html
+`,
+  },
+  {
     slug: 'laid-off-cant-pay-mortgage-forbearance-loan-modification-options-2026',
     title: "Laid Off and Can't Pay Your Mortgage? What to Do Before You Miss a Payment",
     description: "Lost your job and worried about your mortgage? Learn how to ask your servicer for forbearance or a repayment plan, the 120-day foreclosure rule, and free help.",
