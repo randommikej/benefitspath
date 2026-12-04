@@ -4,6 +4,187 @@
 
 export const articles = [
   {
+    slug: 'how-to-file-unemployment-south-carolina-2026-guide',
+    title: "How to File for Unemployment in South Carolina: 2026 Step-by-Step Guide",
+    description: "File for South Carolina unemployment step by step: MyBenefits, the $42-$350 weekly benefit, 20-week limit, two SCWOS job searches and 10-day appeals.",
+    author: 'BenefitsPath Editorial Team',
+    publishedAt: '2026-12-04',
+    updatedAt: '2026-12-04',
+    category: 'State Guides',
+    tags: ['South Carolina unemployment', 'SC DEW', 'MyBenefits', 'SCWOS', 'how to file unemployment', 'unemployment appeal'],
+    readTime: '9 min read',
+    content: `
+**To file for unemployment in South Carolina, go to dew.sc.gov, click the MyBenefits button, create an account, verify your identity and file your claim online. Then, every week, certify your claim and log two job searches in SC Works Online Services (SCWOS).** In 2026, weekly benefits range from $42 to $350 before taxes, for up to 20 weeks, and your first eligible week is an unpaid waiting week.
+
+*Rules and dollar amounts can change. Always confirm the details for your own claim with the South Carolina Department of Employment and Workforce (DEW).*
+
+## Who can get unemployment in South Carolina?
+
+Unemployment insurance (UI) pays temporary income to people who lost their job through no fault of their own. According to the DEW Claimant Handbook (2025), you may be eligible if you:
+
+- Were laid off, or your hours were cut because your employer did not have enough work
+- Lost your job through no fault of your own
+- Are able to work, available to work and actively looking for work
+
+The handbook also lists common reasons people are found ineligible, including quitting for personal reasons not related to work, being fired for cause or misconduct, being self-employed full time, or not being able to work because of illness, lack of child care or lack of transportation.
+
+Employers pay the full cost of the program. Nothing is taken out of your paycheck for it.
+
+## Step 1: Gather what you need before you start
+
+South Carolina's process is fully online. DEW says there are no paper applications (DEW Claimant Handbook, 2025). Having everything ready makes the application go faster. You will need:
+
+- Your Social Security number
+- Your work history for the past 18 months, including each employer's business name, address and phone number, and what you were paid
+- Your alien registration number and documents, if you are not a U.S. citizen
+- Your DD-214 (Member 4 copy), if you served in the military in the past 18 months
+- Forms SF-50 and SF-8, if you were a federal civilian employee
+
+No computer? You can file from a smartphone or use a computer at an SC Works center or one of the 150-plus Connection Points around the state.
+
+## Step 2: Create your MyBenefits account and verify your identity
+
+Go to dew.sc.gov and click **MyBenefits**. You will set up a username and password and then complete identity verification. DEW provides guides for ID.me and for virtual in-person proofing on its "Applying for Benefits" page.
+
+Use a cell number and email you check often, and turn on text alerts. The handbook warns that out-of-date contact information can delay payments or even trigger a fraud alert.
+
+## Step 3: File your initial claim
+
+File your new claim in MyBenefits. Answer every question honestly, especially why you are no longer working. Give the facts plainly, without guessing or exaggerating.
+
+**One thing to check first:** many South Carolina employers file claims for their workers during short layoffs. DEW explains that if your employer files for you, you don't need to file your own claim, certify weekly or do work searches during that time. But an employer can only file six weeks for you. After that, if you are still out of work, you must file your own claim and start doing the weekly requirements (DEW Claimant Handbook, 2025).
+
+## Step 4: Read your monetary determination carefully
+
+After you file, DEW mails you a **monetary determination**. This letter lists the wages DEW found for you, your weekly benefit amount, and how many weeks you may be paid.
+
+### How does South Carolina decide if you earned enough?
+
+South Carolina looks at your earnings during a "base period." The standard base period is the first four of the last five completed calendar quarters before you filed. If you don't qualify that way, DEW can use an **alternate base period** that includes the most recent completed quarter.
+
+According to the DEW Claimant Handbook (2025), to qualify you must:
+
+1. Have been paid at least **$1,092** in your highest-earning quarter
+2. Have been paid at least **$4,455** in total base period wages
+3. Have total base period wages of at least one and a half times your high-quarter wages
+
+### How much will you get each week?
+
+DEW says your weekly benefit amount is generally 50 percent of your average weekly wage in your highest quarter. In practice, DEW divides your high-quarter wages by 26. The result can't go above the maximum DEW sets, which is currently **$350 a week** (DEW, Weekly Benefit Amount page, 2026). The minimum is $42.
+
+Your total for the benefit year is the **lesser** of 20 times your weekly amount or one-third of your total base period wages. This comes from South Carolina law (S.C. Code Section 41-35-50).
+
+**Example from DEW's handbook:** if your best quarter was $8,000, your weekly amount would be $8,000 divided by 26, or $307. If your base period wages totaled $30,000, one-third of that is $10,000. Twenty weeks at $307 is $6,140, which is lower, so $6,140 would be your maximum total.
+
+Want a quick estimate before your letter arrives? Try the [BenefitsPath unemployment benefits calculator](/unemployment-benefits-calculator).
+
+### What if wages are missing?
+
+Go over the letter line by line. If a job is missing or the wages look wrong, you can dispute your wages in MyBenefits or call DEW at 1-866-831-1724. You may need to send a pay stub or W-2 as proof.
+
+## Step 5: Set up payment and decide about taxes
+
+DEW pays benefits by **direct deposit** or on a **prepaid debit card**. After your weekly payment is issued, DEW says it usually takes about two to three business days to reach your bank (DEW Claimant Handbook, 2025).
+
+Unemployment benefits are taxable income. The IRS says plainly that "unemployment compensation is taxable income" and that you should receive a Form 1099-G showing what you were paid (IRS, 2026). South Carolina also treats benefits as income for state taxes.
+
+DEW does **not** take taxes out automatically. You can choose to have 10 percent withheld for federal tax, 7 percent for state tax, both or neither. You can change this anytime in MyBenefits. Skipping withholding can mean a tax bill next spring. Our guide on [whether unemployment benefits are taxable](/articles/are-unemployment-benefits-taxable-federal-state-tax-guide-2026) explains your options.
+
+## Step 6: Do your three weekly tasks, every week
+
+This is where many claims run into trouble. DEW says you must do three things each week you claim benefits:
+
+1. **Certify your claim** in MyBenefits, confirming you are still unemployed (fully or partly) and able and available to work
+2. **Report any earnings** from any work you did that week
+3. **Complete at least two job searches** that can be verified electronically, while logged into your SC Works Online Services (SCWOS) account at jobs.scworks.org
+
+### When do you certify?
+
+Claim weeks run **Sunday through Saturday**. You certify for the week that just ended. So if you file your claim in Week 1, you certify for Week 1 during Week 2.
+
+A weekly claim counts as on time if you file it within **14 calendar days** of the Saturday that ends the claim week. DEW says you cannot be paid for weeks you don't file or file late.
+
+### Does the first week get paid?
+
+No. If you are eligible, your first week is a **waiting week**. You still have to be unemployed that week, meet the rules and do your job searches, but it is not paid (DEW Claimant Handbook, 2025).
+
+Create your SCWOS account right after you file, because searches start in Week 1. SCWOS has a free phone app.
+
+For more on what counts and how to stay on track, see our article on [unemployment work search requirements](/articles/unemployment-work-search-requirements-2026).
+
+## Can you work part time and still get benefits?
+
+Yes, in many cases. DEW says you can still get benefits for a week if you worked less than full time (29 hours or less) because your employer didn't have enough work, **and** your gross pay that week was less than your weekly benefit amount.
+
+Here is how the math works, according to DEW: earnings up to one-fourth (25 percent) of your weekly benefit amount don't reduce your check. Anything above that amount is subtracted. For example, if your weekly amount is $300 and you earn $150, the first $75 is not counted, and your benefit is reduced by $75. If you earn **more** than your weekly benefit amount, you can't be paid for that week.
+
+Always report your **gross** pay (before taxes) for the week you **worked**, not the week you got paid. DEW checks what you report against employer records.
+
+## What happens if you quit or were fired?
+
+South Carolina law treats these situations differently (S.C. Code Section 41-35-120):
+
+- **Quit without good cause:** you are disqualified until you go back to work and earn at least eight times your weekly benefit amount.
+- **Fired for misconduct:** you are disqualified for 20 weeks, plus the waiting week, and your total benefits are reduced by 20 times your weekly amount.
+- **Fired for a reason that is not misconduct ("cause"):** you can be disqualified for 5 to 19 weeks, depending on how serious DEW finds the reason, with a matching reduction in benefits.
+
+Being fired does not automatically mean you will be denied. What matters is the actual reason and the facts. If you think DEW got the facts wrong, you can appeal.
+
+## Step 7: If you are denied, appeal quickly
+
+South Carolina's appeal deadlines are short. According to the DEW Claimant Handbook (2025):
+
+- You have **10 calendar days** from the mailing date on the determination to appeal to DEW's **Appeal Tribunal**.
+- If you lose there, you have **10 calendar days** from the mailing date on that decision to appeal to the **Appellate Panel**.
+- After that, Appellate Panel decisions can be appealed to the **Administrative Law Court**.
+
+If your appeal is late, the handbook says it will be dismissed. Appeals are free.
+
+### How do you file an appeal in South Carolina?
+
+- **Online:** in MyBenefits, go to the Claims tab, click "View" under Non-Monetary Determination, choose the determination you disagree with, and click "Request Appeal."
+- **By mail:** S.C. Department of Employment and Workforce, Appeal Tribunal, P.O. Box 995, Columbia, SC 29202
+- **By fax:** Appeal Tribunal, 803-737-0287
+
+A letter must include your name, your Claimant ID number, the date of the determination you are appealing, the reasons for your appeal and your signature. **Don't just upload an appeal letter as a document in MyBenefits.** DEW says that upload doesn't reach the appeals staff and is not accepted as an appeal.
+
+### Keep certifying while you wait
+
+This is critical. Keep filing your weekly certifications and doing your job searches while your appeal is pending. DEW says that if you win, you will only be paid for weeks you filed on time.
+
+The hearing is held by phone. It is your only chance to present testimony and evidence, so prepare documents and any witnesses who saw what happened firsthand. Our guide on [how to appeal an unemployment denial](/how-to-appeal-unemployment-denial) covers what to say, and our [appeal letter example](/unemployment-appeal-letter-example) shows how to put your reasons in writing. If you'd like professional help, you can find an employment attorney through BenefitsPath on our [legal help page](/legal-help).
+
+For a summary of South Carolina rules, visit our [South Carolina unemployment benefits page](/unemployment-benefits-south-carolina).
+
+## Frequently asked questions
+
+### How long can you get unemployment in South Carolina?
+
+Up to 20 weeks in a benefit year. Your total may be less if one-third of your base period wages is lower than 20 times your weekly amount.
+
+### What is the maximum unemployment benefit in South Carolina in 2026?
+
+DEW lists the maximum as $350 a week before taxes, and the minimum as $42 a week.
+
+### What is the phone number for South Carolina unemployment?
+
+DEW's call center number is 1-866-831-1724 (TTY 711). For the fastest service, DEW recommends going online through MyBenefits, which is available 24 hours a day.
+
+### Do I need to tell DEW when I find a new job?
+
+DEW says you don't need to call when you start a new full-time job. Just stop filing weekly certifications. If you start in the middle of a week, report your earnings for that week on your final certification.
+
+
+## Sources
+
+- South Carolina Department of Employment and Workforce, Claimant Handbook (as of September 3, 2025): https://dew.sc.gov/sites/dew/files/Documents/ClaimantHandbook_Asof9.3.2025.pdf
+- South Carolina Department of Employment and Workforce, Weekly Benefit Amount (2026): https://dew.sc.gov/individuals/how-unemployment-insurance-works/weekly-benefit-amount
+- South Carolina Department of Employment and Workforce, Before You Apply / Applying for Benefits (2026): https://www.dew.sc.gov/index.php/individuals/applying-benefits
+- South Carolina Code of Laws, Title 41, Chapter 35 (Sections 41-35-40, 41-35-50 and 41-35-120): https://www.scstatehouse.gov/code/t41c035.php
+- Internal Revenue Service, Unemployment Compensation (2026): https://www.irs.gov/individuals/employees/unemployment-compensation
+`,
+  },
+  {
     slug: 'unemployment-denied-identity-not-verified-id-me-what-to-do-2026',
     title: "Unemployment Denied Because Your Identity Couldn't Be Verified? Your Questions Answered",
     description: "Claim held or denied over identity verification? Learn why ID checks fail, your non-digital options, document lists, deadlines and how to appeal.",
