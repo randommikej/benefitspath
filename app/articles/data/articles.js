@@ -4,6 +4,139 @@
 
 export const articles = [
   {
+    slug: 'fired-for-failing-drug-test-can-you-get-unemployment-2026',
+    title: 'Fired for Failing a Drug Test? When You Can Still Get Unemployment',
+    description: "Fired after a positive drug test? Learn when states deny unemployment, what employers must prove, how prescriptions and cannabis are handled, and how to appeal.",
+    author: 'BenefitsPath Editorial Team',
+    publishedAt: '2026-12-05',
+    updatedAt: '2026-12-05',
+    category: 'Unemployment Eligibility',
+    tags: ['fired for failing drug test', 'drug test unemployment', 'positive drug test', 'misconduct', 'medical marijuana', 'unemployment denial', 'unemployment appeal'],
+    readTime: '9 min read',
+    content: `
+**Sometimes, yes.** A failed drug test often leads to a denial, but it is not automatic. States usually expect the employer to show there was a drug policy you knew about, that the test was done properly, and that the result was a confirmed positive. If the test was handled badly, the policy was unclear, or a prescription explains the result, you may still qualify, so apply and tell the state your side.
+
+*This is general information, not legal advice. Unemployment rules are set by each state and can change. Confirm the details for your own claim with your state unemployment agency.*
+
+## Why does a failed drug test affect unemployment at all?
+
+Unemployment insurance is meant for people who lost their job through no fault of their own. When an employer fires someone for breaking a work rule on purpose, states call that "misconduct," and misconduct can disqualify you.
+
+Some states write drug tests directly into their unemployment law. Others treat a failed test as a broken work rule and judge it under their general misconduct rules. Either way, the state looks at the facts of your case. The employer's decision to fire you does not decide your unemployment claim. The state agency makes that call, and the employer usually has to prove its side.
+
+## What do states look for after a positive test?
+
+The details differ, but three official sources show the kind of proof states expect.
+
+### Texas: a list of what the employer must show
+
+The Texas Workforce Commission's Appeals Policy and Precedent Manual lists what an employer must present to prove that a positive drug test was misconduct. According to the manual (TWC, precedent under MC 485.46), the employer must present:
+
+- A policy that prohibits a positive drug test, and proof that you acknowledged getting it
+- Evidence that you agreed to be tested under that policy
+- Documents showing the chain of custody of your sample was kept
+- Lab documents showing the first test was confirmed by a more precise lab method (gas chromatography/mass spectrometry)
+- A result stated as positive above a set test threshold
+
+The manual says evidence of these elements is enough to overcome a worker's sworn denial of drug use. So if the employer brings all of it, simply saying "I didn't use drugs" usually won't win. But if a piece is missing, such as no signed policy or no confirmation test, that gap matters.
+
+For drivers and others tested under U.S. Department of Transportation (DOT) rules, the same TWC manual says a positive result certified by a Medical Review Officer (MRO) is presumed to cover the chain-of-custody and lab pieces. The employer still has to show the policy you acknowledged and that you consented to testing.
+
+### Florida: a "positive, confirmed" test
+
+Florida's law lists drug use "as evidenced by a positive, confirmed drug test" as a type of misconduct that disqualifies a worker (Florida Statutes, section 443.101, 2025).
+
+Florida also gives employers with an official drug-free workplace program a legal advantage. Under the same section, test results and chain-of-custody records from a licensed and approved lab create a "rebuttable presumption" of drug use. Rebuttable means you can still challenge it with your own evidence. This presumption is tied to employers that have a drug-free workplace program under Florida's workers' compensation law.
+
+How long does a Florida misconduct denial last? According to section 443.101 (2025), it lasts until you go back to work and earn at least 17 times your weekly benefit amount, and for no more than 52 weeks. The state decides the length case by case based on the circumstances.
+
+### Pennsylvania: a lawful test that follows the policy
+
+Pennsylvania's claimant guide says, "The UC Law provides for the denial of benefits for failure to submit (to) and/or pass a drug or alcohol test, provided the test is lawful and not in disagreement with an existing labor agreement" (Pennsylvania Department of Labor and Industry, UCP-41).
+
+The same guide puts the burden on the worker in these cases: to stay eligible, "the claimant must show that the test was unlawful, violated an existing labor agreement, or was inaccurate." Notice that Pennsylvania covers alcohol tests and refusing to take a test, not just failing one.
+
+## When might you still qualify?
+
+Every case is different, but these situations are worth raising with the state:
+
+- **There was no clear written policy,** or you never received or signed it.
+- **The test wasn't confirmed.** Many cases turn on whether a quick screening result was confirmed by a lab.
+- **The chain of custody is unclear.** If no one can show who handled your sample and when, say so.
+- **A prescription explains the result.** Tell the state what you take and who prescribed it.
+- **The test didn't follow the employer's own policy,** such as a random test the policy didn't allow.
+- **The test broke a union contract.** In Pennsylvania, a test that conflicts with a labor agreement can't be the basis for a denial.
+- **You were fired for something else.** If the real reason was different, the drug test rules may not apply at all.
+
+## What if you have a prescription?
+
+If your job is covered by DOT testing rules (for example, many commercial truck and bus drivers), a Medical Review Officer reviews any non-negative result before it goes to your employer. Under federal rules, if the MRO finds "a legitimate medical explanation," the MRO "must verify the test result as negative" (49 CFR 40.137, 2026). You carry the burden of showing that explanation, so have your prescription information ready when the MRO calls.
+
+For non-DOT jobs, the process depends on your employer's policy and state law. Either way, if a prescription played a role, tell the unemployment agency and bring proof such as a pharmacy label or a note from your doctor.
+
+## What about marijuana in a state where it's legal?
+
+This is one of the least settled areas, and the answer depends heavily on your state and your job.
+
+For DOT-covered jobs, the federal rules are strict. Marijuana "can never be the basis for a legitimate medical explanation" for a positive DOT test, even if your state allows it (49 CFR 40.137, 2026).
+
+For other jobs, results vary. In one Pennsylvania case, the Commonwealth Court upheld unemployment benefits for a medical marijuana patient who was fired after a positive random test. The employer's drug policy was unclear about medical marijuana, and the worker had given the MRO a valid patient ID card (SHRM, reporting on Pittsburgh Water and Sewer Authority v. Unemployment Compensation Board of Review, 2020). That doesn't mean every medical cannabis user will win, but it shows the policy's wording and your documentation can matter.
+
+If you have a state medical cannabis card, include it with your claim or appeal.
+
+## What should you do right now?
+
+Use this checklist in the first few days after you are let go:
+
+1. **File your claim anyway.** Don't decide for the state that you're ineligible. Answer the separation questions honestly.
+2. **Ask for your test result in writing.** Ask your employer or the testing company for the result, the lab report and the drug policy.
+3. **Find the policy you signed.** Check your onboarding papers or employee handbook.
+4. **Write down a timeline.** Note when and where you were tested, who collected the sample, whether it was sealed in front of you, and when you were told the result.
+5. **Gather medical proof.** Collect prescriptions, pharmacy records or your medical cannabis card, if any apply.
+6. **If you're under DOT rules, act fast on a retest.** Federal rules give you "72 hours from the time of notification" to ask the MRO to test your split specimen (49 CFR 40.171, 2026).
+7. **Keep filing weekly claims** while your case is reviewed. If you stop filing, you may not be paid for those weeks even if you later win.
+
+## What if your claim is denied?
+
+You can usually appeal. Look for the deadline on your determination notice. Appeal deadlines are short, and missing one can end your case.
+
+At the hearing, focus on facts you can prove. Did the employer show the signed policy? Was there a lab confirmation? Is there chain-of-custody paperwork? Ask to see each document and point out what is missing. Bring your own records and any witnesses.
+
+Our step-by-step guide on [how to appeal an unemployment denial](/how-to-appeal-unemployment-denial) explains how hearings work, and our article on [being fired for misconduct](/articles/fired-for-misconduct-can-you-collect-unemployment-2026) covers how states judge other firing reasons. If you'd like help from a professional, you can find an employment attorney through BenefitsPath on our [legal help page](/legal-help).
+
+## Frequently asked questions
+
+### Can I get unemployment if I refused a drug test?
+
+It depends on your state. Pennsylvania's guide says benefits can be denied for "failure to submit (to)" a lawful drug or alcohol test (Pennsylvania Department of Labor and Industry, UCP-41). If you refused because the test wasn't allowed under the policy or a union contract, explain that to the state.
+
+### Does a failed alcohol test count the same as a drug test?
+
+In some states, yes. Pennsylvania's rule covers both drug and alcohol tests. Check your own state's rules.
+
+### Will my employer have to prove the test was accurate?
+
+Often, the employer has to show the test was done properly. Texas, for example, expects a signed policy, consent, chain of custody, lab confirmation and a result above a threshold. But some states, like Pennsylvania, put more of the burden on the worker to show the test was unlawful or inaccurate.
+
+### How long will a misconduct denial last?
+
+It varies. In Florida, a misconduct denial lasts until you return to work and earn at least 17 times your weekly benefit amount, and no longer than 52 weeks (Florida Statutes, section 443.101, 2025). Other states use different rules.
+
+### Should I still file if I think I'll be denied?
+
+Yes. Filing costs nothing. The state, not your employer, decides, and a denial can usually be appealed.
+
+## Sources
+
+- Texas Workforce Commission, Appeals Policy and Precedent Manual (Misconduct, MC 485.46): https://www.twc.texas.gov/sites/default/files/appeals/docs/appeals-policy-precedent-manual-twc.pdf
+- Florida Statutes, Section 443.101, Disqualification for benefits (2025): https://www.flsenate.gov/Laws/Statutes/2025/443.101
+- Pennsylvania Department of Labor and Industry, UCP-41, Unemployment Compensation Eligibility Issues: https://pa.gov/content/dam/copapwp-pagov/en/dli/documents/uc/ucp-forms/ucp-41.pdf
+- Code of Federal Regulations, 49 CFR 40.137 (MRO verification of test results): https://www.law.cornell.edu/cfr/text/49/40.137
+- Code of Federal Regulations, 49 CFR 40.171 (split specimen testing requests): https://www.law.cornell.edu/cfr/text/49/40.171
+- SHRM, Pennsylvania Court Affirms Unemployment Benefits for Medical Marijuana User (2020): https://www.shrm.org/topics-tools/employment-law-compliance/pennsylvania-court-affirms-unemployment-benefits-medical-marijuana-user
+`,
+  },
+  {
     slug: 'how-to-file-unemployment-south-carolina-2026-guide',
     title: "How to File for Unemployment in South Carolina: 2026 Step-by-Step Guide",
     description: "File for South Carolina unemployment step by step: MyBenefits, the $42-$350 weekly benefit, 20-week limit, two SCWOS job searches and 10-day appeals.",
