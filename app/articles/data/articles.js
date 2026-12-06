@@ -4,6 +4,162 @@
 
 export const articles = [
   {
+    slug: 'missed-resea-appointment-unemployment-benefits-stopped-what-to-do-2026',
+    title: 'Missed Your RESEA Appointment? How to Get Your Unemployment Benefits Back on Track',
+    description: "Missed a required RESEA unemployment appointment? Learn why payments stop, how to reschedule, what states require, and how to appeal a denial.",
+    author: 'BenefitsPath Editorial Team',
+    publishedAt: '2026-12-06',
+    updatedAt: '2026-12-06',
+    category: 'Unemployment Appeals',
+    tags: ['RESEA appointment', 'missed RESEA', 'unemployment benefits stopped', 'reemployment services', 'unemployment denial', 'reschedule unemployment appointment', 'unemployment appeal'],
+    readTime: '8 min read',
+    content: `
+**If you missed a RESEA appointment, your weekly payments may be put on hold, but in many states you can get them going again.** Contact the office listed on your appointment letter right away, ask to reschedule, and explain why you missed it. In states like Indiana and Oklahoma, payments start again after you go to the rescheduled meeting. If you get a denial notice, you can usually appeal it.
+
+*This is general information, not legal advice. RESEA rules are set by each state and can change. Confirm the details for your own claim with your state unemployment agency.*
+
+## What is a RESEA appointment, and why did I get one?
+
+RESEA stands for Reemployment Services and Eligibility Assessment. It is a federal program run by state workforce agencies, usually through local American Job Centers.
+
+According to the U.S. Department of Labor (DOL), RESEA mainly targets people who are likely to use up their unemployment benefits before finding work. States can also pick other people getting regular unemployment. Getting selected does not mean you did anything wrong. California's Employment Development Department (EDD) puts it simply: "You were chosen because a career coach may be able to help you."
+
+The meeting has two jobs, according to DOL:
+
+- **A check on your eligibility.** A staff member reviews whether you still qualify, usually by asking whether you are working and looking at your work search.
+- **Help finding work.** You build a reemployment plan, get job market information, and learn about training and other services.
+
+## Do I really have to go?
+
+Yes. DOL says that once you are selected, "a claimant's participation in RESEA is mandatory," and not finishing the services "may affect the claimant's UI benefits."
+
+States word this in different ways:
+
+- **Oklahoma** says people who are selected "must attend all appointments to receive unemployment benefits" (Oklahoma Employment Security Commission, 2026).
+- **Virginia** warns that skipping RESEA without good cause "may result in a delay or denial of your unemployment benefits" (Virginia Employment Commission, 2026).
+- **Indiana** says that if you don't take part without good cause, that "will likely result in disruption of UI benefits" (Indiana Department of Workforce Development, 2026).
+
+## What happens after a missed appointment?
+
+The answer depends on your state. Most states fall into one of two patterns.
+
+### Pattern 1: Payments stop until you attend
+
+Some states pause your payments and start them again once you finish the meeting.
+
+- **Indiana:** "Your weekly unemployment benefit payments will stop until after you have participated in the meeting." Indiana's FAQ adds that your suspension "should be lifted within a week after you participate" (Indiana DWD, 2026).
+- **Oklahoma:** If a missed appointment puts a hold on your claim, you have to contact the office on your letter, reschedule, and "attend that appointment to reinstate your UI benefits" (OESC, 2026).
+
+### Pattern 2: The state decides whether you had a good reason
+
+Other states look at why you missed the meeting and decide whether you can keep your benefits.
+
+- **Washington:** The Employment Security Department (ESD) sends you a questionnaire asking why you missed it, and you must fill it out and send it back. If ESD doesn't find a good reason, it says it "may deny your unemployment benefits and you may have to repay some or all of the benefits you received" (Washington ESD, 2026).
+
+This second pattern is the more serious one, because a denial can lead to an overpayment you're asked to pay back. That's why the reason you give, and how quickly you give it, matters.
+
+## What should I do right now? A step-by-step plan
+
+### Step 1: Find your appointment letter
+
+Your notice tells you which office or job center to contact. Indiana tells people to email the staff member named in their RESEA letter. Oklahoma and California tell people to contact the office or job center listed on the notice. If you can't find the letter, log in to your state's unemployment account or call your state agency.
+
+### Step 2: Contact that office today
+
+Don't wait for the next week's payment to fail. Call or email right away and say you missed your RESEA appointment and want to reschedule. Write down the date, time, the name of the person you talked to, and what they told you. If you email, save a copy.
+
+### Step 3: Explain your reason clearly and briefly
+
+Say what happened in a sentence or two. Common reasons people give include:
+
+- You were sick, or a family member had an emergency
+- You were at a job interview or started a new job
+- You never got the letter, or it went to an old address
+- A technical problem kept you from joining a phone or video meeting
+
+States decide what counts as "good cause," so there's no guaranteed list. Keep any proof you have, like a doctor's note, an interview confirmation email, or a screenshot of an error message.
+
+### Step 4: Go to the rescheduled meeting and come prepared
+
+This one is important. In Indiana and Oklahoma, going to the rescheduled meeting is what gets your payments started again, and missing a second time makes things harder to fix. Treat the new date as a must-attend.
+
+Indiana's checklist is a good example of what to bring and do:
+
+- Watch any required RESEA videos before the meeting
+- Finish your state job-board registration (Indiana uses Indiana Career Connect)
+- Bring your last 4 weeks of work search records
+- Bring a valid state or federal photo ID
+
+Your state may ask for different things, so read your notice carefully.
+
+### Step 5: Keep filing your weekly claims
+
+Unless your state tells you otherwise, keep filing your weekly claim (sometimes called certifying) while you sort this out. If the hold is lifted, weeks you claimed may still be payable. Weeks you never claimed usually can't be paid later. Ask your state agency how this works for your claim.
+
+### Step 6: If you get a denial notice, appeal before the deadline
+
+If your state sends a written decision denying benefits, read it carefully. It will list your appeal deadline. Indiana notes that you can appeal by the date on the determination notice. These deadlines are often short.
+
+Our guide on [how to appeal an unemployment denial](/how-to-appeal-unemployment-denial) walks you through the process, and our [appeal letter example](/unemployment-appeal-letter-example) shows how to explain what happened in writing. If you'd like a professional to look at your case, you can find an employment attorney through BenefitsPath on our [legal help page](/legal-help).
+
+## Can I reschedule before I miss it?
+
+Usually yes, but states limit how many times and how. If you know ahead of time that you can't make it, rescheduling early is much safer than missing it.
+
+- **Indiana:** You can ask to reschedule one time. Your email must be time-stamped before the meeting time.
+- **Virginia:** You may reschedule your first RESEA appointment once, with good cause. Contact your Reemployment Specialist before the scheduled time.
+- **Washington:** You can reschedule each appointment twice, and you must give a reason. A third try sends you to your WorkSource office.
+- **California:** You can move your appointment within the same week by calling the job center on your notice.
+- **Oklahoma:** Contact the office before the appointment date. A valid reason or good cause is required.
+
+Washington also says that if it finds your reason for rescheduling isn't good, it may deny benefits or ask you to repay them. So even when you reschedule, give a real reason.
+
+## Can I be excused from RESEA altogether?
+
+Some states excuse certain people. Indiana, for example, lists waiver reasons that include being in approved training, having a return-to-work date within 60 days, being a member of a union hiring hall, or moving out of state (Indiana DWD, 2026). If one of these might fit you, ask your state before your appointment date. Don't just skip it and assume you're excused.
+
+## How do I avoid this happening again?
+
+- **Keep your mailing address and email up to date** with your state agency. Many RESEA notices go out by mail.
+- **Check your online account and spam folder** often while you're getting benefits.
+- **Keep a simple work search log** every week, so you're ready if you're asked for records.
+- **Put every appointment in your phone** with a reminder the day before.
+
+If you're worried about money while your payments are on hold, our article on [covering rent and bills while you wait for unemployment](/articles/waiting-for-first-unemployment-payment-how-to-cover-rent-utilities-bills-2026) has practical ideas.
+
+## Frequently asked questions
+
+### Does a missed RESEA appointment mean I've lost my benefits for good?
+
+Not always. In states like Indiana and Oklahoma, payments start again after you go to a rescheduled meeting. In other states, like Washington, the agency decides whether you had a good reason, and a denial is possible. If you're denied, you can usually appeal.
+
+### I never got the appointment letter. What should I do?
+
+Contact your state agency or the job center right away and explain that. Ask them to check the address they have on file and to reschedule. Keep a record of the call or email.
+
+### Will I have to pay back benefits?
+
+It's possible in some states. Washington says it may ask you to repay some or all benefits if it finds you didn't have a good reason. If you get an overpayment notice, read our guide on [what to do about an unemployment overpayment notice](/articles/unemployment-overpayment-notice-what-to-do).
+
+### Is RESEA a sign the state thinks I'm committing fraud?
+
+No. DOL describes RESEA as a program for people who are likely to run out of benefits before finding work. California says you were chosen because a career coach may be able to help you.
+
+### Can I do the RESEA meeting by phone or video?
+
+It depends on your state and your local office. Check your notice, or ask the office listed on it.
+
+## Sources
+
+- U.S. Department of Labor, Employment and Training Administration, Reemployment Services and Eligibility Assessment Grants (RESEA): https://www.dol.gov/agencies/eta/american-job-centers/RESEA
+- Indiana Department of Workforce Development, Reemployment Service and Eligibility Assessment (RESEA): https://www.in.gov/dwd/indiana-unemployment/resea/
+- Oklahoma Employment Security Commission, RESEA Program: https://oklahoma.gov/oesc/individuals/unemployment/resea.html
+- Washington Employment Security Department, WorkSource appointment scheduler help: https://esd.wa.gov/RESEA-help
+- Virginia Employment Commission, What is RESEA?: https://vec.virginia.gov/resea-program
+- California Employment Development Department, RESEA: https://www.edd.ca.gov/resea
+`,
+  },
+  {
     slug: 'fired-for-failing-drug-test-can-you-get-unemployment-2026',
     title: 'Fired for Failing a Drug Test? When You Can Still Get Unemployment',
     description: "Fired after a positive drug test? Learn when states deny unemployment, what employers must prove, how prescriptions and cannabis are handled, and how to appeal.",
