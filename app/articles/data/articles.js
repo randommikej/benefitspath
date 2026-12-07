@@ -4,6 +4,177 @@
 
 export const articles = [
   {
+    slug: 'laid-off-in-december-health-insurance-start-january-1-special-enrollment-2027',
+    title: 'Laid Off in December? How to Get Health Insurance That Starts January 1, 2027',
+    description: "Laid off in December? Learn how a job-loss Special Enrollment Period can start your health plan January 1, 2027, even after the December 15 deadline.",
+    author: 'BenefitsPath Editorial Team',
+    publishedAt: '2026-12-07',
+    updatedAt: '2026-12-07',
+    category: 'Health Insurance',
+    tags: ['health insurance after layoff', 'special enrollment period', 'open enrollment 2027', 'December 15 deadline', 'COBRA vs Marketplace', 'HealthCare.gov', 'job loss health coverage'],
+    readTime: '9 min read',
+    content: `
+**If you lost your job in December, you may still be able to have new health insurance start on January 1, 2027, even after the December 15 open enrollment cutoff.** That's because losing job-based coverage gives you a separate Special Enrollment Period, and it follows different start-date rules than open enrollment. The key is to find out the exact date your work coverage ends, then pick a plan on or before that date.
+
+*This is general information, not legal or tax advice. Health insurance and enrollment rules can change, and state-run marketplaces may set their own dates. Confirm the details for your situation with HealthCare.gov, your state marketplace, or your state Medicaid agency.*
+
+## Why does December timing matter so much?
+
+Most people hear about one deadline at the end of the year: open enrollment. According to HealthCare.gov (2026), open enrollment for 2027 coverage runs from November 1 to January 15. But there's a catch. December 15 is the last day to enroll or change plans for coverage that starts January 1. If you enroll through open enrollment between December 16 and January 15, HealthCare.gov says your coverage starts February 1, as long as you pay your first premium.
+
+For someone who was just laid off, a one-month gap in January can mean paying full price for a doctor visit or prescription, or going without care.
+
+The good news: open enrollment is not your only option. Losing job-based health coverage is a "qualifying life event." It opens a Special Enrollment Period (SEP) that can run at the same time as open enrollment.
+
+## What is the difference between open enrollment and a Special Enrollment Period?
+
+Here is the simple version:
+
+- **Open enrollment** is the yearly window when anyone can sign up for a Marketplace plan. You don't need a reason.
+- **A Special Enrollment Period** is a window you get because something changed in your life, such as losing job-based coverage.
+
+The Centers for Medicare and Medicaid Services (CMS, 2026) explains that SEPs let people enroll outside open enrollment, "as well as during OE for an earlier coverage start date." In other words, if you lose job coverage in December, the SEP may get you an earlier start date than open enrollment would.
+
+## When would my new coverage start if I use the job-loss Special Enrollment Period?
+
+CMS (2026) describes two common situations:
+
+1. **Your coverage hasn't ended yet.** If you pick a new plan on or before the last day of your current coverage, your new coverage starts the first of the month after your old coverage ends.
+2. **Your coverage already ended.** For many SEPs, coverage starts the first day of the month after you pick a plan.
+
+You can report the loss of coverage up to 60 days before it happens. After it ends, you generally have up to 60 days to pick a plan, according to CMS (2026).
+
+### Example: laid off December 10, work coverage ends December 31
+
+- **Pick a plan by December 31 using the job-loss SEP:** your new plan can start January 1.
+- **Wait and enroll on January 8 through open enrollment only:** your plan would start February 1.
+- **Pick a plan on January 8 using the job-loss SEP:** for many SEPs, coverage starts the first of the month after plan selection, so this would also usually be February 1.
+
+The lesson: **if your work coverage ends December 31, try to pick your new plan before December 31.** Don't assume the December 15 deadline has already shut you out.
+
+## How do I find out when my job-based coverage ends?
+
+Don't guess. Some employer plans end coverage on your last day of work. Others run through the end of that month. Ask your former employer's HR or benefits office, or check your separation paperwork, for:
+
+- The exact date your medical, dental and vision coverage ends
+- Whether any family members on your plan lose coverage on the same date
+- When you'll get your COBRA election notice
+
+Write the date down. Every deadline in this article depends on it.
+
+## What do I need to do when I apply on HealthCare.gov?
+
+When you fill out your application, answer "yes" when it asks whether you lost (or will lose) health coverage. The site will check if you qualify for an SEP.
+
+### Be ready to upload proof
+
+CMS (2026) says the federal Marketplace requires people using the loss-of-coverage SEP to submit documents showing they lost qualifying coverage in the past 60 days or will lose it in the next 60 days. You have 30 days after picking a plan to submit them. Your plan selection is put on hold until the documents are accepted, and you can't make your first payment until then.
+
+Helpful documents might include:
+
+- A letter from your employer or insurer showing the date coverage ends
+- A COBRA election notice
+- A termination or layoff letter that mentions benefits ending
+
+**Upload documents online if you can.** CMS (2026) notes that uploading is the fastest and easiest way. Then pay your first premium as soon as you're allowed. Your coverage won't start until it's paid.
+
+## Should I take COBRA instead?
+
+COBRA lets you keep your same employer plan for a while, but you usually pay much more. According to the U.S. Department of Labor (2026):
+
+- You have **at least 60 days** to decide whether to elect COBRA.
+- After a job loss (for reasons other than gross misconduct), COBRA generally lasts **up to 18 months**.
+- Your premium can't be more than **102% of the plan's total cost**. That includes the share your employer used to pay.
+- Plans must give you **at least 45 days** to make your first payment after you elect.
+
+COBRA can make sense if you're in the middle of treatment, have met a big deductible for the year, or need to keep specific doctors. For many people on a reduced income, a Marketplace plan with savings may cost less. You can compare both. For a deeper look, see our [COBRA health insurance guide](/articles/cobra-health-insurance-after-job-loss-2026-guide).
+
+### Can I switch from COBRA to a Marketplace plan later?
+
+It depends on timing. HealthCare.gov (2026) says:
+
+- **During open enrollment** (through January 15 for 2027 coverage), you can switch from COBRA to a Marketplace plan for any reason.
+- **Outside open enrollment**, you can switch if your COBRA is running out, or if you're still within 60 days of losing your job-based coverage.
+- **If you drop COBRA early on your own** after those windows, that doesn't count as a qualifying event. You'd usually have to wait until the next open enrollment.
+
+## Does my unemployment check count as income for Marketplace savings?
+
+Yes. HealthCare.gov (2026) tells applicants to "include all unemployment compensation that you get from your state" when estimating income. Your savings are based on your expected household income for 2027, not on whether you have a job.
+
+That means you'll need to make your best estimate of 2027 income, including:
+
+- Unemployment benefits you expect to receive in 2027
+- Any wages from a new job you expect to start
+- A spouse's income, if you file taxes together
+
+If your income changes during the year, update your application. Reporting changes helps you avoid owing money back at tax time. Not sure how much you'll get from unemployment? Our [unemployment benefits calculator](/unemployment-benefits-calculator) can give you a rough estimate.
+
+### Is financial help smaller than it used to be?
+
+For some people, yes. KFF (2026) reports that the enhanced premium tax credits expired at the end of 2025. Since then, people with income above 400% of the federal poverty level no longer qualify for financial help. Many people with lower incomes still qualify for premium tax credits, so it's worth applying and seeing the actual numbers before you decide.
+
+## What if my income is very low right now?
+
+You may qualify for Medicaid, or your children may qualify for CHIP. HealthCare.gov (2026) says that if you qualify for Medicaid or CHIP, you can enroll any time of year, and coverage can start right away. You don't have to wait for open enrollment or an SEP.
+
+If you're on COBRA and apply for Medicaid, HealthCare.gov advises waiting for a final decision on Medicaid or CHIP before ending your COBRA coverage. You can read more in our guide to [Medicaid after job loss](/articles/medicaid-after-job-loss-health-coverage-work-requirement-2026).
+
+## What about my spouse's employer plan?
+
+Losing your job may also let you join a spouse's or parent's employer plan mid-year. But this window is often shorter. The U.S. Department of Labor (2026) notes that you usually have **only 30 days** from the date you lose coverage to request special enrollment in another employer plan. Ask your spouse's HR department right away.
+
+## Do these dates apply in my state?
+
+The dates in this article are for states that use HealthCare.gov. Some states run their own marketplaces and can set their own open enrollment dates. If your state has its own site, check its deadlines directly. HealthCare.gov will send you to your state's site if you enter a ZIP code from a state with its own marketplace.
+
+## Quick December checklist
+
+- Ask HR for the exact date your health coverage ends
+- Save any letter showing that date
+- File your unemployment claim if you haven't yet (benefits count toward your income estimate)
+- Compare a Marketplace plan with your COBRA cost
+- Apply and pick a plan **before** your work coverage ends, if you can
+- Upload proof of lost coverage within 30 days of picking a plan
+- Pay your first premium as soon as you're allowed
+- If your income is very low, apply for Medicaid or CHIP, which you can do any time
+- If you're joining a spouse's employer plan, contact their HR within 30 days
+
+If your unemployment claim was denied, that's a separate issue from health insurance, but it can affect your income estimate. Our guide on [how to appeal an unemployment denial](/how-to-appeal-unemployment-denial) walks through the steps, and you can also find an employment attorney through BenefitsPath.
+
+## Frequently asked questions
+
+### I missed the December 15 deadline. Is January 1 coverage still possible?
+
+It may be. If you're losing job-based coverage, the Special Enrollment Period has its own start-date rules. According to CMS (2026), if you pick a plan on or before the last day of your current coverage, your new plan starts the first of the month after the old coverage ends. For coverage ending December 31, that's January 1.
+
+### Can I sign up before my work coverage actually ends?
+
+Yes. CMS (2026) says you can report a loss of coverage up to 60 days before it happens. Signing up early is often the best way to avoid a gap.
+
+### What happens if I don't upload my documents?
+
+On the federal Marketplace, your plan selection is put on hold until your documents are accepted, and you can't pay your first premium or use the coverage until then, according to CMS (2026). If eligibility can't be confirmed, the plan selection may be canceled.
+
+### I quit my job. Do I still qualify for the Special Enrollment Period?
+
+Generally, yes. The SEP is based on losing job-based health coverage, not on why your job ended. CMS (2026) says you usually don't qualify if you voluntarily dropped the coverage itself or lost it for not paying premiums. Losing coverage because you left a job is different from cancelling your health plan while you still have the job.
+
+### Who can I call with questions?
+
+HealthCare.gov lists the Marketplace Call Center at 1-800-318-2596 (TTY: 1-855-889-4325). If your state runs its own marketplace, contact that marketplace directly.
+
+## Sources
+
+- HealthCare.gov, Dates and deadlines for 2027 health insurance: https://www.healthcare.gov/quick-guide/dates-and-deadlines/
+- HealthCare.gov, COBRA coverage and the Marketplace: https://www.healthcare.gov/unemployed/cobra-coverage/
+- HealthCare.gov, What to include as income: https://www.healthcare.gov/income-and-household-information/income/
+- HealthCare.gov, Special Enrollment Period list: https://www.healthcare.gov/sep-list/
+- Centers for Medicare and Medicaid Services, Special Enrollment Periods (March 2026): https://www.cms.gov/files/document/special-enrollment-periods-march-2026.pdf
+- U.S. Department of Labor, Employee Benefits Security Administration, A Worker's Guide to Health Benefits Under COBRA: https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/publications/workers-guide-health-benefits-cobra
+- KFF, What We Know So Far About 2026 ACA Marketplace Enrollment, Premiums, and Deductibles (May 2026): https://www.kff.org/affordable-care-act/what-we-know-so-far-about-2026-aca-marketplace-enrollment-premiums-and-deductibles/
+`,
+  },
+  {
     slug: 'missed-resea-appointment-unemployment-benefits-stopped-what-to-do-2026',
     title: 'Missed Your RESEA Appointment? How to Get Your Unemployment Benefits Back on Track',
     description: "Missed a required RESEA unemployment appointment? Learn why payments stop, how to reschedule, what states require, and how to appeal a denial.",
