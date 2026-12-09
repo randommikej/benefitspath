@@ -4,6 +4,150 @@
 
 export const articles = [
   {
+    slug: 'should-you-wait-until-january-2027-to-file-unemployment-benefit-increases',
+    title: 'Should You Wait Until January to File for Unemployment? What the 2027 Benefit Increases Really Mean',
+    description: "Some states raise unemployment maximums for 2027 claims. Learn who actually gains by waiting until January to file, and why most people should file now.",
+    author: 'BenefitsPath Editorial Team',
+    publishedAt: '2026-12-09',
+    updatedAt: '2026-12-09',
+    category: 'Unemployment News',
+    tags: ['when to file unemployment', '2027 unemployment benefit increase', 'maximum weekly benefit', 'New Jersey unemployment 2027', 'Michigan unemployment 2027', 'Alaska unemployment 2027', 'base period'],
+    readTime: '9 min read',
+    content: `
+**For most people who lose a job in December, waiting until January to file for unemployment is not worth it.** A few states are raising their maximum weekly benefit for claims filed in 2027, but the higher cap only helps people whose past wages were high enough to hit it, and the extra money is often small. Meanwhile, every week you wait is usually a week you can't be paid for, so the safest move for most people is to file in the week your job ends.
+
+*This is general information, not legal or financial advice. Unemployment rules and dollar amounts change, and every state sets its own. Confirm the details for your situation with your state unemployment agency before you decide anything.*
+
+## Why are people asking whether to wait until January?
+
+Several states adjust their unemployment benefit amounts at the start of each year. For 2027, three states have published official increases that apply to new claims filed in the new year:
+
+- **New Jersey:** The maximum weekly benefit rises from $905 to $937, according to the New Jersey Department of Labor and Workforce Development's rate information page (2026). The department's rule notice published in fall 2026 says the new rate applies to unemployment claims "commencing on or after January 1, 2027."
+- **Michigan:** The maximum weekly benefit rises from $530 to $614 on January 1, 2027, according to the Michigan Unemployment Insurance Agency (2026). Michigan law (MCL 421.27) sets the new amounts "for a claim filed on or after January 1, 2027," along with $26 for each dependent, up to five.
+- **Alaska:** The maximum weekly benefit rises from $370 to $470 for new claims filed on or after January 3, 2027, according to the Alaska Department of Labor and Workforce Development (page updated December 3, 2026). The dependent allowance also rises from $24 to $72 per child per week, for up to three children.
+
+All three agencies make the same point: these changes apply to **new** claims. Alaska's page states that claims filed before January 3, 2027 "will continue with the benefit amounts set when the claim was established." In plain terms, if you file in December 2026, the 2026 maximum usually follows that claim for its whole benefit year.
+
+That's why some people wonder if they should hold off. But a higher maximum is not the same as a higher check for you.
+
+## Will the higher maximum actually change my weekly check?
+
+Only if your past wages were high enough that the old cap was limiting you. Most states figure your weekly benefit from what you earned during a past period of work, then stop at the state maximum. If your formula result is already below the old maximum, raising the maximum does nothing for you.
+
+Here is how that works in two of the states with January increases.
+
+### New Jersey example
+
+The New Jersey Department of Labor (2026) says it calculates your weekly benefit rate "at 60% of the average weekly wage you earned during the base year," up to the maximum.
+
+- To hit the 2026 cap of $905, your average weekly wage would need to be about $1,508 or more (because 60% of $1,508 is about $905).
+- If you averaged $1,000 a week, your rate would be about $600 whether you file in December or January. Waiting gains you nothing.
+- Even for top earners, the most the cap change can add is $32 a week ($937 minus $905).
+
+### Michigan example
+
+Under Michigan law (MCL 421.27), your weekly benefit rate is 4.1% of your wages in the highest-paid quarter of your base period, plus a dependent amount, up to the maximum.
+
+- To reach the 2026 cap of $530 before dependents, you would need roughly $12,927 or more in your best quarter (4.1% of $12,927 is about $530).
+- If your best quarter was $9,000, your base rate is about $369, so the cap change would not raise it.
+- For higher earners, the increase is up to $84 a week, and the dependent amount also goes up for 2027 claims. That can be a real difference, which is why Michigan is the state where the question deserves the most careful thought.
+
+If you want a quick estimate of your own number, try the [BenefitsPath unemployment benefits calculator](/unemployment-benefits-calculator). It gives a rough estimate only; your state's official notice is what counts.
+
+## What do I lose if I wait to file?
+
+This is the part people often miss. In general, your claim starts in the week you file, not the week you lost your job.
+
+For example, the New Jersey Department of Labor (2026) says, "Usually, your claim is dated the Sunday of the week you filed." Weeks before that date are generally not part of the claim. The U.S. Department of Labor (2026) also tells workers to contact their state program "as soon as possible after becoming unemployed."
+
+So if you were laid off on December 11 and waited until January to file, you could give up about three weeks of benefits. Compare that with the possible gain:
+
+- **New Jersey top earner:** up to $32 more a week. Losing three weeks of a $905 benefit (about $2,715) is far more than 26 weeks of a $32 increase ($832).
+- **Michigan top earner:** up to $84 more a week. Over a long claim that could add up, but only if you stay unemployed for many weeks. If you find work quickly, the weeks you skipped are simply gone.
+
+Some states let you backdate a claim if you had a good reason for filing late, but the rules are strict and vary. Don't count on it.
+
+## Are there other reasons the filing date matters?
+
+Yes. Two more things can change depending on whether you file in December or January.
+
+### Your base period may shift
+
+Most states use a "base period" of past wages to decide whether you qualify and how much you get. According to the Wisconsin Department of Workforce Development (2026), the standard base period is "the first four of the five most recently completed calendar quarters," counted from the quarter you file.
+
+In states that use this standard rule:
+
+- **File in December 2026:** your base period is usually July 1, 2025 through June 30, 2026.
+- **File in January 2027:** your base period is usually October 1, 2025 through September 30, 2026.
+
+If you earned much more in mid-2026 than in mid-2025 (for example, you got a raise or started a new job), a January filing could use higher wages. If your hours were cut in 2026, the opposite could be true. Many states also offer an "alternate base period" using your most recent four quarters if you don't qualify under the standard one. This is complicated, and the agency calculates it, not you. If you think it matters, call your state agency and ask before choosing a date.
+
+### Dates at the very end of the year can be tricky
+
+Because many states date a claim from the start of the week you file, a claim filed on Friday, January 1 or Saturday, January 2, 2027 might be dated to Sunday, December 27, 2026. In that case it could be treated as a 2026 claim. Alaska's change starts with claims filed on or after Sunday, January 3, 2027. If the date matters to you, ask your state agency exactly how it will date your claim before you file.
+
+## Who might reasonably consider waiting?
+
+Waiting can make sense only in narrow situations. You might talk to your state agency about timing if all of these are true:
+
+1. You live in a state with a January increase (such as Michigan, New Jersey or Alaska).
+2. Your past wages were high enough that the old cap would limit your weekly benefit.
+3. You were laid off in the last days of December, so only a few days or one week is at stake.
+4. You expect to be out of work long enough for the higher rate to make up for any lost week.
+
+Even then, there's no guaranteed answer. Other things also affect when you get paid, such as an unpaid waiting week in some states, severance or vacation payouts, and how quickly your employer responds.
+
+## A quick checklist if you were laid off this December
+
+- **Find your last day of work and your final pay date.** If you got severance or a vacation payout, read our guides on [severance and unemployment](/articles/severance-pay-and-unemployment-benefits-can-you-collect-both) and [PTO payouts](/articles/does-pto-vacation-payout-affect-unemployment-benefits-2026).
+- **Check your state's current maximum and whether it changes in January.** Look on your state agency's official website.
+- **Estimate where your benefit falls.** If you are clearly below the cap, file now.
+- **Don't file before your job actually ends.** New Jersey (2026) notes that "claims filed before you are separated from employment are not valid."
+- **Keep certifying every week once you file.** Missing weekly certifications can cost you more than any rate change.
+- **Read your monetary determination.** This notice shows your weekly rate and the wages used. If it looks wrong, you can ask for a correction or appeal.
+
+## What if my claim is denied?
+
+Filing early also gives you more time to fix problems. If your claim is denied, the notice will list a deadline to appeal, often a short one. Our step-by-step guide on [how to appeal an unemployment denial](/how-to-appeal-unemployment-denial) explains what to do, and if your claim was denied, you can also find an employment attorney through [BenefitsPath's legal help page](/legal-help).
+
+## Frequently asked questions
+
+### If I file in December, will my benefit go up automatically in January?
+
+Usually not. In the states covered here, the new maximum applies to claims filed in 2027. A claim filed in 2026 generally keeps the amounts set when the claim was established for its benefit year.
+
+### Does every state raise its maximum in January?
+
+No. Some states adjust in January, some at other times of year, and some only when the legislature changes the law. Check your own state's agency.
+
+### I earn a modest salary. Should I wait?
+
+Probably not. If your formula result is below your state's current maximum, a higher cap won't change your check, and waiting will usually just cost you weeks of benefits.
+
+### Can I file now and refile in January to get the higher rate?
+
+Generally, once a claim is set up, it lasts for a benefit year, usually 52 weeks. You can't normally cancel it to start a new one just to get a higher rate. Ask your state agency if you have questions about your specific claim.
+
+### Who decides my final weekly amount?
+
+Your state unemployment agency. Your monetary determination notice is the official answer. Online calculators, including ours, give estimates only.
+
+*Rules and amounts change. Always confirm details with your state unemployment agency.*
+
+## Sources
+
+- New Jersey Department of Labor and Workforce Development, Rate information, contributions, and due dates (2026): https://www.nj.gov/labor/ea/employer-services/rate-info/index.shtml
+- New Jersey Department of Labor and Workforce Development, Notice of Proposal 58 N.J.R. 1978(a), 2027 Maximum Weekly Benefit Rates (2026): https://www.nj.gov/labor/assets/PDFs/Legal%20Notices/Notices%20of%20Proposal/58%20N.J.R.%201978_a_.pdf
+- New Jersey Department of Labor and Workforce Development, Benefit calculator and how benefits are calculated (2026): https://www.nj.gov/labor/myunemployment/before/about/calculator/index.shtml
+- New Jersey Department of Labor and Workforce Development, General FAQs (2026): https://nj.gov/labor/myunemployment/help/faqs/general.shtml
+- Michigan Unemployment Insurance Agency, Law Changes: Unemployment Benefits Rate Changes January 1, 2027 (2026): https://www.michigan.gov/leo/bureaus-agencies/uia/law-changes
+- Michigan Legislature, MCL 421.27, Michigan Employment Security Act: https://legislature.mi.gov/documents/mcl/pdf/MCL-421-27.pdf
+- Alaska Department of Labor and Workforce Development, Unemployment Insurance (updated December 3, 2026): https://labor.alaska.gov/unemployment/
+- Wisconsin Department of Workforce Development, UI Handbook: Base Period: https://www.dwd.wisconsin.gov/ui201/b3201.htm
+- U.S. Department of Labor, Unemployment Insurance: https://www.dol.gov/general/topic/unemployment-insurance
+`,
+  },
+  {
     slug: 'laid-off-in-december-health-insurance-start-january-1-special-enrollment-2027',
     title: 'Laid Off in December? How to Get Health Insurance That Starts January 1, 2027',
     description: "Laid off in December? Learn how a job-loss Special Enrollment Period can start your health plan January 1, 2027, even after the December 15 deadline.",
