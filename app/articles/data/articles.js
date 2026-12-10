@@ -4,6 +4,195 @@
 
 export const articles = [
   {
+    slug: 'how-to-file-unemployment-maryland-2026-guide',
+    title: "How to File for Unemployment in Maryland: 2026 Step-by-Step Guide",
+    description: "File for Maryland unemployment step by step: BEACON, the $50-$430 weekly benefit, 3 weekly job searches in MWE, IDVerse and 15-day appeal deadlines.",
+    author: 'BenefitsPath Editorial Team',
+    publishedAt: '2026-12-10',
+    updatedAt: '2026-12-10',
+    category: 'State Guides',
+    tags: ['Maryland unemployment', 'BEACON Maryland', 'Maryland Workforce Exchange', 'how to file unemployment', 'Maryland weekly certification', 'unemployment appeal Maryland'],
+    readTime: '9 min read',
+    content: `
+**To file for unemployment in Maryland, open a claim in the state's online portal, BEACON (beacon.labor.maryland.gov), or call a claims agent at 667-207-6520. Then register with the Maryland Workforce Exchange, and every week log at least three job search activities before you certify for benefits.** Weekly payments range from $50 to $430, and most people can get up to 26 weeks of benefits, according to the Maryland Department of Labor (2026).
+
+*Rules and dollar amounts can change. Always confirm the details for your own claim with the Maryland Department of Labor's Division of Unemployment Insurance.*
+
+## Who can get unemployment in Maryland?
+
+Unemployment insurance (UI) pays temporary income to people who are out of work through no fault of their own. According to the Maryland Department of Labor's "Do I Qualify?" page (2026), you may qualify if you:
+
+- Were laid off because there was not enough work
+- Had your hours cut significantly
+- Reached the end of a temporary job
+- Were fired for a reason other than misconduct
+- Quit for a valid, work-related reason (often called "good cause")
+
+The same page lists common reasons claims are denied: quitting without good cause, being fired for misconduct, not being able or available to work, refusing suitable work, and not actively looking for work.
+
+### Did you earn enough to qualify?
+
+Maryland also checks your past wages. The department says you must have been paid at least $1,176.01 in one calendar quarter of your base period, and at least $1,800 in total spread over at least two quarters (Maryland Department of Labor, 2026). Your base period looks back at your work over roughly the 18 months before you file.
+
+### What if you worked part-time?
+
+Part-time workers are not automatically shut out. The department says part-time workers may qualify if they worked at least 20 hours a week for at least six months of the base period and meet the job search rules (Maryland Department of Labor, 2026).
+
+## Step 1: Gather your information before you start
+
+Having everything ready makes the application faster and helps prevent delays. The Maryland Department of Labor's claimant page (2026) says you will need:
+
+- Your Social Security number
+- Your address, phone number and email address
+- Every employer you worked for in the last 18 months: the legal company name, address and phone number, your first and last day, and why the job ended
+- For dependent children under 16 you support: their name, date of birth and Social Security number
+- Federal workers: your SF-8 or SF-50
+- Former military members: your DD-214 (Member 4)
+- Non-citizens: your Alien Registration Number
+- Union members: your union name and local number
+
+**Tip:** Write down the exact reason your job ended in plain, factual words before you file. The state will contact your former employer, and if the two stories don't match, your claim may be delayed while the state sorts it out.
+
+## Step 2: File your claim in BEACON (or by phone)
+
+The fastest way to file is online at **beacon.labor.maryland.gov**. If you can't file online, the department says you can call a claims agent at **667-207-6520**, Monday through Friday from 8 a.m. to 4 p.m. Relay users can dial 711 (Maryland Department of Labor, 2026).
+
+File as soon as you lose your job or your hours are cut. Your benefit year starts the week you first apply, so waiting usually doesn't help.
+
+Note that the Maryland mobile app ("MD Unemployment for Claimants") can be used for weekly certifications, but the department says you can't use it to file your first claim.
+
+## Step 3: Verify your identity
+
+When you file, BEACON will ask you identity questions and send a one-time passcode to your phone. If you can't answer the questions correctly, the Maryland Department of Labor's identity verification page (2026) says you can choose to:
+
+1. **Verify online with IDVerse.** You'll get an Action Item in BEACON, then take a photo of your driver's license, state ID or passport and a short video of yourself on a smartphone or tablet.
+2. **Verify in person** if you don't have a smart device or prefer not to do it online.
+3. **Talk to a live agent**, who can answer questions but can't complete the verification for you.
+
+**Watch the deadline:** The department says you must finish the online or in-person verification within **7 days**. Your claim won't be processed until your identity is verified. If you're told your identity couldn't be verified, you have the right to appeal.
+
+## Step 4: Register with the Maryland Workforce Exchange
+
+After you file, you need a separate account on the **Maryland Workforce Exchange (MWE)** at mwejobs.maryland.gov. This is a different website from BEACON. The department's job search page (2026) says to:
+
+- Create your MWE account
+- Upload or build a résumé
+- Choose the setting that allows employers to view your résumé online
+- Check your MWE inbox regularly, because missing an assigned task can delay or deny your benefits
+
+## Step 5: Do your job search every week
+
+This is where many Maryland claimants slip up. According to the Maryland Department of Labor (2026), each week you must **complete and document at least 3 job search activities, including at least 1 direct job contact**, in the MWE Job Contact and Reemployment Activity Log.
+
+### What counts as a "direct job contact"?
+
+A direct job contact means you reached out to a specific employer. Examples the department gives include submitting an application, contacting an employer in person, or attending a job interview.
+
+### What else counts?
+
+Your other two activities can include things like labor market research, creating a résumé, attending a networking event or a job-related workshop, or using a virtual recruiter. Some activities, such as résumé help and mock interviews, must be done with a career advisor or another professional to count.
+
+### Can you be excused from the job search?
+
+Some people are exempt, including people serving on jury duty, election judges, people in approved training, some workers on temporary layoff, union hiring hall members and people in a work-sharing program. You can check whether you have an exemption in BEACON under Account Profile and Maintenance, then Claimant Maintenance, then Exemption (Maryland Department of Labor, 2026).
+
+**Important:** If you collect benefits for a week when you didn't meet the job search rules, you'll have to pay that money back.
+
+## Step 6: Certify every week, in the right order
+
+Maryland benefit weeks run Sunday through Saturday. You certify for a week after it ends, between Sunday at 12:01 a.m. and the following Saturday at 11:59 p.m. (Maryland Department of Labor, 2026).
+
+The order matters:
+
+1. **First**, log your 3 job search activities in MWE.
+2. **Then**, certify in BEACON, the mobile app or by phone.
+
+You can certify by phone 24 hours a day at **410-949-0022** (Baltimore area or out of state) or **800-827-4839** (elsewhere in Maryland). Write down your confirmation number every time.
+
+### How do you report work while on unemployment?
+
+If you work during a week, report your **gross** pay (before taxes and deductions) for the week you did the work, even if you haven't been paid yet. Commissions are reported in the week you receive them. You also need to report the first payment of any pension that hasn't been reported (Social Security does not count). Not reporting income can lead to disqualification, repayment with interest and fees, and possible criminal charges.
+
+**You can't fix a certification after you submit it.** If you made a mistake or didn't get a confirmation number, the department says to call a claims agent at 667-207-6520 as soon as possible.
+
+## How much will Maryland unemployment pay?
+
+The Maryland Department of Labor (2026) says weekly payments range from **$50 to $430**, based on what you earned in your base period. The department does not estimate your amount before you file, because things like severance can affect the calculation. You'll find your actual amount in your claim paperwork after you apply. For a rough idea of what to expect, you can try the [BenefitsPath unemployment benefits calculator](/unemployment-benefits-calculator) or read our [Maryland unemployment benefits page](/unemployment-benefits-maryland).
+
+You can receive a maximum of **26 weeks** of regular benefits in a one-year period.
+
+### Is the $430 maximum going up?
+
+Not yet. Bills introduced in the 2026 legislative session (Senate Bill 3 and House Bill 188, the "Unemployment Insurance Modernization Act of 2026") proposed tying the maximum to 40% of the state's average weekly wage starting in 2027. The Maryland General Assembly's website shows neither bill moved past its committee hearing. Until the law changes, the $430 cap applies.
+
+## How long does a decision take?
+
+The department says a decision on your claim may take **up to 21 days**, and it can take longer if your employer challenges the claim (Maryland Department of Labor, 2026). Keep certifying every week while you wait. If you stop, you could lose benefits for those weeks even if you're later approved.
+
+## What if your Maryland claim is denied?
+
+You have the right to appeal. Here are the key deadlines from Maryland's appeals pages (2026):
+
+- **First appeal (Lower Appeals Division):** You generally have **15 days** from the mailing date on your Notice of Benefit Determination. The exact deadline is printed on the notice. A hearing examiner may accept a late appeal for good cause, but don't count on it.
+- **How to file:** The easiest way is through BEACON. Go to "Correspondence," find the determination and click "File Appeal." You can also file by email, by fax at 410-225-9781, or by mail to 2800 W. Patapsco Avenue, Baltimore, MD 21230.
+- **Second appeal (Board of Appeals):** If you lose your hearing, you have **15 calendar days** from the date of the Lower Appeals decision to appeal to the Board of Appeals.
+
+A hearing examiner will hold a hearing and then send a written decision. Prepare by gathering your separation notice, emails, texts, schedules and the names of any witnesses. Our guide on [how to appeal an unemployment denial](/how-to-appeal-unemployment-denial) walks you through building your case.
+
+If your claim was denied and you'd like help from a professional, you can [find an employment attorney through BenefitsPath](/legal-help).
+
+## What about taxes on Maryland unemployment?
+
+Unemployment benefits are taxable income. The Maryland Department of Labor (2026) says benefits are taxable at both the federal and state levels. Your Form 1099-G, which shows how much you were paid, is posted in the Correspondence tab in BEACON and mailed to you in January for the previous year's benefits.
+
+## Your Maryland unemployment checklist
+
+- File in BEACON or call 667-207-6520 as soon as your job ends
+- Finish identity verification within 7 days if asked
+- Create your Maryland Workforce Exchange account and post your résumé
+- Each week: log 3 job search activities (at least 1 direct job contact) in MWE
+- Then certify in BEACON, the app or by phone, and save the confirmation number
+- Report gross earnings for the week you did the work
+- Read every notice in BEACON Correspondence and watch for 15-day appeal deadlines
+
+## Frequently Asked Questions
+
+### Can I file for Maryland unemployment on my phone?
+
+You can do your weekly certifications on the Maryland mobile app, but you can't file your first claim there, according to the Maryland Department of Labor. File the first claim through the BEACON website or by phone with a claims agent.
+
+### How many job searches does Maryland require?
+
+At least 3 job search activities each week, and at least 1 must be a direct contact with an employer. You record them in the Maryland Workforce Exchange before you certify.
+
+### What is the most Maryland unemployment pays per week?
+
+The maximum is $430 per week, and the minimum is $50. Proposals to raise the maximum in 2026 did not pass.
+
+### How long do I have to appeal a denial in Maryland?
+
+Generally 15 days from the mailing date of the determination. Check the deadline printed on your notice and file as early as you can.
+
+### Do I keep certifying while my appeal is pending?
+
+It's generally wise to keep filing weekly certifications while you wait for a decision or an appeal, so that you can be paid for those weeks if you win. Check your notices or ask the Division of Unemployment Insurance if you're unsure.
+
+## Sources
+
+- Maryland Department of Labor, Unemployment Insurance (2026): https://labor.maryland.gov/employment/unemployment.shtml
+- Maryland Department of Labor, Claimant Information (2026): https://labor.maryland.gov/unemployment-insurance/claimants/
+- Maryland Department of Labor, Do I Qualify? (2026): https://labor.maryland.gov/unemployment-insurance/claimants/do-i-qualify.shtml
+- Maryland Department of Labor, Job Search Requirements (2026): https://labor.maryland.gov/unemployment-insurance/claimants/job-search.shtml
+- Maryland Department of Labor, Weekly Certification (2026): https://labor.maryland.gov/unemployment-insurance/claimants/weekly-certification.shtml
+- Maryland Department of Labor, Verifying Your Identity and IDVerse (2026): https://labor.maryland.gov/unemployment-insurance/technical-support/identity-verification.shtml
+- Maryland Department of Labor, 1099-G Tax Form (2026): https://labor.maryland.gov/unemployment-insurance/technical-support/1099G-tax-form.shtml
+- Maryland Department of Labor, Lower Appeals Division (2026): https://labor.maryland.gov/uiappeals/
+- Maryland Department of Labor, Board of Appeals (2026): https://labor.maryland.gov/uiappeals/apboard.shtml
+- Maryland General Assembly, SB 3 (2026 Regular Session): https://mgaleg.maryland.gov/mgawebsite/legislation/details/sb0003?ys=2026RS
+- Maryland General Assembly, HB 188 (2026 Regular Session): https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/HB0188?ys=2026RS
+`,
+  },
+  {
     slug: 'should-you-wait-until-january-2027-to-file-unemployment-benefit-increases',
     title: 'Should You Wait Until January to File for Unemployment? What the 2027 Benefit Increases Really Mean',
     description: "Some states raise unemployment maximums for 2027 claims. Learn who actually gains by waiting until January to file, and why most people should file now.",
