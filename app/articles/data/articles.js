@@ -4,6 +4,157 @@
 
 export const articles = [
   {
+    slug: 'can-you-collect-unemployment-while-going-to-school-or-job-training-2026',
+    title: "Can You Collect Unemployment While Going to School or Job Training?",
+    description: "Going back to school after a layoff? Learn when you can keep unemployment benefits during classes, how state-approved training works, and what to report.",
+    author: 'BenefitsPath Editorial Team',
+    publishedAt: '2026-12-11',
+    updatedAt: '2026-12-11',
+    category: 'Unemployment Eligibility',
+    tags: ['unemployment while in school', 'approved training unemployment', 'California Training Benefits', 'NY Section 599', 'job training after layoff', 'WIOA dislocated worker'],
+    readTime: '9 min read',
+    content: `
+**Yes, in many cases you can collect unemployment while you go to school or job training, but it depends on whether your state approves the training.** Federal law says states cannot deny benefits just because you are in training that the state agency has approved. If your classes are not approved, you can usually still get benefits only if you stay available for work, keep looking for a job, and would accept a suitable offer.
+
+*Rules change and every state runs its own program. Always confirm the details for your claim with your state unemployment agency before you enroll or drop work hours.*
+
+## Is it legal to collect unemployment while you're in school?
+
+Yes. Unemployment is run by each state, but states must follow some federal rules. One of those rules protects people in approved training.
+
+According to federal law (26 U.S.C. section 3304(a)(8), via Cornell's Legal Information Institute, 2026), benefits "shall not be denied to an individual for any week because he is in training with the approval of the State agency." The same section says a state can't use its usual rules about being available for work, looking for work, or refusing work to deny you during approved training.
+
+So the key question is not "Am I in school?" It's "**Has my state approved this school or training?**"
+
+## What's the difference between approved and non-approved training?
+
+This is the most important thing to understand before you sign up for classes.
+
+### If your training is approved
+
+When your state approves your program, you are usually excused from some of the normal weekly rules. For example:
+
+- **California:** Approved California Training Benefits (CTB) participants "are exempt from the usual UI claim requirements to be available for work, to seek work, and to accept suitable work" while they attend, according to the California Employment Development Department's CTB fact sheet (EDD, 2024).
+- **Texas:** Texas law says a person "may not be denied benefits because the individual is in training with the approval of the commission" (Texas Labor Code section 207.022). The Texas Workforce Commission's benefits handbook (TWC, 2024) says that if you are in Commission-approved training, "TWC may exempt you from work search and other requirements."
+- **New York:** Under the state's Section 599 program, people in approved full-time training "may be waived from the work search requirement," according to the New York State Department of Labor (2026).
+
+Even when you are approved, you still have to keep filing your weekly or biweekly certifications. California's EDD (2026) is clear on this: approved students still need to keep certifying for benefits.
+
+### If your training is not approved
+
+You may still get benefits, but you have to meet all the usual rules. The California EDD (2026) says that if you are not approved for CTB, you "may still be able to receive unemployment benefits" as long as you meet all eligibility requirements, "like being available for work, seeking work, and accepting suitable work."
+
+In practice, that means your class schedule can't get in the way of taking a job. If a full-time day class means you would turn down a full-time day job, your state may decide you are not available for work for those weeks.
+
+## Does it matter if I was already taking classes before I lost my job?
+
+It can help, but it doesn't settle the question. Many people were taking night or weekend classes while working full time. If you were working and studying at the same time, that history can show you are still able to work around your schedule.
+
+The key point is the same: you need to report your classes honestly and be ready to show you can still accept work. If your state asks about school on your weekly certification, answer truthfully. Leaving it out can cause bigger problems later, including an overpayment.
+
+## Can I quit my job to go back to school and still get unemployment?
+
+Usually not. In most states, quitting to go to school is treated as a personal choice, not a work-related "good cause" for leaving.
+
+California's benefit guide for claims staff puts it this way: "A claimant's desire to attend school is commendable but not compelling." It adds that leaving your most recent job to enroll in school is generally "not a compelling reason to constitute good cause," with limited exceptions (California EDD Benefit Determination Guide, Voluntary Quit section VQ 40).
+
+If you were laid off first and then decide to go to school, that is a very different situation. The layoff is what makes you eligible; the training question comes after.
+
+## How do I get my training approved?
+
+Each state has its own process, but the steps tend to look like this:
+
+1. **Make sure you have an active claim.** Approval is tied to your unemployment claim. In California, the EDD says it can only look at your CTB eligibility if you have an active, valid claim (EDD, 2026).
+2. **Ask before you enroll, or as early as you can.** Several states reward early contact. California says people who ask about school or training before receiving their 16th week of regular benefits may also qualify for extra weeks on a training extension (EDD, 2024). New York says to apply for training approval within the first 13 weeks of your claim to get the most benefits (NYSDOL, 2026).
+3. **Tell the agency when you start.** California asks you to report your start date on your weekly certification during the week you begin school or training (EDD, 2026). The agency may then send you more forms to fill out.
+4. **Have your school confirm enrollment and progress.** California's EDD must verify your enrollment and attendance with the training provider before it decides (EDD, 2024). New York requires passing grades and proof of your grades and schedule (NYSDOL, 2026).
+5. **Talk to your local American Job Center.** Many approved programs run through the federal Workforce Innovation and Opportunity Act (WIOA). In Texas, the TWC handbook tells claimants to contact Workforce Solutions staff to find out if their training meets the criteria (TWC, 2024).
+
+## What kind of training usually gets approved?
+
+States look for training that leads to real jobs. Using California's rules as an example, self-arranged training may qualify if it (EDD, 2024):
+
+- Leads to jobs or skills that are in demand in the local labor market
+- Is full-time, typically at least 20 hours a week or 12 semester or quarter units
+- Is offered by a school accredited by the U.S. Department of Education or the California Bureau for Private Postsecondary Education
+- Can be finished in a reasonable time, generally no more than two years
+
+California also lists programs that are approved once enrollment is verified, including WIOA programs, Trade Adjustment Assistance training, programs on the state's Eligible Training Provider List, and state or federally approved apprenticeships (EDD, 2024).
+
+New York's Section 599 program has similar standards. The training must be full-time (at least 12 credit hours per semester or 12 classroom hours per week), finished within 24 months of approval, and focused on a specific career (NYSDOL, 2026).
+
+## Can I get extra weeks of benefits while I'm in training?
+
+Some states offer this, but it is limited.
+
+- **California:** A training extension can provide up to a maximum of 52 total weeks of benefit payments, reduced by all other benefits you were paid on the claim. Only one training extension is allowed per claim, and extension payments are not made during a summer break lasting more than three weeks (EDD, 2024).
+- **New York:** If you are still in approved training when your regular benefits run out, you may get up to 26 more weeks under Section 599. The program is capped at no more than $20 million of benefits per year, funding is not guaranteed, there can be a waiting list, and "no retroactive payments will be made" (NYSDOL, 2026).
+
+If you live in another state, ask your agency whether it has a training extension and when you must apply.
+
+## Will unemployment pay for my tuition?
+
+No. Unemployment benefits replace part of your lost wages; they don't cover school costs. The California EDD (2024) says it does not pay for tuition, fees, books, supplies, or transportation.
+
+There are other places to look for help with costs:
+
+- **WIOA Dislocated Worker program:** The U.S. Department of Labor (2026) says this program helps people who lost jobs through layoffs and other changes get back to work, with services offered through local American Job Centers. Some services have eligibility rules, so check with your local center. You can find one through the CareerOneStop website or by calling 1-877-US-2JOBS (DOL, 2026).
+- **Federal student aid:** If you plan to apply for college aid, ask the school's financial aid office whether your job loss can be taken into account, since your income may have dropped since the year the aid form uses.
+- **Employer or union programs:** Some employers and trade groups pay for training, and California lists employer- and union-sponsored training among the types it may approve (EDD, 2024).
+
+To see roughly how much you might get each week while you study, try the [BenefitsPath unemployment benefits calculator](/unemployment-benefits-calculator).
+
+## What if my benefits are denied because of school?
+
+A denial isn't always the end. If your state decides you were "not available for work" because of classes, or turns down your training request, read the notice carefully. It will list the reason and a deadline to appeal, which is often short.
+
+When you appeal, it helps to have:
+
+- Your class schedule, showing the hours you are free to work
+- Proof of the jobs you applied for each week
+- Any letter from your school or job center about your program
+- A short, clear statement of when you can work
+
+Our guide on [how to appeal an unemployment denial](/how-to-appeal-unemployment-denial) walks through each step. If your claim was denied and you would like professional help, you can also [find an employment attorney through BenefitsPath](/legal-help).
+
+## Frequently asked questions
+
+### Do I have to tell unemployment that I'm in school?
+
+Yes. Most states ask about school or training on the weekly certification. California asks you to report your start date during the week you begin (EDD, 2026). Keeping the agency informed also matters after you start. New York says withdrawing from your program, not showing progress, or changing the terms of your approval may make you ineligible for the 599 program, which puts you back under the work search rules (NYSDOL 599 Fast Facts, 2026).
+
+### Can I take online classes while on unemployment?
+
+Often yes, as long as you stay available for work or your program is approved. Online classes with flexible hours are usually easier to fit around a job. The same rules apply: report them and be ready to take suitable work if you are not in approved training.
+
+### Do I still need to look for work if I'm in approved training?
+
+Maybe not. Approved training can excuse you from the work search rules in states such as California, Texas, and New York. But you still need to keep certifying, and the excuse usually applies only while you're actually attending.
+
+### Does an apprenticeship count as approved training?
+
+In many states, yes. California lists state or federally approved apprenticeship training among the programs that can qualify for CTB once enrollment is verified (EDD, 2024). Check with your state agency.
+
+### What if I'm a student who worked part-time and got laid off?
+
+You may still qualify if you earned enough wages and lost the job through no fault of your own. Your state will then look at whether you are able and available for work around your class schedule.
+
+*This article is general information, not legal advice. Unemployment rules differ by state and can change, so confirm your situation with your state unemployment agency.*
+
+## Sources
+
+- Cornell Law School, Legal Information Institute. 26 U.S. Code section 3304, Approval of State laws: https://www.law.cornell.edu/uscode/text/26/3304
+- California Employment Development Department. Fact Sheet: California Training Benefits (DE 8714U, Rev. 16, 12-24): https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de8714u.pdf
+- California Employment Development Department. California Training Benefits: https://edd.ca.gov/en/unemployment/california_training_benefits/
+- California Employment Development Department. Benefit Determination Guide, Voluntary Quit VQ 40: https://edd.ca.gov/en/UIBDG/Voluntary_Quit_VQ_40
+- Texas Labor Code section 207.022: https://texas.public.law/statutes/tex._labor_code_section_207.022
+- Texas Workforce Commission. Unemployment Benefits Handbook (09/24): https://www.twc.texas.gov/sites/default/files/ui/docs/unemployment-benefits-handbook-twc.pdf
+- New York State Department of Labor. 599 Program Details: https://dol.ny.gov/599-program
+- New York State Department of Labor. Unemployment Insurance 599 Program Fast Facts (P599.1): https://dol.ny.gov/unemployment/unemployment-insurance-599-program-fast-facts-p5991
+- U.S. Department of Labor, Employment and Training Administration. WIOA Adult and Dislocated Worker Program: https://www.dol.gov/agencies/eta/workforce-investment/adult
+`,
+  },
+  {
     slug: 'how-to-file-unemployment-maryland-2026-guide',
     title: "How to File for Unemployment in Maryland: 2026 Step-by-Step Guide",
     description: "File for Maryland unemployment step by step: BEACON, the $50-$430 weekly benefit, 3 weekly job searches in MWE, IDVerse and 15-day appeal deadlines.",
