@@ -4,6 +4,184 @@
 
 export const articles = [
   {
+    slug: 'missed-unemployment-phone-interview-what-to-do-2026',
+    title: "Missed Your Unemployment Phone Interview? What to Do Next, Step by Step",
+    description: "Missed your unemployment eligibility or fact-finding call? Learn how to reach the agency, reschedule, keep weekly claims going and appeal a denial in time.",
+    author: 'BenefitsPath Editorial Team',
+    publishedAt: '2026-12-12',
+    updatedAt: '2026-12-12',
+    category: 'Unemployment Appeals',
+    tags: ['missed unemployment interview', 'unemployment fact-finding interview', 'reschedule unemployment interview', 'eligibility interview', 'unemployment denied', 'unemployment appeal deadline'],
+    readTime: '8 min read',
+    content: `
+**If you missed your unemployment phone interview, contact your state agency the same day if you can, ask to reschedule, and send in your side of the story in writing.** A missed interview usually does not end your claim by itself, but the agency may decide your eligibility using only the information it already has, which can delay or deny your payments. If a denial arrives anyway, you still have the right to appeal, and the deadline on that notice is the date that matters most.
+
+*Every state runs its own unemployment program, and rules change. Use this guide as general information, and confirm the details for your claim with your state unemployment agency.*
+
+Missing the call is very common. Agencies call from blocked or unfamiliar numbers, calls come late, and people are juggling kids, job interviews and shifts. The steps below walk you through what to do, in order.
+
+## What is the unemployment phone interview, and why does it matter?
+
+When there is a question about your claim, the agency has to gather facts before it decides whether you qualify. This is often called a fact-finding or eligibility interview. Common reasons include why you left your job, whether you are able and available for work, severance or other pay, or a disagreement between you and your employer.
+
+The U.S. Department of Labor's adjudication handbook describes a "rebuttal opportunity" as the chance for a claimant or employer "to present facts or arguments to overcome a factually established presumption which is adverse to their interest" (U.S. Department of Labor, ET Handbook 301 glossary). In plain words: the interview is your chance to tell your side before a decision is made.
+
+According to the California Employment Development Department (EDD, 2026), if you miss your phone interview, "we will decide your eligibility based on the information we have. This may result in your unemployment payments being delayed or denied." If your employer has already told its version and you have not, the decision may lean on what your employer said.
+
+That is why acting fast matters.
+
+## Step 1: Check your account and mail right away
+
+Log in to your state's online unemployment account and look at your inbox, claim status and any messages. Then check your physical mail and email, including spam folders.
+
+You are looking for three things:
+
+- **The interview notice.** In California, this is the Notification of Unemployment Insurance Benefits Eligibility Interview (DE 4800). It lists the date, time and the questions you will likely be asked (California EDD, 2026).
+- **Any questionnaire.** Some states send an online or paper questionnaire instead of, or before, a call. California, for example, may email an Eligibility Questionnaire, mail a Request for Eligibility Information (DE 4365FF), or schedule a phone interview (California EDD, 2026).
+- **Any decision.** If a determination or denial notice has already been issued, find the date on it. That date starts the clock for your appeal.
+
+Write down what you find, including dates and any notice numbers. You will use this later.
+
+## Step 2: Call the agency the same day if you can
+
+Don't wait for the agency to call you back. Many states can help if you reach out quickly.
+
+California's EDD says plainly: "If you missed your scheduled interview, you can call back on the same day and a customer service representative will be able to assist you" (California EDD, 2026).
+
+When you get through, say something simple like:
+
+> "I had a phone interview scheduled today at [time] about my unemployment claim, and I missed the call. I'm available now and would like to complete the interview or reschedule it as soon as possible."
+
+Ask the representative to:
+
+- Note on your file that you called and when.
+- Reschedule the interview, or let you give your statement now.
+- Tell you how to send documents, such as a separation letter, texts or emails.
+
+Write down the date, time, the representative's first name or ID, and what they told you.
+
+## Step 3: Explain why you missed it, honestly and briefly
+
+If you had a real reason, say so. Common examples include:
+
+- The agency never called, or called from a blocked number you didn't recognize.
+- You were at a job interview or working a shift.
+- A medical issue, a family emergency, or a child care problem.
+- You never got the notice, or it arrived after the interview date.
+- Phone or internet problems.
+
+Keep it short and factual. You don't need to over-explain. If you have proof, such as a call log screenshot showing no incoming call, a doctor's note, or an envelope with a late postmark, keep it.
+
+### What if the agency never called me?
+
+This happens. Take a screenshot of your phone's call history for the interview window and save it. Tell the agency the call never came and ask them to reschedule.
+
+It also helps to know what the agency's number may look like. California's EDD says your caller ID may show "St of CA EDD" or 1-800-300-5616 (California EDD, 2026). Other states may show a different number or "unknown," so check your state's website.
+
+## Step 4: Send your side of the story in writing
+
+Even if you reach someone by phone, put your statement in writing through your online account's messaging tool, by uploading a document, or by mail, whichever your state allows. A written statement creates a record.
+
+Include:
+
+- Your full name, claim number or last four digits of your Social Security number, and phone number.
+- The date and time of the missed interview and why you missed it.
+- The answers to the questions on your interview notice, if you have it.
+- Your side of the main issue (for example, "I was laid off because my position was eliminated" or "I quit because my hours were cut in half").
+- A list of any documents you are attaching.
+
+Stick to facts and dates. Keep a copy of everything you send.
+
+## Step 5: Keep filing your weekly claims
+
+This step is easy to forget, and it can cost you real money.
+
+The New York State Department of Labor (2026) tells claimants to "continue to certify your claim and complete your work search activities weekly even if you are requesting a hearing, waiting for a determination, or appealing a decision." New Jersey's Department of Labor (2026) also says that while you wait for a claims examiner appointment, "you must continue to claim your weekly unemployment benefits as appropriate."
+
+Here's why this matters: if your issue is later decided in your favor, most states can only pay you for weeks you actually claimed. If you stopped filing, you may lose those weeks even after you win.
+
+Answer every weekly question truthfully, including any work or earnings.
+
+## Step 6: Get ready for the rescheduled interview
+
+If the agency gives you a new date, treat it like a job interview.
+
+- **Block out time.** New Jersey tells claimants, "You must be available for two hours after the time scheduled," because delays can happen (New Jersey Department of Labor, 2026).
+- **Answer unknown numbers** during that window.
+- **Have your notes ready:** your last day of work, who told you about your separation, what was said, and any documents.
+- **Know the rescheduling rules.** In California, if you need to change your interview, you must contact EDD "at least one day before your interview date and time," and a change depends on an open time slot (California EDD, 2026). In New Jersey, you "may request a postponement by calling a Reemployment Call Center" (New Jersey Department of Labor, 2026).
+
+For tips on what to say once you're on the phone, see our guide on [how to prepare for an unemployment phone interview](/articles/unemployment-phone-interview-how-to-prepare-2026).
+
+## Step 7: If you get a denial, appeal before the deadline
+
+Sometimes the decision is made before you can reschedule. If you receive a denial, don't panic, and don't ignore it. An appeal gives you a new chance to tell your story, usually at a hearing with a judge or hearing officer.
+
+Appeal deadlines are short and they differ by state. Two examples:
+
+- **California:** You must submit your appeal in writing within 30 days of the mailing date on your Notice of Determination (California EDD, 2026). EDD says you can still appeal after 30 days, but you must explain why you missed the deadline, and a judge decides whether you had good cause.
+- **Florida:** Under Florida law, a nonmonetary determination becomes final unless an appeal or written request for reconsideration is filed within 20 days after the notice is mailed or delivered (Florida Statutes, section 443.151, 2026).
+
+Your denial notice will list your exact deadline and how to file. In your appeal, explain briefly that you missed the interview, why, and that you want the chance to give your side. Then state the facts about why you believe you qualify.
+
+Our step-by-step guide on [how to appeal an unemployment denial](/how-to-appeal-unemployment-denial) walks through the process, and our [unemployment appeal letter example](/unemployment-appeal-letter-example) can help you write yours. If the deadline has already passed, read our guide to [filing a late unemployment appeal](/articles/missed-unemployment-appeal-deadline-late-appeal-good-cause-2026).
+
+If your claim was denied and you'd like help from a professional, you can [find an employment attorney through BenefitsPath](/legal-help).
+
+## Quick checklist: missed unemployment interview
+
+- Check your online account, mail and email for notices.
+- Call the agency the same day if possible.
+- Ask them to note your call and reschedule.
+- Save proof: call logs, notices, documents.
+- Send a short written statement with your side of the issue.
+- Keep filing weekly claims and doing work searches.
+- Block out time and answer unknown calls for the new interview.
+- If denied, appeal before the deadline on the notice.
+
+## What can I do to avoid missing a future call?
+
+- Keep your phone number, email and mailing address up to date in your account.
+- Turn off call-blocking or "silence unknown callers" settings on interview days.
+- Set two phone reminders: one the day before, one an hour before.
+- Check your account inbox at least a few times a week.
+- If something comes up, contact the agency before the interview to reschedule.
+
+## Frequently asked questions
+
+### Will missing my unemployment interview automatically disqualify me?
+
+Not automatically, but it can lead to a denial. California's EDD, for example, says it will decide your eligibility using the information it has, which may delay or deny payments. Contacting the agency quickly and giving your side in writing can help.
+
+### Can I reschedule my unemployment phone interview?
+
+Often, yes. In California you must ask at least one day before the interview, and changes depend on open time slots. New Jersey lets you request a postponement through its Reemployment Call Center. Check your notice for your state's process.
+
+### Should I keep certifying while my claim is on hold?
+
+Yes, in most cases. New York and New Jersey both tell claimants to keep filing weekly claims while waiting for a decision or appeal. If you win, you can usually only be paid for weeks you claimed.
+
+### What if I was denied because I missed the call?
+
+You can appeal. Explain why you missed the interview and give the facts about your job separation or the issue in question. Watch the deadline: it is 30 days in California and 20 days in Florida, and other states vary.
+
+### Does missing the interview count against me at the appeal hearing?
+
+The hearing is usually a fresh look at the facts. Explaining honestly why you missed the call and showing you acted quickly afterward tends to help, but every case is different.
+
+*This article is general information, not legal advice. Unemployment rules differ by state and can change, so confirm your situation with your state unemployment agency.*
+
+## Sources
+
+- California Employment Development Department. Unemployment Determinations and Eligibility: https://edd.ca.gov/en/claim-status
+- California Employment Development Department. Unemployment Insurance Appeals: https://edd.ca.gov/en/unemployment/appeals
+- New Jersey Department of Labor and Workforce Development. Appointments: https://www.nj.gov/labor/myunemployment/apply/appointments
+- New York State Department of Labor. Post-Filing Guide for Unemployment Insurance Claimants: https://dol.ny.gov/after-youve-applied-unemployment-frequently-asked-questions
+- The Florida Senate. Florida Statutes, section 443.151, Procedure concerning claims: https://m.flsenate.gov/Statutes/443.151
+- U.S. Department of Labor, Employment and Training Administration. ET Handbook 301, Glossary: https://oui.doleta.gov/dmstree/handbooks/301/seven.htm
+`,
+  },
+  {
     slug: 'can-you-collect-unemployment-while-going-to-school-or-job-training-2026',
     title: "Can You Collect Unemployment While Going to School or Job Training?",
     description: "Going back to school after a layoff? Learn when you can keep unemployment benefits during classes, how state-approved training works, and what to report.",
