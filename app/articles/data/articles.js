@@ -4,6 +4,183 @@
 
 export const articles = [
   {
+    slug: 'laid-off-cant-make-car-payment-avoid-repossession-2026',
+    title: "Laid Off and Can't Make Your Car Payment? What to Do Before Repossession",
+    description: "Lost your job and can't pay your car loan? Learn what to ask your lender, when to sell, how repossession works, and your rights if the car is taken.",
+    author: 'BenefitsPath Editorial Team',
+    publishedAt: '2026-12-13',
+    updatedAt: '2026-12-13',
+    category: 'Job Loss Finance',
+    tags: ['car repossession', 'cant make car payment', 'auto loan hardship', 'laid off car loan', 'voluntary surrender', 'deficiency balance'],
+    readTime: '9 min read',
+    content: `
+**If you lost your job and can't make your car payment, call your lender before you miss the payment (or as soon as you can after), ask about a due-date change, payment plan or short pause, and get any deal in writing.** In many states a lender can repossess a car after just one missed payment, without warning or a court order, so speed matters. If keeping the car truly isn't possible, selling it yourself is usually cheaper than letting it be repossessed.
+
+*Car loan and repossession rules come from your contract and your state's law, and they change. Use this guide as general information, and confirm the details with your lender and your state attorney general's consumer protection office.*
+
+A car is often the one thing you can't lose after a layoff. You need it for job interviews, new shifts and getting kids to school. The good news is that you usually have more options early than you think. This guide answers the questions people ask most, in the order they tend to come up.
+
+## How fast can my car be repossessed after I miss a payment?
+
+Faster than most people expect. The Consumer Financial Protection Bureau (CFPB, 2026) says that in some states, lenders can repossess a vehicle after a missed payment without warning or a court order. Other states require the lender to send a notice first.
+
+The Federal Trade Commission (FTC) explains that your lender's rights come from two places: the contract you signed and your state's law. Your contract defines what "default" means. In many states, a single missed payment can count.
+
+That is why the first few days after you know money is tight are the most important ones.
+
+## What should I do first if I know I can't pay this month?
+
+Here is a short checklist to work through, ideally before the due date:
+
+1. **Find your loan paperwork.** Look for the due date, grace period, late fee, and any section on "default," "cure" or "reinstatement."
+2. **Call your lender or servicer.** Tell them you were laid off and ask what hardship options they offer.
+3. **Ask about specific options.** The CFPB (2026) lists a payment plan you can afford, changing your due date, and forbearance (a temporary pause in payments) as things to ask about.
+4. **Ask how it will show on your credit report.** The CFPB suggests asking this directly.
+5. **Get every agreement in writing.** If the lender later reports a late payment you were told wouldn't be reported, the written agreement is your proof.
+6. **File for unemployment right away** if you haven't yet. Even a partial benefit can help you keep up with a reduced payment.
+
+The CFPB's advice is simple: the sooner you contact your lender, the more choices you may have. Waiting until after the car is gone leaves far fewer.
+
+## What can I say when I call my lender?
+
+You don't need a script, but it helps to be short and specific. For example:
+
+"I was laid off on [date]. I've applied for unemployment and I'm looking for work. I can't make my full payment on [due date]. What hardship options do you have, like moving my due date, a payment plan or a short deferment? Can you send me the terms in writing?"
+
+Write down the date, the name of the person you spoke with and what they said. If they offer something, ask them to email or mail it to you before you agree.
+
+## Does a deferment or payment plan cost me anything?
+
+Often, yes, even when it helps. Deferred payments may be added to the end of the loan, and interest usually keeps building. Ask these questions before you agree:
+
+- Will interest keep adding up during the pause?
+- Where do the skipped payments go: the end of the loan, or a lump sum later?
+- Will any late fees be waived?
+- How will this be reported to the credit bureaus?
+
+The FTC notes that lenders may be willing to adjust payments, defer a payment or waive late fees if they expect you to catch up soon. Your recent payment history and how quickly you call can make a difference.
+
+## Should I refinance my car loan?
+
+Maybe, but be careful. The CFPB (2026) says refinancing with another lender could get you a lower rate or more time to repay. A longer loan term usually means a lower monthly payment, but you pay more interest overall.
+
+Refinancing can be hard without a current paycheck, because lenders look at income. If you do apply, the FTC advises using a credible lender and comparing total costs, not just the monthly payment.
+
+Be wary of any company that promises to "stop repossession" for an upfront fee. Talk to your lender directly first.
+
+## Should I sell the car instead?
+
+If you can't see a way to keep up with payments, selling may protect you more than waiting for a repossession.
+
+The CFPB (2026) suggests this approach:
+
+1. Ask your lender for your exact **payoff amount**.
+2. Look up the car's current **market value**.
+3. If the car is worth more than you owe, you can sell it, pay off the loan and keep the difference.
+4. Check your contract for any **prepayment penalty**.
+5. Ask whether your lender would buy the vehicle back.
+
+If you owe more than the car is worth, a sale is harder because you'd need to cover the gap. Even then, a private sale often brings a better price than a repossession auction, which can leave you owing less.
+
+## What about a "voluntary surrender"? Is that better than repossession?
+
+A voluntary surrender means you return the car to the lender yourself. According to the FTC, it may reduce some fees. But it doesn't erase the loan.
+
+The lender will still sell the car. If it sells for less than you owe, you can still owe the difference. Late payments and the surrender can also appear on your credit report. Think of it as a slightly softer landing, not a way out of the debt.
+
+## What happens to my stuff if the car is taken?
+
+The FTC says a lender generally can't keep or sell the personal items found in a repossessed car until a waiting period set by your state has passed. In some states, the lender must tell you what was found and how to get it back.
+
+The CFPB (2026) recommends contacting the lender quickly to get your belongings, and keeping a record of what was in the car. If someone asks for an upfront fee to return your property, the CFPB suggests talking to an attorney.
+
+## Are there limits on how a lender can repossess?
+
+Yes. A lender can't "breach the peace." What that means depends on the state. The CFPB (2026) and the FTC give examples that some states include:
+
+- Using or threatening physical force
+- Taking the car from a closed garage without your permission
+- Continuing after you've clearly objected
+
+If a repossession involves a breach of the peace, the CFPB says you can contact law enforcement, and it may give you a claim for damages or a defense against what you owe.
+
+Some lenders use "starter interrupt" or "kill switch" devices that stop the car from starting after missed payments. The FTC says that, depending on your contract and state law, using one may count as a repossession or a breach of the peace.
+
+## Can I get the car back after it's repossessed?
+
+Sometimes. There are two main ways:
+
+- **Reinstating the loan.** Some states let you pay the past-due amount plus the lender's repossession costs and get the car back on the original loan, according to the FTC and CFPB.
+- **Redeeming the car.** You may be able to buy it back by paying the full amount you owe, plus repossession costs such as storage and preparing it for sale, before the lender sells it.
+
+The CFPB (2026) says you are entitled to notice before the car is sold, and some states require the notice to include the time and place of a public auction or the date of a private sale. You may be able to bid at the sale yourself.
+
+## Will I still owe money after the car is sold?
+
+Possibly. This is called a **deficiency**. The CFPB (2026) gives this example: if you owe $10,000 and the car sells for $7,500, you would owe a $2,500 deficiency, plus any repossession fees.
+
+The lender must sell the car in a "commercially reasonable" way, and fees must be reasonable. If the car sells for more than you owe plus fees, the CFPB says you are entitled to the extra. The FTC notes most states let a lender sue for a deficiency if it followed the repossession and sale rules. A debt collector may also be hired to collect.
+
+If you get a deficiency notice, read it carefully and check the math: the sale price, the fees and the balance.
+
+## How long does a repossession stay on my credit report?
+
+The CFPB (2026) says a repossession could stay on your credit reports for up to seven years and may also raise your insurance rates. That's another reason to try a payment plan, refinance or sale before it gets that far.
+
+If a repossession was done in error, the CFPB says you can dispute it with the credit reporting companies. If a problem with your lender isn't fixed, you can submit a complaint to the CFPB or take legal action.
+
+## I'm in the military. Do I have extra protection?
+
+Possibly. The CFPB explains that the Servicemembers Civil Relief Act (SCRA) prohibits repossession without a court order for active-duty servicemembers, if you bought or leased the vehicle and made a deposit or payment before entering military service. You can still be charged late fees under your contract. The CFPB suggests contacting your closest legal assistance (JAG) office with questions.
+
+## What if I lease instead of own?
+
+Call your leasing company right away. The CFPB (2026) says your contract or state law may give you a right to "cure" a missed lease payment. If you have that right, you would generally get a notice after the missed payment and have about one to two weeks to make it up. If your contract doesn't mention it, check with your state attorney general or consumer protection office.
+
+## How can unemployment benefits help?
+
+Unemployment won't replace your full paycheck, but it can make a reduced car payment or payment plan realistic. Knowing your likely weekly amount also helps you tell your lender exactly what you can afford.
+
+You can estimate your weekly benefit with the [BenefitsPath unemployment benefits calculator](/unemployment-benefits-calculator). If you're still waiting on your first payment, our guide on [covering rent, utilities and bills while you wait](/articles/waiting-for-first-unemployment-payment-how-to-cover-rent-utilities-bills-2026) has more ideas.
+
+If your unemployment claim was denied, don't give up on it. You can appeal, and BenefitsPath can help you [understand the appeal process](/how-to-appeal-unemployment-denial) and connect with an employment attorney through our [legal help page](/legal-help).
+
+## Where can I get help with my state's repossession rules?
+
+The FTC and CFPB both point people to their **state attorney general** or local **consumer protection office**. These offices can explain your state's notice, cure and sale rules and take complaints about lenders that don't follow them. A local legal aid office may also be able to help for free if you qualify.
+
+## Frequently asked questions
+
+### Can my car be repossessed without any warning?
+
+In some states, yes. The CFPB (2026) says lenders in some states can repossess after a missed payment without warning or a court order, while other states require a notice first. Check your contract and your state's rules.
+
+### Will calling my lender make things worse?
+
+Usually not. Both the CFPB and FTC say contacting your lender early gives you more options. Get any agreement in writing.
+
+### If I return the car myself, do I still owe money?
+
+You can. With a voluntary surrender, the lender still sells the car, and you may owe the difference between the sale price and what you owed, plus fees.
+
+### Can my unemployment benefits be taken for a car deficiency?
+
+It depends on your state and the type of debt. Our guide on [whether unemployment benefits can be garnished](/articles/can-unemployment-benefits-be-garnished-child-support-debt-collectors-2026) explains the general rules.
+
+*This article is general information, not legal or financial advice. Auto loan and repossession rules vary by state and contract and can change, so confirm your situation with your lender and your state attorney general's consumer protection office.*
+
+## Sources
+
+- Consumer Financial Protection Bureau. What should I do if I can't make my car payments? (reviewed 2026): https://www.consumerfinance.gov/ask-cfpb/what-should-i-do-if-i-cant-make-my-auto-loan-payments-en-849/
+- Consumer Financial Protection Bureau. If I can't make my auto loan payments, will my vehicle be repossessed?: https://www.consumerfinance.gov/ask-cfpb/if-i-cant-make-my-auto-loan-payments-will-my-vehicle-be-repossessed-en-857/
+- Consumer Financial Protection Bureau. What is a repossession? (reviewed 2026): https://www.consumerfinance.gov/ask-cfpb/what-is-a-repossession-en-865/
+- Consumer Financial Protection Bureau. What is a voluntary surrender? (reviewed 2026): https://www.consumerfinance.gov/ask-cfpb/what-is-a-voluntary-surrender-en-865/
+- Consumer Financial Protection Bureau. I'm in the military and having trouble paying my auto loan (SCRA): https://www.consumerfinance.gov/ask-cfpb/im-in-the-military-and-having-trouble-paying-my-auto-loan-what-should-i-know-about-auto-repossession-and-protections-under-the-servicemembers-civil-relief-act-scra-en-873/
+- Federal Trade Commission. Vehicle Repossession: https://consumer.ftc.gov/articles/vehicle-repossession
+- Federal Trade Commission. What to do if you can't make car payments (2023): https://consumer.ftc.gov/consumer-alerts/2023/11/what-do-if-you-cant-make-car-payments
+`,
+  },
+  {
     slug: 'missed-unemployment-phone-interview-what-to-do-2026',
     title: "Missed Your Unemployment Phone Interview? What to Do Next, Step by Step",
     description: "Missed your unemployment eligibility or fact-finding call? Learn how to reach the agency, reschedule, keep weekly claims going and appeal a denial in time.",
