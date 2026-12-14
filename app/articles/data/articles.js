@@ -4,6 +4,198 @@
 
 export const articles = [
   {
+    slug: 'how-to-file-unemployment-colorado-2026-guide',
+    title: 'Filing for Unemployment in Colorado? Your 2026 Checklist From Layoff to First Payment',
+    description: 'A plain-English checklist for filing a Colorado unemployment claim in MyUI+: who qualifies, weekly payment requests, work search, benefit amounts and appeals.',
+    author: 'BenefitsPath Editorial Team',
+    publishedAt: '2026-12-14',
+    updatedAt: '2026-12-14',
+    category: 'State Guides',
+    tags: ['colorado unemployment', 'how to file unemployment colorado', 'MyUI+', 'CDLE', 'colorado work search', 'colorado unemployment appeal'],
+    readTime: '9 min read',
+    content: `
+**To get unemployment in Colorado, file a claim online through MyUI+, the Colorado Department of Labor and Employment (CDLE) system, as soon as you lose work or your hours are cut. Then request payment every week, log at least one verifiable work search activity each week, and watch your account for letters with deadlines.** Your first eligible week is an unpaid waiting week, so it helps to file right away rather than waiting.
+
+*Colorado's rules and benefit amounts change, often every July 1. This guide is general information, not legal advice. Confirm the details for your situation with CDLE.*
+
+If you just lost your job in Colorado, you probably have a lot of questions at once. This guide is set up as a checklist, in the order things actually happen: before you file, the day you file, every week after, and what to do if something goes wrong. Tick off each item as you go.
+
+## Part 1: Before you file
+
+### Do I probably qualify?
+
+Colorado pays benefits to people who are out of work, or working reduced hours, through no fault of their own and who meet wage requirements. According to the U.S. Department of Labor's comparison of state laws (effective January 2026), Colorado requires base period earnings of at least 40 times your weekly benefit amount or $2,500, whichever is greater.
+
+You also have to keep meeting ongoing conditions. Colorado law (C.R.S. 8-73-107) says you must be able to work, available for suitable work, and actively seeking work for each week you claim.
+
+Checklist:
+
+- I lost my job or had my hours cut, and it was not mainly my own choice or fault.
+- I worked for an employer (W-2 wages) in roughly the last year and a half.
+- I can work, and I'm available to start a suitable job.
+
+If you quit or were fired, you can still apply. CDLE decides whether the reason disqualifies you, not your employer. Many people who think they won't qualify are surprised.
+
+### What should I gather before I start?
+
+Having these ready makes the online claim faster and cuts down on mistakes that cause delays:
+
+- Your Social Security number and a photo ID
+- Names, addresses and dates of every employer you worked for in about the last 18 months
+- Your last day of work and the reason you're no longer working there
+- Any severance, vacation payout or other final pay you received or were promised
+- Bank routing and account numbers if you want direct deposit
+- An email address you check often
+
+Write down the exact reason your job ended in a sentence or two. Use the same wording everywhere you're asked. Inconsistent answers are a common reason claims get flagged.
+
+## Part 2: The day you file
+
+### Where do I file a Colorado unemployment claim?
+
+File through MyUI+, CDLE's online claim system. To avoid scams, always reach MyUI+ by going to CDLE's official website yourself, not through a link someone texts or emails you.
+
+If you used the older MyUI system in the past, a Denver7 report on the MyUI+ launch explained that returning users keep the same email but must set a new password.
+
+### Should I wait to file?
+
+No. File as soon as you're out of work or your hours drop. Don't wait for your final paycheck, a severance decision or a call back from your employer. Waiting can cost you weeks of benefits, and if something changes later, you can update CDLE. If you have questions about the date your claim starts, ask CDLE.
+
+### Is there a waiting week?
+
+Yes. Colorado law (C.R.S. 8-73-107) requires one unpaid waiting week. No benefits are paid for that first eligible week. You still need to request payment for it and meet the weekly requirements so it counts.
+
+Day-one checklist:
+
+- Create your MyUI+ account and file your claim
+- Choose direct deposit or another payment option
+- Decide whether to have federal tax withheld (more on that below)
+- Save your claim confirmation and take screenshots of your answers
+- Turn on notifications or plan to log in at least twice a week
+
+## Part 3: Every week after you file
+
+### How do I request payment?
+
+Under MyUI+, you request payment every week, either in your MyUI+ account or by phone. The Denver7 report on the MyUI+ launch noted that this replaced the old system's every-two-weeks schedule, so if you claimed years ago, the routine is different now.
+
+Each weekly request asks whether you worked, how much you earned, whether you were able and available to work, and whether you looked for work. Answer for the week you're claiming, not the week you're filling out the form.
+
+### What are Colorado's work search rules?
+
+According to Larimer County's workforce center (2026), you must complete and upload at least one verifiable work search activity into MyUI+ every week to receive benefits. Larimer County recommends doing more, about 5 activities a week, though one verifiable activity is the minimum it lists.
+
+What counts, according to that same guidance:
+
+- Applying for a job you're reasonably qualified for
+- Interviewing for a job
+- Attending a job search workshop
+
+What doesn't count: just browsing job postings. Larimer County is direct about this: browsing alone isn't a verifiable activity.
+
+Your work search can be audited. Larimer County notes that reported activities may be verified at any time up to two years from the start of your claim. Keep a simple log with the date, employer, job title, how you applied and any contact name.
+
+If your employer has given you a return-to-work date (called being "job attached"), your work search may be waived, but you must stay available to go back.
+
+### What if I pick up part-time work?
+
+You can often still get a partial payment. The U.S. Department of Labor's January 2026 summary lists Colorado's earnings disregard as one-half of your weekly benefit amount. In plain terms, you can earn some money in a week before your benefit starts to shrink. Report all gross earnings for the week you did the work, even if you haven't been paid yet.
+
+Weekly checklist:
+
+- Request payment for last week
+- Report any work and gross earnings honestly
+- Upload at least one verifiable work search activity
+- Update your work search log
+- Check MyUI+ messages and mail for new notices
+
+## Part 4: Money questions
+
+### How much will I get?
+
+Colorado figures your weekly benefit two ways and uses the method that gives you more. According to the U.S. Department of Labor (January 2026), one method uses 60% of your average wages from your two highest consecutive quarters (capped at a share of the state average wage), and the other uses 50% of your total base period wages divided by 52 (with a slightly higher cap).
+
+As of the Labor Department's January 2026 summary, the minimum weekly amount was $25, and the maximum was $767 under the first method or $844 under the second. Colorado adjusts its maximums each year, usually for claims filed on or after July 1, so your number may differ. Your MyUI+ monetary determination will show your actual amount.
+
+For a rough estimate before you file, try the [BenefitsPath unemployment benefits calculator](/unemployment-benefits-calculator). You can also read our [Colorado unemployment benefits overview](/unemployment-benefits-colorado).
+
+### How long do benefits last?
+
+The U.S. Department of Labor lists Colorado's duration as 13 to 26 weeks, depending on your earnings. Your total is the lesser of one-third of your base period wages or 26 times your weekly amount.
+
+### Are Colorado unemployment benefits taxed?
+
+Yes, for federal taxes. The IRS (2026) says you generally must include all unemployment compensation in your income. You'll get a Form 1099-G showing what you were paid. You can choose to have federal income tax withheld, which can save you from a surprise bill at tax time. If you don't withhold, consider setting money aside. Check with the Colorado Department of Revenue or a tax preparer about state taxes.
+
+## Part 5: If something goes wrong
+
+### What if my claim is delayed or put on hold?
+
+Delays often come from identity checks, an employer disputing why you left, or missing information. Log in, look for any task or letter asking you to respond, and answer by the date shown. Colorado law (C.R.S. 8-74-102) gives employers and claimants seven calendar days to send in information after a notice of claim, so these questions move fast.
+
+Keep requesting payment every week while you wait. If you're later approved, weeks you never requested may not be paid.
+
+### What if I'm denied?
+
+You have the right to appeal. Under Colorado law (C.R.S. 8-74-106), you have **20 calendar days** after the date of notification of the decision to file an appeal. The clock starts on the date the decision was mailed or sent electronically, not the date you happened to read it. A late appeal is accepted only if you show good cause.
+
+Appeal checklist:
+
+- Find the decision date on your notice and count 20 calendar days
+- File your appeal in writing, even if it's short, before the deadline
+- Gather proof: termination letter, texts or emails, schedules, doctor's notes
+- Keep requesting weekly payments during the appeal
+- Prepare for a hearing before a hearing officer
+
+Our guide on [how to appeal an unemployment denial](/how-to-appeal-unemployment-denial) walks through what to write and how to prepare. If your claim was denied and you want help, you can also [find an employment attorney through BenefitsPath](/legal-help).
+
+## Quick Colorado unemployment checklist
+
+- File in MyUI+ as soon as you lose work
+- Use CDLE's official website to log in, never a texted link
+- Request payment every week, including the waiting week
+- Upload at least one verifiable work search activity every week
+- Report all earnings for the week you worked
+- Respond to every notice by its deadline
+- Appeal within 20 calendar days if you're denied
+
+## FAQ
+
+### Can I file for unemployment in Colorado if I was fired?
+
+Yes, you can file. Being fired doesn't automatically disqualify you. CDLE looks at the reason for the separation. If you were let go for reasons like poor fit or a layoff rather than serious misconduct, you may still qualify.
+
+### Do I have to request payment every week in Colorado?
+
+Yes. Under MyUI+, payment requests are weekly, either online or by phone. If you skip a week, you may not be paid for it.
+
+### How many job searches does Colorado require?
+
+According to Larimer County's workforce center, you must upload at least one verifiable work search activity into MyUI+ each week. It recommends doing about 5 a week. Browsing job listings alone doesn't count.
+
+### What's the deadline to appeal a Colorado unemployment denial?
+
+Colorado law sets 20 calendar days after the date of notification, which is generally the mailing date or the date it was sent electronically. Late appeals are accepted only for good cause.
+
+### Is there a waiting week in Colorado?
+
+Yes. Colorado law requires one unpaid waiting week for each claim. You still need to meet the weekly requirements during that week.
+
+*Rules and amounts change. Always confirm current details with the Colorado Department of Labor and Employment before you act.*
+
+## Sources
+
+- U.S. Department of Labor, Significant Provisions of State Unemployment Insurance Laws, Effective January 2026: https://oui.doleta.gov/unemploy/content/sigpros/2020-2029/January2026.pdf
+- Colorado Revised Statutes 8-73-107, Eligibility conditions: https://colorado.public.law/statutes/crs_8-73-107
+- Colorado Revised Statutes 8-74-102, Deputy's decision: https://colorado.public.law/statutes/crs_8-74-102
+- Colorado Revised Statutes 8-74-106, Appeals, time limits, procedures: https://colorado.public.law/statutes/crs_8-74-106
+- Larimer County Economic and Workforce Development, Information on Unemployment Insurance Work Search Requirements: https://www.larimer.gov/ewd/information-unemployment-insurance-work-search-requirements
+- Denver7, Colorado's new online unemployment system launches: https://www.denver7.com/news/local-news/colorados-new-online-unemployment-system-launches
+- IRS, Topic No. 418, Unemployment compensation: https://www.irs.gov/taxtopics/tc418
+- Colorado Department of Labor and Employment, Unemployment: https://cdle.colorado.gov/unemployment
+`,
+  },
+  {
     slug: 'laid-off-cant-make-car-payment-avoid-repossession-2026',
     title: "Laid Off and Can't Make Your Car Payment? What to Do Before Repossession",
     description: "Lost your job and can't pay your car loan? Learn what to ask your lender, when to sell, how repossession works, and your rights if the car is taken.",
