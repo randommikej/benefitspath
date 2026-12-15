@@ -4,6 +4,147 @@
 
 export const articles = [
   {
+    slug: 'employer-appealed-my-unemployment-approval-what-happens-now-2026',
+    title: 'Your Employer Appealed Your Unemployment Approval. What Happens Now?',
+    description: 'Approved for unemployment but your employer appealed? Learn whether payments continue, why to keep filing weekly, how to prepare, and what happens if you lose.',
+    author: 'BenefitsPath Editorial Team',
+    publishedAt: '2026-12-15',
+    updatedAt: '2026-12-15',
+    category: 'Unemployment Appeals',
+    tags: ['employer appeal unemployment', 'unemployment appeal hearing', 'unemployment overpayment', 'benefits pending appeal', 'unemployment hearing preparation', 'unemployment approved then appealed'],
+    readTime: '9 min read',
+    content: `
+**If you were approved for unemployment and your employer appealed, your payments should generally keep coming while the appeal is decided. Federal law requires states to pay benefits "when due," and the U.S. Department of Labor says states cannot hold back benefits just because an employer appealed. Keep filing your weekly claims, watch for a hearing notice, and get ready to explain your side again, because if the employer wins, you may have to pay back some of what you received.**
+
+*This is general information, not legal advice. Appeal rules, deadlines and repayment rules differ by state and can change. Confirm the details for your claim with your state unemployment agency.*
+
+Getting an approval letter can feel like the end of the hard part. Then a second letter arrives saying your former employer has appealed. It is normal to feel worried or even a little blindsided. The good news is that an employer appeal is a routine part of the system, and you still have a real chance to keep your benefits. This Q&A walks through the questions people ask most, in the order they usually come up.
+
+## Can my employer really appeal after I was approved?
+
+Yes. In every state, both sides of a claim, you and your former employer, can usually appeal a decision they disagree with. An employer might appeal because they believe you quit without good cause, were fired for misconduct, or are not eligible for some other reason. Sometimes employers appeal mostly to protect their unemployment tax account, because benefits paid to former workers can be "charged" to the employer.
+
+The deadline for an employer to appeal is set by state law and printed on the decision. For example, the New York State Department of Labor (2026) says employer hearing requests "must be filed within 30 days of the date on the Notice of Determination." The California Employment Development Department, or EDD (2026), also uses a 30-day window to appeal a Notice of Determination.
+
+An appeal is not a finding that you did anything wrong. It simply means a neutral hearing officer, often called an administrative law judge or appeals referee, will look at the facts again.
+
+## Will my unemployment payments stop while my employer's appeal is pending?
+
+In general, no. This is one of the most important things to understand, and it comes from federal law, not just state policy.
+
+In 1971, the U.S. Supreme Court decided *California Department of Human Resources Development v. Java*. At the time, California stopped paying a worker's benefits as soon as the employer appealed. According to the Court's opinion, that rule suspended payments "for a median period of seven weeks pending appeal." The Court ruled that this broke the federal requirement in the Social Security Act that benefits be paid "when due." In plain words: once you have been found eligible after both sides had a chance to be heard, the state should pay you, even if the employer appeals.
+
+The U.S. Department of Labor reinforced this in Unemployment Insurance Program Letter 34-85 (1985). That letter says states cannot defer benefits during an appeal of a decision that awarded benefits, even if the worker voluntarily agrees to wait. Instead, the Department suggested that states send a written notice explaining that the decision was appealed and that payments may have to be paid back if the decision is reversed. That leaves the choice to spend or save the money with you.
+
+So if your payments suddenly stopped right after an employer appeal, it is reasonable to contact your state agency and ask why. There may be a separate issue on your claim, such as a missed weekly certification, a work search question, or reported earnings.
+
+## Do I still need to file my weekly claims?
+
+Yes, and this step is easy to miss. Keep requesting payment for every week you are unemployed, exactly as you did before the appeal.
+
+The California EDD (2026) puts it directly: "Please continue to certify for benefits while your appeal is pending. You can only be paid for weeks in which you have certified and met all other eligibility requirements." Other states work the same way. If you stop filing because you are worried about the appeal, you may lose weeks you could have been paid, even if you win.
+
+While you wait, also keep up with everything else your state requires, such as work search activities and any reemployment appointments. An appeal on one issue does not pause the other rules.
+
+## What if my employer wins the appeal?
+
+If the hearing officer agrees with your employer, the officer will issue a decision that you are not eligible, usually starting from a certain date. Your payments will stop, and the state will likely decide that the benefits you received for those weeks were an **overpayment**.
+
+According to the U.S. Department of Labor's Comparison of State Unemployment Insurance Laws (2022 edition), "all state laws provide for recovery of benefit overpayments." States can collect by direct repayment or by taking money out of future unemployment benefits, which is called an offset. Depending on the type of overpayment and your state's rules, they may also use other tools, such as taking part of a state tax refund.
+
+That sounds scary, but two things help:
+
+- **You can usually appeal again.** Most states have a second level of review, often a board of review or appeals board, where you can ask for the hearing decision to be reviewed. There is a deadline, and it is printed on the decision. Our guide to [what to do after losing an unemployment appeal hearing](/articles/lost-unemployment-appeal-hearing-second-level-board-review-what-next-2026) explains that step.
+- **Many states allow waivers.** The same Department of Labor comparison says many states may waive repayment when an overpayment happened without fraud or fault on the worker's part. Being paid while an employer's appeal was pending, after you answered every question honestly, is the kind of situation where a waiver may be worth asking about. However, the Department of Labor lists several states, including New York and Texas, that do not have waiver provisions, so this option depends on where you filed.
+
+If you ever get an overpayment notice, read our guide on [what to do about an unemployment overpayment notice](/articles/unemployment-overpayment-notice-what-to-do). Respond by the deadline on the notice, even if you plan to ask for a waiver or a payment plan.
+
+## Should I spend or save the money while the appeal is pending?
+
+This is a personal choice, and there is no single right answer. Most people on unemployment need every dollar for rent, food and bills, and that is exactly what benefits are for.
+
+If you can, it may help to:
+
+- **Cover essentials first.** Housing, food, utilities and transportation to job interviews come before anything else.
+- **Avoid big one-time purchases** you could put off until the appeal is decided.
+- **Set aside a small amount if possible,** even a little each week, in case you need to repay part of it later.
+- **Keep records** of every payment and every letter from the agency.
+
+Taxes are a separate question to plan for. Our guide on [whether unemployment benefits are taxable](/articles/are-unemployment-benefits-taxable-federal-state-tax-guide-2026) explains how that works.
+
+## How do I get ready for the hearing?
+
+Treat the employer's appeal as seriously as if you were the one appealing. You were approved once, which means the agency already found your side believable. Your job now is to explain it again, clearly and calmly, with proof.
+
+### Watch your mail and online account
+
+The hearing notice will tell you the date, time, how to join (often by phone), and the issue the judge will decide. The California EDD (2026) says you will receive a Notice of Hearing "at least 10 days in advance." Other states have their own timelines. Open every letter from the agency right away.
+
+### Gather your evidence
+
+Useful documents may include:
+
+- Your termination letter, layoff notice or resignation email
+- Text messages or emails with your supervisor about why the job ended
+- Your employee handbook, if the employer says you broke a rule
+- Write-ups, performance reviews, or the lack of any warnings
+- Doctor's notes, schedules or pay stubs, if they relate to the reason you left
+- Names of coworkers who saw what happened and can testify
+
+Follow the instructions on your hearing notice about sending documents ahead of time. Some states require you to send copies to both the hearing office and your former employer before the hearing.
+
+### Prepare a short timeline
+
+Write down the key dates: when you were hired, any warnings, the last day you worked, and what was said. Keep it to one page. During the hearing, you can glance at it so you don't forget anything.
+
+### Know what the judge will ask
+
+Hearing officers usually ask both sides to explain why the job ended, then ask follow-up questions. Answer honestly, stick to facts, and say "I don't know" or "I don't remember" if that is the truth. Our article on [unemployment appeal hearing questions](/articles/unemployment-appeal-hearing-questions-what-the-judge-will-ask-2026) walks through common questions and how to answer them.
+
+## What happens if I miss the hearing?
+
+Missing the hearing can be very costly. If you don't attend, the hearing officer may decide the case based only on what your employer says, and the earlier decision in your favor could be reversed.
+
+If you can't attend because of an emergency, contact the appeals office before the hearing if at all possible and ask how to request a new date. If you already missed it, ask right away how to request that the case be reopened. States usually require a good reason and a prompt request.
+
+## Do I need a lawyer?
+
+You do not need a lawyer to take part in an unemployment hearing, and many people represent themselves. But some cases are complicated, especially if your employer is accusing you of serious misconduct, has a lawyer or a hired claims company, or if a lot of money is at stake.
+
+Some legal aid offices and law school clinics help with unemployment hearings for free. You can also [find an employment attorney through BenefitsPath](/legal-help) if you want someone to review your situation. For a full picture of how the appeal process works from start to finish, see our guide on [how to appeal an unemployment denial](/how-to-appeal-unemployment-denial).
+
+## Frequently asked questions
+
+### How long does an employer appeal take?
+
+It varies by state and by how busy the appeals office is. Expect anywhere from a few weeks to a few months. Keep filing your weekly claims the whole time.
+
+### Will I get paid for weeks I filed during the appeal if I win?
+
+If you keep certifying and meet all the other rules, you should be paid for those weeks. If you stopped filing, you may not be paid for the weeks you skipped, so keep filing.
+
+### Can my employer appeal again if I win the hearing?
+
+In most states, yes. The losing side at the first hearing can usually ask a higher board to review the decision, within a deadline printed on the decision. You would get a copy and usually a chance to respond.
+
+### Does my employer have to show up at the hearing?
+
+The employer who appealed is expected to take part. If they don't appear, the hearing officer may dismiss their appeal or decide based on the evidence available. Rules vary by state, so always attend your hearing even if you expect the employer not to.
+
+### Will an employer appeal hurt my chances of getting a new job?
+
+An unemployment appeal is a separate process between you, your former employer and the state agency. It is not a lawsuit or a criminal matter. Focus on your job search and on showing up prepared for the hearing.
+
+## Sources
+
+- U.S. Supreme Court, California Department of Human Resources Development v. Java, 402 U.S. 121 (1971): https://www.law.cornell.edu/supremecourt/text/402/121
+- U.S. Department of Labor, Unemployment Insurance Program Letter 34-85 (1985): https://oui.doleta.gov/dmstree/uipl/uipl85/uipl_3485.htm
+- U.S. Department of Labor, Comparison of State Unemployment Insurance Laws (2022), Chapter 6: Overpayments: https://oui.doleta.gov/unemploy/pdf/uilawcompar/2022/overpayments.pdf
+- California Employment Development Department, Unemployment Insurance Appeals (2026): https://edd.ca.gov/en/unemployment/appeals
+- New York State Department of Labor, Employer Request for Hearing (2026): https://dol.ny.gov/bizserve/hearing
+`,
+  },
+  {
     slug: 'how-to-file-unemployment-colorado-2026-guide',
     title: 'Filing for Unemployment in Colorado? Your 2026 Checklist From Layoff to First Payment',
     description: 'A plain-English checklist for filing a Colorado unemployment claim in MyUI+: who qualifies, weekly payment requests, work search, benefit amounts and appeals.',
