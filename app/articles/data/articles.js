@@ -4,6 +4,137 @@
 
 export const articles = [
   {
+    slug: 'quit-job-after-pay-cut-or-hours-cut-can-you-get-unemployment-2026',
+    title: 'Your Employer Cut Your Pay or Hours. Can You Quit and Still Get Unemployment?',
+    description: 'A big pay or hours cut can be good cause to quit and still get unemployment. Learn how big the cut must be, how to protect your claim, and what to say.',
+    author: 'BenefitsPath Editorial Team',
+    publishedAt: '2026-12-16',
+    updatedAt: '2026-12-16',
+    category: 'Unemployment Eligibility',
+    tags: ['quit job pay cut unemployment', 'reduced hours quit unemployment', 'good cause to quit', 'voluntary quit unemployment', 'wage reduction unemployment eligibility', 'unemployment after quitting'],
+    readTime: '9 min read',
+    content: `
+**Sometimes, yes. If your employer cuts your pay or hours by a large amount and you quit because of it, many states treat that as "good cause," so you may still qualify for unemployment. Small cuts usually aren't enough, and you generally need to raise the problem with your employer and act fairly quickly, so check the details before you give notice.**
+
+*This is general information, not legal advice. Each state decides its own "good cause" rules, and they can change. Confirm how your state handles your situation with your state unemployment agency before you make a final decision.*
+
+## Can I get unemployment if I quit over a pay cut?
+
+Quitting usually makes it harder to get unemployment, but it doesn't always rule you out. According to the U.S. Department of Labor's Comparison of State Unemployment Insurance Laws (2021), quitting without good cause leads to a disqualification in every state, but each state defines "good cause" differently. The same report says many states limit good cause to reasons connected with the work or caused by the employer.
+
+A big cut in pay or hours is a work-connected reason. It is a change your employer made to the deal you agreed to when you were hired. That is why it can count as good cause, even in states with strict quit rules.
+
+The key question is usually this: **was the change big enough that a reasonable person who wanted to keep the job would have left?** Small changes rarely pass that test. Large ones often do.
+
+## How big does the pay cut have to be?
+
+There is no single national number. But two of the largest states have published guidance that shows how agencies think about it.
+
+### California
+
+According to the California Employment Development Department's Benefit Determination Guide (2026), a pay decrease of 20% or more, taken alone, is a substantial reduction that gives good cause to leave when the employee is told they are being transferred or demoted to another position. The guide says "pay" includes the basic wage, shift differentials, room and board furnished by the employer, and guaranteed overtime.
+
+For smaller cuts, the EDD looks at all the facts. Its guide describes a case where a worker turned down a downgrade with a pay cut of about 20.96%, and the appeals board found good cause. In another case, a worker refused a downgrade with a cut of about 11% while knowing he had no other job prospects, and the board found he did not have good cause.
+
+### Texas
+
+The Texas Workforce Commission's Appeals Policy and Precedent Manual (2026) says that, as a general rule, a wage reduction of 20% or more is substantial and gives a worker good cause to quit rather than accept it. The manual also shows the Commission looks at the whole pay package. In one case, losing a car allowance reduced a worker's pay by about 11%, and that was not enough.
+
+Other Texas examples in the manual:
+
+- A 35% pay cut after a transfer was treated as good cause.
+- An 8% cut from losing a shift differential was not.
+- A 15% cut, where the worker could have kept working while looking for something else, was not.
+- A 7.2% cut was treated as good cause in one case because the new job was also more physically demanding.
+
+That last example matters. **The percentage is a starting point, not the whole story.** Other changes, like harder duties or added costs, can tip the balance.
+
+### Other states
+
+Other states may use a different test or no fixed percentage at all. If you live outside California or Texas, don't assume the 20% guideline applies to you. Ask your state agency before you decide. To see roughly what you might receive if you do qualify, try the [BenefitsPath unemployment benefits calculator](/unemployment-benefits-calculator).
+
+## What if my hours were cut, not my hourly rate?
+
+A cut in hours can also count, because it lowers what you take home. But agencies look closely at how big the cut was and what it did to you.
+
+The Texas Workforce Commission's manual (2026) includes these examples:
+
+- A worker whose hours dropped from 40 to about 25 a week, with a new split shift that kept childcare and travel costs just as high, had good cause to quit.
+- A worker cut from 2 hours a day to 1 hour a day, on a job about 36 miles round trip from home, had good cause, because the change made the commute not worth it.
+- A worker moved from 40 hours back to the 30-hour part-time schedule she was originally hired for did not have good cause.
+
+California looks at hours in a similar way. The EDD's Benefit Determination Guide (2026) says a quit over hours is with good cause only if three things are true: there was a real, substantial and compelling reason; you told the employer why you were leaving; and you gave the employer a reasonable chance to fix the problem.
+
+### Should I stay and file for partial benefits instead?
+
+Maybe. If your hours were cut but you still have the job, many states let you collect partial unemployment benefits while you keep working. That can be a safer option than quitting, because you avoid a quit decision entirely. Our guide to [partial unemployment benefits when your hours are cut](/articles/partial-unemployment-benefits-hours-cut-2026) explains how it generally works.
+
+## Does it matter how long I wait to quit?
+
+Yes. Waiting too long can hurt your claim.
+
+In one case in the Texas manual (2026), a worker's hours dropped from 47 to 10 a week. He quit about four weeks later. The Commission said that by continuing to work for four weeks after the change, he had accepted it, so the cut did not give him good cause.
+
+On the other hand, quitting the same day, with no warning, can also hurt. In another Texas case, a worker whose hours were cut for one week simply stopped showing up without asking anyone in charge how long the cut would last. She was found to have quit without good cause.
+
+The safer path is in the middle: **raise the problem quickly, give your employer a short, fair chance to respond, and decide.** Trying the new pay for a short time to see if it works is not the same as accepting it for months. The Texas manual includes a case where a worker tried a reduced wage for two weeks after an unexpected 35% cut and still had good cause.
+
+## What should I do before I quit? A checklist
+
+If you're thinking about quitting over a pay or hours cut, these steps can protect your claim.
+
+1. **Get the change in writing.** Ask for an email, memo or new offer letter that shows your old pay or hours and the new ones.
+2. **Do the math.** Work out the percentage drop in your total weekly or monthly pay. Include things like shift differentials, guaranteed overtime and allowances, since agencies may count the whole pay package.
+3. **Gather pay stubs.** Keep several stubs from before the change and any you received after it.
+4. **Talk to your employer.** Explain the problem and ask if anything can be adjusted, such as restoring hours, a different shift or a timeline. Do it in writing if you can, or send a short email afterward summarizing the conversation.
+5. **Write down any extra costs.** If the change raised your childcare, travel or other work-related costs, keep receipts or notes.
+6. **Consider partial benefits first.** If you can keep working while you search, ask your state agency whether you qualify for partial benefits.
+7. **Tell your employer why you're leaving.** If you decide to quit, say clearly in your resignation that you're leaving because of the pay or hours cut. Keep a copy.
+
+## What do I say on my unemployment application?
+
+Be honest and specific. Say you quit, and say why. For example: "My employer reduced my pay from 22 dollars an hour to 16 dollars an hour starting March 1, a cut of about 27%. I asked my manager on February 20 whether the cut could be reversed and was told no. I resigned on March 8 because of the pay reduction."
+
+Short, factual answers with dates and numbers are easier for a claims examiner to follow than a long story. Don't describe the job as a layoff if you quit. Giving wrong information can cause bigger problems later, including an overpayment.
+
+You'll likely be asked to explain the details in a phone interview. Our guide to [preparing for an unemployment phone interview](/articles/unemployment-phone-interview-how-to-prepare-2026) covers what to expect.
+
+## What if I'm denied anyway?
+
+A denial is not the end. You can appeal, and at a hearing you can show your documents and explain your side. Many quit cases turn on details, like the exact size of the cut and whether you gave your employer a chance to fix it, so your paperwork matters.
+
+Our step-by-step guide on [how to appeal an unemployment denial](/how-to-appeal-unemployment-denial) explains the process. If your claim was denied and you'd like help, you can also [find an employment attorney through BenefitsPath](/legal-help).
+
+## Frequently asked questions
+
+### Is a 10% pay cut enough to quit and get unemployment?
+
+Usually not on its own. In both California and Texas, the published guidance points to about 20% as the level that is generally treated as substantial. A smaller cut can still count if other things changed too, such as harder duties or much higher work costs, but that depends on the facts and your state.
+
+### What if my pay was cut because of something I did wrong?
+
+That can change the answer. The Texas manual (2026) says a worker who quits rather than accept a pay cut caused by their own work-connected misconduct, which the employer clearly proves, does not have good cause unless the cut would be more than 25%.
+
+### Can I quit because the pay is too low to live on?
+
+Usually not, if you knew the pay when you took the job. California's Benefit Determination Guide (2026) says that quitting because pay was "not enough to live on," standing alone, does not support good cause when you accepted those wages at hire.
+
+### Is quitting over a pay cut the same as constructive discharge?
+
+Not exactly. Constructive discharge is a legal idea used in wrongful termination cases. Unemployment uses its own "good cause" test. Our article on [constructive discharge](/articles/constructive-discharge-when-quitting-counts-as-wrongful-termination-2026) explains the difference.
+
+### What if my employer says I agreed to the cut?
+
+If you kept working for a long time after the change without objecting, an agency may decide you accepted it. That's why raising the issue quickly, and in writing, matters. For more on how quit claims are judged, see our guide on [whether you can collect unemployment if you quit your job](/articles/can-you-collect-unemployment-if-you-quit-your-job).
+
+## Sources
+
+- U.S. Department of Labor, Comparison of State Unemployment Insurance Laws 2021, Chapter 5: Nonmonetary Eligibility: https://oui.doleta.gov/unemploy/pdf/uilawcompar/2021/nonmonetary.pdf
+- California Employment Development Department, Benefit Determination Guide, Voluntary Quit VQ 500 (Wages and Hours): https://edd.ca.gov/en/UIBDG/Voluntary_Quit_VQ_500
+- Texas Workforce Commission, Appeals Policy and Precedent Manual (Voluntary Leaving: Wages, sections VL 500.35 and VL 500.752; VL 385.00; VL 450): https://www.twc.texas.gov/sites/default/files/appeals/docs/appeals-policy-precedent-manual-twc.pdf
+`,
+  },
+  {
     slug: 'employer-appealed-my-unemployment-approval-what-happens-now-2026',
     title: 'Your Employer Appealed Your Unemployment Approval. What Happens Now?',
     description: 'Approved for unemployment but your employer appealed? Learn whether payments continue, why to keep filing weekly, how to prepare, and what happens if you lose.',
