@@ -4,6 +4,150 @@
 
 export const articles = [
   {
+    slug: 'repaid-unemployment-overpayment-how-to-handle-taxes-1099-g-2026',
+    title: 'Paid Back an Unemployment Overpayment? How to Handle It on Your Taxes',
+    description: 'Paid back an unemployment overpayment? Learn how to report it on taxes, the IRS $3,000 rule for later-year repayments, and what to do if your 1099-G is wrong.',
+    author: 'BenefitsPath Editorial Team',
+    publishedAt: '2026-12-17',
+    updatedAt: '2026-12-17',
+    category: 'Job Loss Finance',
+    tags: ['unemployment overpayment taxes', 'repaid unemployment 1099-G', 'form 1099-G repayment', 'claim of right repayment', 'unemployment tax deduction', 'wrong 1099-G unemployment'],
+    readTime: '9 min read',
+    content: `
+**If you paid back unemployment in the same year you got it, you generally report only the amount you kept: subtract what you repaid from Box 1 of your Form 1099-G. If you paid it back in a later year, you still report the full amount in the year you received it, and you can only get a tax break for the repayment if it was more than $3,000. That's the IRS rule in short; the steps below show how to apply it to your situation.**
+
+*This is general information, not tax or legal advice. Tax rules and forms change every year, and your state agency's 1099-G may show repayments differently. Check the current IRS instructions, confirm your numbers with your state unemployment agency, and talk to a tax professional if your situation is complicated.*
+
+## Why does an overpayment repayment matter at tax time?
+
+Unemployment benefits count as taxable income. According to IRS Tax Topic 418 (updated 2026), your state sends you a Form 1099-G showing the unemployment paid to you during the year in Box 1, and you report that amount on line 7 of Schedule 1 (Form 1040).
+
+The problem is that an overpayment can make that number feel wrong. Maybe the state later decided you weren't eligible for some weeks, and you sent money back. Maybe you're still on a payment plan. You don't want to pay income tax on money you no longer have, but you also don't want to under-report and get a letter from the IRS.
+
+The answer depends mostly on one question: **did you repay in the same year you received the money, or a later year?**
+
+## Step 1: Gather your paperwork before you do anything else
+
+Before you file, collect:
+
+- **Your Form 1099-G** for the year. States must send it to you, and many also post it in your online unemployment account.
+- **Your overpayment notice** or determination letter, which shows the weeks and amount the state says you were overpaid.
+- **Proof of every repayment**: receipts, bank statements, payment-plan statements or confirmation numbers, with dates.
+- **Your payment history** from your state's online claim portal.
+
+Dates matter here. The year a repayment was *processed* is what counts. The California Employment Development Department (EDD, 2026) says the "Benefits Repaid" amount on its Form 1099G is based on payments processed between January 1 and December 31 of the tax year. A check you mailed on December 29 might not post until January.
+
+## Step 2: Check what your 1099-G actually shows
+
+Not every state reports repayments the same way, so read your form carefully.
+
+The IRS instructions to states for Form 1099-G (revised December 2026) tell them to enter in Box 1 the total unemployment compensation paid, before any income tax was withheld. Any federal tax withheld goes in Box 4. In other words, Box 1 is usually the *gross* amount paid to you, not the amount you kept.
+
+Some states add a separate line showing repayments:
+
+- **California:** The EDD (2026) says only *cash* repayments are reported on its Form 1099G. Benefits taken out of your later weekly payments to cover an overpayment are not counted as cash repayments and are not included in that box. Penalties and collection costs are also not counted as repayments.
+- **Connecticut:** The Connecticut Department of Labor (2026) says claimants can find the amount they repaid on the Unemployment Verification page in ReEmployCT, under "Total Repayments, Offsets and Credits," for tax years 2023 and later.
+
+If your state doesn't show repayments on the form, use your own payment records and your account history. If the numbers don't match, ask the agency before you file (see Step 5).
+
+## Step 3: If you repaid in the same year, subtract it
+
+This is the simplest case. Say you received $9,000 in unemployment in 2026, the state found you were overpaid, and you paid back $1,200 before December 31, 2026.
+
+According to IRS Publication 525 (2025 edition), when you repay unemployment in the same year you received it, you:
+
+1. Subtract the amount you repaid from the total you received.
+2. Enter the difference on Schedule 1 (Form 1040), line 7.
+3. On the dotted line next to that entry, write "Repaid" and the amount you repaid.
+
+In the example, you'd report $7,800 and write "Repaid $1,200" next to it. Keep your repayment proof in case the IRS asks why your number is lower than Box 1.
+
+If you use tax software, look for a question about repaid unemployment or an adjustment to your 1099-G. Don't just type a smaller number into the Box 1 field without the "Repaid" note or explanation the software asks for.
+
+## Step 4: If you repaid in a later year, follow the $3,000 rule
+
+This is where many people get surprised. If you received the money in one year and paid it back in a later year, the earlier year's return was correct at the time. You don't go back and amend it. Instead, IRS Publication 525 (2025) says you may be able to take a tax break in the year you *repaid*, but only if you repaid more than $3,000.
+
+### Repaid $3,000 or less in the later year
+
+IRS Publication 525 (2025) is blunt about this: for tax years beginning after 2017, you can no longer claim miscellaneous itemized deductions, so if the amount you repaid was $3,000 or less, you aren't able to deduct it in the year you repaid it.
+
+That can feel unfair, and it's worth knowing before you plan your budget. The upside is that you also don't have to do anything special on your return for a small later-year repayment.
+
+The IRS also says to count the **total** you repaid on that year's return, not each payment separately (Publication 525, 2025). If you made twelve $300 payments in one year, that's $3,600 total, which is over the line.
+
+### Repaid more than $3,000 in the later year
+
+If your total repayment in the later year was more than $3,000, IRS Publication 525 (2025) gives you a choice between two methods, as long as you originally reported the benefits under a "claim of right" (meaning that when you received them, it looked like you had every right to the money):
+
+- **Method 1, deduction:** Deduct the amount you repaid as an "other itemized deduction" on Schedule A (Form 1040), line 16. This only helps if you itemize.
+- **Method 2, credit:** Refigure your tax for the earlier year as if you never received the repaid amount. The drop in that earlier year's tax becomes a credit on your current-year return.
+
+The IRS says to figure your tax both ways and use whichever gives you the lower tax. Method 2 often helps people who take the standard deduction, because it doesn't require itemizing. Because this calculation involves two tax years, it's a good time to use a tax professional or a free IRS-supported tax help program.
+
+## Step 5: What if your 1099-G is simply wrong?
+
+Sometimes the problem isn't a repayment, it's a mistake. The form might double-count a week, include a payment you never got, or skip a repayment you made.
+
+Here's what to do:
+
+1. **Compare the form with your payment history** in your state's online account.
+2. **Contact your state unemployment agency** and ask for a corrected 1099-G. The IRS guidance quoted by the Connecticut Department of Labor (2026) says taxpayers who receive an incorrect Form 1099-G should contact the issuing state agency to request a revised form.
+3. **Don't wait forever.** If the corrected form doesn't arrive in time, Connecticut's guidance (citing the IRS) says to file an accurate return reporting only the income you actually received, and keep records of your requests.
+
+The California EDD (2026) notes that its 1099G can show more than the benefits you actually received in hand, because the total includes federal taxes withheld and any child support taken from your payments. That's not an error. Those amounts were paid on your behalf, so they still count as income to you.
+
+If you see a 1099-G for benefits you never applied for, that's a different problem: likely identity theft. See our guide on [unemployment identity theft and fraudulent claims](/articles/unemployment-identity-theft-fraudulent-claim-what-to-do).
+
+## Step 6: Don't forget about tax that was withheld
+
+If you chose to have federal income tax withheld from your benefits, that withholding shows in Box 4 of your 1099-G. According to IRS Tax Topic 418 (2026), you report Box 4 withholding on line 25b of Form 1040. You get credit for that withholding on your return even if you later repaid some of the benefits, so don't leave it off.
+
+If you didn't have tax withheld, the IRS says you may need to make estimated tax payments. Our guide to [whether unemployment benefits are taxable](/articles/are-unemployment-benefits-taxable-federal-state-tax-guide-2026) explains withholding and state tax rules in more detail.
+
+## Quick checklist before you file
+
+- I have my 1099-G and my overpayment notice.
+- I know the exact dates my repayments were processed.
+- I know whether my state's form already shows repayments.
+- Same-year repayment: I subtracted it on Schedule 1, line 7, and wrote "Repaid" and the amount.
+- Later-year repayment over $3,000: I compared the deduction and the credit methods.
+- Later-year repayment of $3,000 or less: I know it isn't deductible.
+- Anything that looks wrong: I asked my state for a corrected 1099-G and kept proof.
+
+## Do you have to repay the overpayment at all?
+
+The tax rules only matter if the overpayment stands. Before you start paying, make sure the state got it right. Many overpayments come from a reversed eligibility decision, and you usually have the right to appeal by a deadline listed on the notice. Some states also let you ask for a waiver if the overpayment wasn't your fault.
+
+Our guide on [what to do after an unemployment overpayment notice](/articles/unemployment-overpayment-notice-what-to-do) walks through appeals, waivers and payment plans. If the overpayment came from a denial you believe was wrong, our [step-by-step appeal guide](/how-to-appeal-unemployment-denial) can help you respond. And if your claim was denied and a lot of money is at stake, you can find an employment attorney through [BenefitsPath's attorney directory](/attorneys).
+
+## FAQ
+
+**Is a Form 1099-G a bill?**
+No. The Connecticut Department of Labor (2026) says the 1099-G is not a bill that needs to be repaid. It's a tax form showing benefits paid to you.
+
+**I'm on a payment plan that spans two years. How do I handle that?**
+Treat each year's repayments separately, based on when they were processed. Repayments processed in the year you got the benefits are subtracted from that year's income. Repayments in later years follow the $3,000 rule for that later year.
+
+**The state took the overpayment out of my later weekly benefits. Is that a repayment?**
+It's still money you didn't keep, but states report it differently. California's EDD (2026) does not count benefits withheld from your claim as cash repayments on its form. Check your payment history and ask your state how those weeks were reported before you file.
+
+**Do I need to amend last year's return if I repay this year?**
+Generally no. Under IRS Publication 525 (2025), a repayment of income you reported in an earlier year is handled on the return for the year you repay it, using the deduction or credit methods if it's over $3,000.
+
+**Where can I get free help with this?**
+The IRS lists free tax preparation options on IRS.gov, including volunteer programs for people with lower incomes. Bring your 1099-G and all repayment records.
+
+## Sources
+
+- IRS, Publication 525 (2025), Taxable and Nontaxable Income (Unemployment Benefits; Repayments): https://www.irs.gov/publications/p525
+- IRS, Topic No. 418, Unemployment Compensation (updated 2026): https://www.irs.gov/taxtopics/tc418
+- IRS, Instructions for Form 1099-G (12/2026): https://www.irs.gov/instructions/i1099g
+- California Employment Development Department, Tax Information (Form 1099G) FAQ (2026): https://edd.ca.gov/en/unemployment/FAQ_for_1099G
+- Connecticut Department of Labor, The 1099-G Tax Form Explained (2026): https://portal.ct.gov/dolui/the-1099g-tax-form-explained
+`,
+  },
+  {
     slug: 'quit-job-after-pay-cut-or-hours-cut-can-you-get-unemployment-2026',
     title: 'Your Employer Cut Your Pay or Hours. Can You Quit and Still Get Unemployment?',
     description: 'A big pay or hours cut can be good cause to quit and still get unemployment. Learn how big the cut must be, how to protect your claim, and what to say.',
