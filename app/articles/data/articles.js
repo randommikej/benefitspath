@@ -4,6 +4,200 @@
 
 export const articles = [
   {
+    slug: 'how-to-file-unemployment-minnesota-2026-guide',
+    title: 'How Do I File for Unemployment in Minnesota? Answers for 2026-2027',
+    description: 'How to file for unemployment in Minnesota: where to apply, what you need, the $983 weekly maximum, weekly payment requests, the nonpayable week and appeals.',
+    author: 'BenefitsPath Editorial Team',
+    publishedAt: '2026-12-18',
+    updatedAt: '2026-12-18',
+    category: 'State Guides',
+    tags: ['minnesota unemployment', 'how to file unemployment minnesota', 'ui.mn.gov', 'minnesota DEED unemployment', 'minnesota unemployment maximum benefit', 'minnesota nonpayable week', 'minnesota unemployment appeal'],
+    readTime: '10 min read',
+    content: `
+**To file for unemployment in Minnesota, apply online at ui.mn.gov (Sunday through Friday, 6 a.m. to 8 p.m.) or by phone (Monday through Friday, 8 a.m. to 4:30 p.m.) the same week you lose your job or your hours are cut sharply. After that, request a benefit payment every week, keep looking for work, and answer every letter by its deadline.** Your first eligible week is unpaid, so most people get their first payment about three weeks after their account starts.
+
+*This is general information, not legal advice. Minnesota's maximum benefit changes every October, and rules can change. Confirm the details for your own claim with Minnesota Unemployment Insurance (part of DEED).*
+
+Losing a paycheck in Minnesota brings up a lot of questions at once. This guide answers them one at a time, in the order most people ask them. Skip to the question you have right now.
+
+## Where do I apply for unemployment in Minnesota?
+
+You apply through the Minnesota Unemployment Insurance program, run by the Department of Employment and Economic Development (DEED). The official website is ui.mn.gov. DEED's 2026-2027 Information Handbook calls it "the only official source for information about unemployment benefits" and warns that social media posts may not be accurate.
+
+There are two ways to apply, according to DEED (2026):
+
+- **Online:** Sunday through Friday, 6:00 a.m. to 8:00 p.m. Go to ui.mn.gov, select Applicants, then Apply for Benefits.
+- **By phone:** Monday through Friday, 8:00 a.m. to 4:30 p.m. Call 651-296-3644 (Twin Cities area) or 1-877-898-9090 (Greater Minnesota). TTY users can call 1-866-814-1252.
+
+The phone system offers English, Spanish, Hmong and Somali. If you need another language, you can ask for an interpreter when you reach a representative.
+
+## When should I apply?
+
+Apply the same week you become unemployed or your hours are greatly reduced. That's DEED's own advice.
+
+Timing matters because of how Minnesota starts your account. According to DEED (2026), your benefit account takes effect on the Sunday of the week you submit your application. When you apply, you can choose to have it start the previous week if you were already unemployed that week. Under state law, you can't be paid for weeks before your account's effective date, so waiting can cost you.
+
+DEED also notes that the day you apply does not change the amount of your benefits. So there's no advantage to waiting.
+
+## What do I need before I start?
+
+Gather these before you sit down. DEED (2026) lists:
+
+- Your Social Security number. DEED warns that a wrong number can delay payment or lead to a denial.
+- Your driver's license or state ID number.
+- Your work history for the last 18 months: each employer's name, address and phone number, your start and end dates (month and year), your pay rate, and why you no longer work there.
+- Your bank routing and account numbers if you want direct deposit.
+
+If you served in the military in the last 18 months, have your DD-214. Federal workers need their SF8 and SF50. If you're not a U.S. citizen, have your work authorization document ready.
+
+## Do I qualify?
+
+Minnesota looks at a few things. According to DEED's eligibility page (2026), you must:
+
+- Have enough earnings in your **base period**, which is a recent 52-week period of work.
+- Be legally authorized to work in the U.S.
+- Be unemployed, or working substantially reduced hours, through no fault of your own.
+- Actively look for suitable work each week.
+- Be able and willing to start suitable work right away.
+
+Commissions, bonuses, overtime and vacation pay count toward your base period wages. Wages from other states count too, but DEED says you need at least some wages from a Minnesota employer to open a Minnesota account.
+
+Self-employment income usually doesn't count. If you got a 1099 but believe you were really an employee, DEED says you can explain that on the Wage and Employer Correction sheet that comes with your Determination of Benefit Account.
+
+### What if I was fired or I quit?
+
+You can still apply. DEED says that if you're unemployed for any reason other than lack of work, it asks you and your employer the same questions about how the job ended. It then mails both of you a decision. Give detailed, honest answers. Thin answers can make it hard for the state to find you eligible.
+
+## How much will I get each week?
+
+According to DEED's Information Handbook for October 25, 2026 through October 30, 2027, your weekly benefit amount is about 50 percent of your average weekly wage, up to a state maximum of **$983**.
+
+Minnesota law (Minn. Stat. 268.07) sets the details. Your weekly amount is the higher of:
+
+- 50 percent of your average weekly wage across the whole base period, or
+- 50 percent of your average weekly wage in your highest-paid quarter (with a lower cap).
+
+The state's maximum resets on the last Sunday in October each year. Once your account is set up, your weekly amount stays the same even if the maximum changes later.
+
+After you apply, DEED mails you a **Determination of Benefit Account**. It shows your weekly amount and the total available. Check it carefully. If a job or wages are missing, you can appeal it (see the appeal section below).
+
+Want a rough idea before the letter arrives? Try the [BenefitsPath unemployment benefits calculator](/unemployment-benefits-calculator), then compare it to your official determination.
+
+## How many weeks can I collect?
+
+Under Minn. Stat. 268.07, the most you can receive on one account is the lower of:
+
+- One-third of your total base period wages, or
+- 26 times your weekly benefit amount.
+
+So 26 weeks is the ceiling. People with lower or uneven earnings may have fewer weeks.
+
+## How do I request my weekly payment?
+
+You don't get paid automatically. You must request a payment for each week you're unemployed. DEED says to do this even while it's deciding your eligibility or you're waiting on an appeal. You may lose payments for weeks you don't request on time.
+
+You always request payment for a week that has already ended, never the current week.
+
+**Online:** Sunday through Friday, 6:00 a.m. to 8:00 p.m. Log in at ui.mn.gov and select Request Benefit Payment.
+
+**By phone:** Call the same numbers above. DEED (2026) assigns phone times by the last digit of your Social Security number:
+
+- Ends in 1, 3 or 5: Tuesday, 6 a.m. to noon
+- Ends in 7 or 9: Tuesday, noon to 6 p.m.
+- Ends in 0, 2 or 4: Wednesday, 6 a.m. to noon
+- Ends in 6 or 8: Wednesday, noon to 6 p.m.
+- Any number: Thursday or Friday, 6 a.m. to 6 p.m.
+
+## When will my first payment arrive?
+
+According to DEED (2026), the soonest you'll get paid is the third week after your account is set up.
+
+That's because Minnesota law requires a **nonpayable week**. The first week you're eligible isn't paid. You still have to request payment for it and be eligible that week, or it doesn't count. You only serve one nonpayable week in the 52 weeks after you apply.
+
+Your first payment can take longer if you worked too much that week, got other income, or the state needs more information about your job separation or identity.
+
+### Direct deposit or debit card?
+
+You can choose direct deposit or a U.S. Bank ReliaCard Visa debit card. DEED says direct deposit is the quickest way to get paid, usually within three business days after you request a payment. If you don't pick direct deposit when you apply, you'll get the debit card. It arrives in a plain white envelope about 7 to 10 business days after your first payment is issued.
+
+## Can I work part-time and still get benefits?
+
+Sometimes. DEED (2026) says you're not eligible for any week you work 32 or more hours, or any week your gross earnings equal or exceed your weekly benefit amount. If you work less than that, you may get a partial payment.
+
+Report your total hours and gross pay (before taxes) every week, for the week you did the work, not the week you got paid. DEED checks what you report against what employers report. If unreported work leads to an overpayment that DEED finds was fraud, the handbook says you'll owe a 40 percent penalty plus interest.
+
+## Do I have to look for work?
+
+Yes. DEED says you must make a serious effort to find work every week you request a payment, even if you have a part-time job or expect to go back to a seasonal job.
+
+That can include updating your resume, meeting with a job counselor, going to workshops, and applying for jobs that fit your skills. Keep simple notes of what you did each week: the date, employer and what you did.
+
+DEED may also schedule you for a **Reemployment Session**. The handbook says attendance is mandatory and missing it will result in a denial of benefits. Watch your mail and online account for that notice.
+
+## Will other money I receive affect my benefits?
+
+It can. Each week you request payment, Minnesota asks about other income. According to DEED (2026), types that may affect benefits include severance, notice pay or retention pay; sick and holiday pay; vacation pay (also called PTO); pension or 401(k) payments; and workers' compensation. Report it all. DEED will mail you a determination if it changes your payments.
+
+## Are Minnesota unemployment benefits taxed?
+
+Yes. DEED says unemployment is taxable income under both federal and Minnesota law. You can choose to have taxes withheld through your online account or by phone. Your Form 1099-G is mailed by January 31 and is also available in your online account.
+
+## What if my claim is denied?
+
+Don't panic, and don't wait. In Minnesota, you have **45 calendar days** after a determination is sent to file an appeal, according to Minn. Stat. 268.101. The same 45-day window applies to your Determination of Benefit Account under Minn. Stat. 268.07, if you think your wages are wrong.
+
+Keep requesting weekly payments while you appeal. DEED says you may lose payments for weeks you don't request on time.
+
+After you appeal, an unemployment law judge holds a hearing. Under Minn. Stat. 268.105, the notice must go out at least 10 calendar days before the hearing date. If you filed the appeal, you must take part personally. The law says a written statement alone doesn't count, and the judge may dismiss your appeal if you don't participate.
+
+To get ready, read [how to appeal an unemployment denial](/how-to-appeal-unemployment-denial). If your claim was denied and you want help, you can also find an employment attorney through [BenefitsPath's legal help page](/legal-help). For an overview of Minnesota rules, see our [Minnesota unemployment benefits page](/unemployment-benefits-minnesota).
+
+## Quick checklist for laid-off Minnesotans
+
+- Apply at ui.mn.gov the same week your job ends
+- Have your SSN, ID and 18 months of work history ready
+- Pick direct deposit for faster payments
+- Request a payment every week for the week that just ended
+- Report all hours and gross pay for the week you worked
+- Look for work every week and keep notes
+- Open every letter and check your online account
+- Appeal within 45 calendar days if you disagree with a decision
+
+## FAQ
+
+### Is there a waiting week in Minnesota?
+
+Yes. Minnesota calls it a nonpayable week. It's the first week you're eligible, and it isn't paid. You only have one in the 52 weeks after you apply.
+
+### What is the maximum unemployment benefit in Minnesota right now?
+
+According to DEED's handbook, the maximum is $983 a week for accounts effective October 25, 2026 through October 30, 2027. Most people get about half their average weekly wage, up to that cap.
+
+### How long do I have to appeal a Minnesota unemployment decision?
+
+Minnesota law gives you 45 calendar days after the determination is sent. Check the date on your letter and file well before the deadline.
+
+### Can I file in Minnesota if I worked in another state?
+
+You need at least some wages from a Minnesota employer in your base period to open a Minnesota account. If all your work was in another state, DEED says to contact the state where you last worked.
+
+*Rules, amounts and schedules change. Always confirm current details with Minnesota Unemployment Insurance at ui.mn.gov before you act.*
+
+## Sources
+
+- Minnesota DEED, Unemployment Insurance Information Handbook, October 25, 2026 through October 30, 2027: https://ui.mn.gov/assets/22c_tcm1068-193111.pdf
+- Minnesota Unemployment Insurance, Application process: https://ui.mn.gov/applicants/howapply/application-process/index.jsp
+- Minnesota Unemployment Insurance, Benefit account: https://ui.mn.gov/applicants/howapply/benefit-account/index.jsp
+- Minnesota Unemployment Insurance, Wages used to establish an account: https://ui.mn.gov/applicants/howapply/wages-used/index.jsp
+- Minnesota Unemployment Insurance, Eligibility requirements: https://ui.mn.gov/applicants/needtoknow/eligibility-requirements/index.jsp
+- Minnesota Unemployment Insurance, Requesting benefit payments: https://ui.mn.gov/applicants/howapply/info-handbook/requesting-payments.jsp
+- Minnesota Unemployment Insurance, When can I expect my first payment?: https://mn.gov/uimn/applicants/howapply/info-handbook/first-payment.jsp
+- Minnesota Statutes 268.07, Benefit account: https://www.revisor.mn.gov/statutes/cite/268.07
+- Minnesota Statutes 268.101, Determinations: https://www.revisor.mn.gov/statutes/cite/268.101
+- Minnesota Statutes 268.105, Hearings: https://www.revisor.mn.gov/statutes/cite/268.105
+`,
+  },
+  {
     slug: 'repaid-unemployment-overpayment-how-to-handle-taxes-1099-g-2026',
     title: 'Paid Back an Unemployment Overpayment? How to Handle It on Your Taxes',
     description: 'Paid back an unemployment overpayment? Learn how to report it on taxes, the IRS $3,000 rule for later-year repayments, and what to do if your 1099-G is wrong.',
