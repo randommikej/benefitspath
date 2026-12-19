@@ -4,6 +4,151 @@
 
 export const articles = [
   {
+    slug: 'fired-during-probation-or-new-job-can-you-get-unemployment-2026',
+    title: 'Fired During Your Probationary Period or a New Job? Can You Still Get Unemployment?',
+    description: 'Let go during probation or weeks into a new job? Learn when it is not misconduct, how wages from past jobs count, and what to do to protect your claim.',
+    author: 'BenefitsPath Editorial Team',
+    publishedAt: '2026-12-19',
+    updatedAt: '2026-12-19',
+    category: 'Unemployment Eligibility',
+    tags: ['fired during probation unemployment','fired from new job unemployment','probationary period unemployment benefits','fired for poor performance unemployment','unemployment misconduct','alternate base period'],
+    readTime: '8 min read',
+    content: `
+**Yes, in many cases you can still get unemployment if you were fired during your probationary period or after only a few weeks at a new job.** Most states only deny benefits to fired workers when the employer can show misconduct, and simply not being a good fit, not learning the job fast enough, or missing a performance target is usually not misconduct. Whether you qualify also depends on your total wages from all your recent jobs, not just the new one.
+
+*This is general information, not legal advice. Every state writes its own unemployment rules, and they change. Confirm the details for your claim with your state unemployment agency.*
+
+Getting let go from a job you just started can feel embarrassing and confusing. Many people assume that a "probationary" firing means no benefits. That is often not true. This guide walks through what states actually look at and what to do this week.
+
+## Does being "on probation" mean I can't get unemployment?
+
+No. A probationary period is an employer policy, not an unemployment rule. Unemployment agencies don't ask whether you were on probation. They ask two main questions:
+
+1. **Did you earn enough wages in your base period?** This is called monetary eligibility.
+2. **Why did the job end?** If you were fired, the question is usually whether it was for misconduct.
+
+Your probation status can matter as background. For example, an employer may say you were warned during probation. But the label alone does not decide your claim.
+
+## How do states decide if a firing counts as misconduct?
+
+In general, misconduct means something deliberate or seriously careless, not just doing a job poorly. A few state examples show how this works:
+
+- **California:** The Employment Development Department (2026) says on its eligibility page that "if you are fired, your employer must prove there was misconduct."
+- **Massachusetts:** State law (M.G.L. chapter 151A, section 25) disqualifies people fired for "deliberate misconduct in wilful disregard of the employing unit's interest," or for knowingly breaking a reasonable, uniformly enforced rule. It adds that a rule violation does not count if it is "a result of the employee's incompetence."
+- **Florida:** Florida Statutes section 443.036 (2026) defines misconduct as things like "conscious disregard of an employer's interests," deliberate rule violations, or carelessness "to a degree or recurrence that manifests culpability or wrongful intent."
+
+Notice what those definitions have in common. They focus on **intent**. Trying your best and falling short is different from not caring or breaking rules on purpose.
+
+## What if I was let go for not learning the job fast enough?
+
+This is the most common probation firing, and it is often not disqualifying. Texas is a good example because its rules are written out clearly.
+
+The Texas Workforce Commission's Appeals Policy and Precedent Manual (current edition opened in 2026) includes a precedent case, Appeal No. 3616-CF-75, that says: "An individual's inability to learn a job or to increase productivity during a probationary period, in the absence of evidence showing that the individual had previously been able to meet the employer's standards, does not constitute misconduct connected with the work."
+
+The same manual cites Appeal No. 1456-CA-77: when a worker "has performed her work to the best of her ability," not meeting the employer's standards "does not constitute misconduct."
+
+That is one state, but many states follow the same basic idea. If you were new, were trying, and just didn't get up to speed, say so plainly when the agency asks.
+
+## When can a probation firing cost me benefits?
+
+It's fair to know the other side, too. The same Texas manual shows situations that go against workers:
+
+- **Not doing what you know how to do.** If you could do the task correctly and chose not to, that can be misconduct. One Texas case involved a worker who skipped stacking merchandise properly because he felt it took too long.
+- **Simple tasks done carelessly.** Texas precedent says that "where the work is not complex, an employee's failure to pay reasonable attention to simple job tasks is misconduct."
+- **Not improving after a clear warning.** In one Texas case, a manager given 30 days to improve was let go early, and the Commission found that failing to improve was misconduct on those facts.
+- **Breaking a known rule.** Attendance policies, safety rules and similar rules count in most states, especially after a warning.
+
+These outcomes depend heavily on the facts. That's why what you say in your application and phone interview matters so much.
+
+## I only worked a few weeks. Do I have enough wages to qualify?
+
+Possibly yes, because your claim is based on **all** your recent work, not just the job that ended. States look at a "base period," usually about a year of past wages from every employer that reported them.
+
+The California EDD's benefit calculator (2026), for example, tells people to "gather your total wages from all jobs you've had in the last 18 months."
+
+If your most recent wages are needed to qualify, ask about an **alternate base period**. New Jersey's Department of Labor (2026) explains that if your earnings in the regular base year fall short, "we can review your earnings in two alternate base year periods," including one that counts wages in the current quarter up to your last day of work. Not every state offers this, so ask your agency.
+
+You can get a rough idea of your weekly amount with the [BenefitsPath unemployment benefits calculator](/unemployment-benefits-calculator).
+
+## What should I do if I was fired during probation? A step-by-step plan
+
+### Step 1: File right away
+
+Apply in the same week your job ended. Don't wait to find out if you "qualify." The agency decides that, and many states won't pay for weeks before you file.
+
+### Step 2: List all your employers
+
+Include your previous job or jobs from the past 18 months, not just the new one. Missing employers are a common reason people are told they don't have enough wages.
+
+### Step 3: Describe the reason honestly and simply
+
+Use plain words. For example: "I was let go during my training period. My manager said I wasn't meeting the speed target yet. I was trying to learn the job and was not warned about any rule violation."
+
+Avoid saying "I quit" if you didn't. And avoid guessing about what your employer will say.
+
+### Step 4: Gather what you have
+
+Save your offer letter, any written reviews, training records, texts or emails about your performance, and your termination notice. If no one ever warned you, write down that fact and the dates you worked.
+
+### Step 5: Prepare for the phone interview
+
+Your state may call you and your employer to ask about the separation. Have your notes ready. Keep your answers short and focused on facts: what you were asked to do, what you did, and what you were told when you were let go.
+
+### Step 6: Keep filing weekly claims
+
+Even while your claim is under review, request payment every week your state requires it. If you are later approved, you can usually only be paid for weeks you claimed.
+
+### Step 7: Appeal if you're denied
+
+If you get a denial that says misconduct, read the appeal deadline on the notice right away. These deadlines are short in many states. Our guide on [how to appeal an unemployment denial](/how-to-appeal-unemployment-denial) walks through the process, and if your claim was denied and you'd like help, you can also [find an employment attorney through BenefitsPath](/legal-help).
+
+## What if I quit during probation instead?
+
+Quitting is judged differently. When you quit, most states ask whether you had "good cause," and the burden is usually on you to show it. California's EDD (2026) puts it simply: if you quit, you must show you had a good reason.
+
+If your employer told you that you'd be fired soon and you resigned first, tell the agency exactly that. Some states treat this differently from an ordinary quit, but the rules vary. When possible, it's often safer not to resign just to avoid a firing. Ask your state agency or a lawyer before you decide.
+
+## Quick checklist
+
+- File this week, even if you're unsure you qualify
+- List every employer from the last 18 months
+- Describe the separation in plain, factual words
+- Save your offer letter, reviews, messages and termination notice
+- Answer every agency letter and call by the deadline
+- File weekly claims while you wait
+- Appeal quickly if you're denied
+
+## FAQ
+
+### Can my employer stop me from getting unemployment because I was on probation?
+
+Your employer can give its side of the story, but it doesn't make the decision. The state agency decides based on its own law. In many states, the employer must show misconduct to block benefits after a firing.
+
+### Is being fired for poor performance the same as misconduct?
+
+Usually not. In many states, misconduct means deliberate rule-breaking or serious carelessness. Texas precedent, for example, says that not meeting standards after doing your best is not misconduct. But carelessness on simple tasks or refusing to do work you know how to do can be treated differently.
+
+### I worked only two weeks. Will the agency use my old job's wages?
+
+In most states, yes. Your base period includes wages from all employers during that time. If your regular base period comes up short, ask whether your state offers an alternate base period.
+
+### Should I mention I was on probation when I apply?
+
+You can, but focus on the reason you were let go. If you were told you weren't meeting a target or weren't a good fit, say that. Honest, specific answers tend to help more than labels.
+
+*Rules, amounts and deadlines change, and every state is different. Always confirm current details with your state unemployment agency before you act.*
+
+## Sources
+
+- California Employment Development Department, Eligibility for Unemployment Insurance: https://www.edd.ca.gov/en/unemployment/eligibility/
+- California Employment Development Department, Unemployment Benefits Calculator: https://edd.ca.gov/en/unemployment/ui-calculator/
+- Massachusetts General Laws, Chapter 151A, Section 25: https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXI/Chapter151A/Section25
+- Florida Statutes, Section 443.036 (Definitions): https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0400-0499/0443/Sections/0443.036.html
+- Texas Workforce Commission, Appeals Policy and Precedent Manual: https://www.twc.texas.gov/sites/default/files/appeals/docs/appeals-policy-precedent-manual-twc.pdf
+- New Jersey Department of Labor and Workforce Development, Alternate Base Years: https://www.nj.gov/labor/myunemployment/before/about/who/alternatebaseyears.shtml
+`,
+  },
+  {
     slug: 'how-to-file-unemployment-minnesota-2026-guide',
     title: 'How Do I File for Unemployment in Minnesota? Answers for 2026-2027',
     description: 'How to file for unemployment in Minnesota: where to apply, what you need, the $983 weekly maximum, weekly payment requests, the nonpayable week and appeals.',
