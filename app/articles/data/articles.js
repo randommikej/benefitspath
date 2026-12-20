@@ -4,6 +4,177 @@
 
 export const articles = [
   {
+    slug: 'unemployment-claim-pending-issue-on-hold-what-to-do-2026',
+    title: 'Unemployment Claim Stuck on "Pending"? What It Means and What to Do While You Wait',
+    description: 'Your unemployment claim says pending or issue on file? Learn what it means, how long reviews take, and the steps that protect your back pay while you wait.',
+    author: 'BenefitsPath Editorial Team',
+    publishedAt: '2026-12-20',
+    updatedAt: '2026-12-20',
+    category: 'Unemployment Appeals',
+    tags: ['unemployment claim pending','unemployment issue on file','unemployment adjudication delay','unemployment claim on hold','keep certifying weekly','unemployment back pay'],
+    readTime: '9 min read',
+    content: `
+**If your unemployment claim says "pending" or "issue on file," it usually means the state found a question about your eligibility and is holding payment until someone reviews it.** It is not a denial. The most important thing you can do right now is keep filing your weekly certifications, answer every request from the agency quickly, and save copies of everything, because in many states you can be paid for those weeks later if you are approved.
+
+*This is general information, not legal advice. Every state runs its own unemployment program, and rules change. Confirm the details for your claim with your state unemployment agency.*
+
+Seeing your claim sit in "pending" week after week is stressful, especially when rent is due. This guide explains what is usually going on behind that status and gives you a step-by-step plan for the waiting period.
+
+## What does "pending" actually mean on an unemployment claim?
+
+When you file, the state checks two big things: whether you earned enough wages to qualify, and whether anything about your situation might make you ineligible. If something raises a question, the system flags an "issue" on your claim and holds payment until a staff member, often called an adjudicator, makes a decision.
+
+State agencies describe it in similar ways:
+
+- The Idaho Department of Labor (2026) says, "A pending issue means we need more information to decide your eligibility," and that "most pending issues delay payment until they are resolved."
+- The New York State Department of Labor (2026) says a status of "Issue on File – Pending" means your claim is under review, and that the department will "resolve most issues within 30 days."
+- The California Employment Development Department (2026) says a pending status can mean it needs to determine your eligibility or verify your identity, and it may schedule a phone interview with you.
+
+### What kinds of issues put a claim on hold?
+
+Common reasons include:
+
+- **How you lost your job.** If you quit or were fired, the state usually asks you and your former employer for each side of the story.
+- **Identity verification.** Your identity hasn't been confirmed yet.
+- **Something you answered on a weekly certification.** For example, you reported you were sick, traveling, in school, or turned down work.
+- **Extra pay.** Severance, vacation payout, or pension money that might reduce your benefits.
+- **Wage questions.** Wages from an employer are missing, or you worked in another state.
+
+Your online account or the letters the agency sends often name the issue, even if the wording is short. Look for it, because knowing the issue tells you what proof to gather.
+
+## How long does an unemployment claim stay pending?
+
+There's no single national answer. It depends on your state, how busy it is, and how complicated your issue is. A simple question may clear in days. A dispute with your former employer can take several weeks.
+
+There are federal standards that push states to move quickly. Under federal regulations (20 CFR 640.5), the U.S. Department of Labor expects states to issue 87% of first payments within 14 days after the end of the first payable week in states with a waiting week, and within 21 days in states without one. The Department of Labor (2023) also tracks how fast states decide eligibility issues and sets an acceptable level of 80% for that timeliness measure.
+
+These are goals for the state as a whole, not promises to you. A state can meet its numbers while your own claim takes longer.
+
+## What should I do while my claim is pending? A step-by-step plan
+
+### Step 1: Keep filing your weekly certifications
+
+This is the step people most often get wrong. Many people stop certifying because they think, "Why bother? I'm not getting paid." That can cost you money.
+
+The Virginia Employment Commission (2026) says that if benefits are awarded after a decision or hearing, "all weeks claimed will be paid" as long as you met the weekly requirements. It also warns that if you don't keep claiming, "you may lose entitlement to the unclaimed weeks." New York (2026) likewise tells claimants to keep certifying if they believe they are eligible.
+
+Skipping certifications can also close your claim. Idaho (2026) lists "two (2) weeks in a row" without weekly certifications as a reason a claim closes.
+
+Answer each weekly question honestly, including any work or earnings. Keep doing your required work search activities and logging them, too.
+
+### Step 2: Check your online account and mail every few days
+
+Agencies often send questionnaires, document requests, or interview appointments while a claim is pending. New York (2026) tells claimants to sign in, check every notification, and respond promptly to requests like questionnaires or document uploads.
+
+Set a reminder on your phone to check your account and your mailbox at least twice a week. Look in your spam folder too.
+
+### Step 3: Respond fast to any request
+
+Idaho (2026) asks claimants to respond within 48 hours to avoid more delays. Other states may give you a set number of days. Whatever the deadline on your notice, treat it as firm.
+
+When you answer a questionnaire:
+
+- Stick to facts: dates, who said what, and what happened.
+- Keep it short and clear.
+- Upload or attach proof when you can, like a layoff email, a text from your manager, or a doctor's note.
+- Save a screenshot or copy of what you sent.
+
+### Step 4: Be ready for a phone interview
+
+If the issue is about why you left your job, the state may call you. California (2026) says that if you miss your phone interview, it "will decide your eligibility based on the information we have." That could mean a decision made mostly on your employer's version.
+
+Before the call:
+
+- Write a short timeline of your last few weeks at work.
+- Have any documents in front of you.
+- Keep your phone charged and answer calls from unknown numbers around the interview time.
+- If you truly can't make the time, contact the agency before the appointment. California asks claimants to reach out at least one day before the interview.
+
+Want to know what these calls are like? Our guide to [what to do if you missed your unemployment phone interview](/articles/missed-unemployment-phone-interview-what-to-do-2026) covers that situation too.
+
+### Step 5: Understand "conditional" payments if your state offers them
+
+Some states pay you while they review an issue. California (2026) says it may make a conditional payment, which is a payment made "while your eligibility is being investigated." The catch: you may have to pay that money back if the state later finds you were not eligible.
+
+If you get a conditional payment, it's wise to keep track of it and avoid assuming it is final.
+
+### Step 6: Keep a simple record
+
+A notebook or notes app works fine. Write down:
+
+- The date you filed and each week you certified
+- Every call you made, who you spoke with, and what they said
+- Every document you sent and when
+- Confirmation numbers
+
+If your claim is later denied, this record can help with an appeal.
+
+## Will calling the unemployment office speed things up?
+
+Usually not. New York (2026) says plainly that "calling us does not speed up the review process." Calling can still make sense if:
+
+- You got a notice you don't understand
+- You need to reschedule an interview
+- Your account asks you to call
+- Your claim has been pending much longer than the state says is normal
+
+If you can't get through, many states have online message forms or local workforce offices. Your state representative's office can sometimes help with very long delays, too.
+
+## What happens when the pending issue is decided?
+
+The state will send a written decision, often called a determination. New York (2026) says you can view it in your account as a Notice of Determination.
+
+**If you're approved,** you're usually paid for the eligible weeks you certified while you waited.
+
+**If you're denied,** read the notice carefully. It should explain the reason and how to appeal. Appeal deadlines can be short, sometimes just days to a few weeks depending on the state, so don't wait. Our [step-by-step guide on how to appeal an unemployment denial](/how-to-appeal-unemployment-denial) walks you through it, and you can also connect with an employment attorney through BenefitsPath if you want help with your case.
+
+Keep certifying weekly during the appeal too. As Virginia notes, weeks you don't claim may be lost even if you win.
+
+## How can I cover bills while my claim is on hold?
+
+Waiting with no income is hard. A few ideas:
+
+- Call your landlord, lender, or utility company early and ask about a payment plan.
+- Look into food help like SNAP, which has its own application.
+- Ask your state agency if it offers conditional payments.
+
+Our guide on [covering rent and bills while waiting for your first payment](/articles/waiting-for-first-unemployment-payment-how-to-cover-rent-utilities-bills-2026) has more detail. You can also use the [unemployment benefits calculator](/unemployment-benefits-calculator) to estimate what your weekly amount might be once payments start.
+
+## FAQ
+
+### Does "pending" mean my unemployment claim was denied?
+
+No. Pending means a decision hasn't been made yet. A denial comes as a written determination that explains the reason and how to appeal.
+
+### Should I keep certifying if my claim is pending?
+
+In most states, yes. Agencies like Virginia and New York tell claimants to keep filing weekly claims while a decision is pending. If you stop, you may lose payment for weeks you didn't claim, and some states close your claim after missed weeks.
+
+### Will I get back pay if my pending claim is approved?
+
+Usually you're paid for the eligible weeks you certified while you waited. You generally won't be paid for weeks you never claimed.
+
+### Why is my claim still pending after a month?
+
+Disputes about why you left a job, missing wages, and identity checks can take longer, and busy periods slow things down. Check your account for requests you may have missed. If nothing is outstanding, contact the agency and ask what the issue is and whether anything is needed from you.
+
+### Can my former employer make my claim stay pending?
+
+Your employer's response to a question about why you left can trigger a review. But the state, not your employer, makes the decision.
+
+*Rules, timelines and processes change, and every state is different. Always confirm current details with your state unemployment agency before you act.*
+
+## Sources
+
+- Idaho Department of Labor, I just applied for unemployment insurance. Now what?: https://www.labor.idaho.gov/?p=4718
+- New York State Department of Labor, Your Claim Status in Unemployment Services: https://dol.ny.gov/node/68181
+- California Employment Development Department, Claim Status: https://edd.ca.gov/en/claim-status
+- Virginia Employment Commission, Should I continue to file my weekly claims while waiting for a decision or appeals hearing?: https://www.vec.virginia.gov/FAQs/unemployment/should-i-continue-file-my-weekly-claims-while-waiting-decision-or-appeals-hearing
+- Code of Federal Regulations, 20 CFR 640.5 (Benefit payment promptness standard), via Cornell Law School: https://www.law.cornell.edu/cfr/text/20/640.5
+- U.S. Department of Labor, UIPL 09-23 Attachment I (UI performance measures): https://www.dol.gov/sites/dolgov/files/ETA/advisories/UIPL/2023/UIPL%2009-23/Attachment%20I%20%28Accessible%20PDF%29.pdf
+`,
+  },
+  {
     slug: 'fired-during-probation-or-new-job-can-you-get-unemployment-2026',
     title: 'Fired During Your Probationary Period or a New Job? Can You Still Get Unemployment?',
     description: 'Let go during probation or weeks into a new job? Learn when it is not misconduct, how wages from past jobs count, and what to do to protect your claim.',
