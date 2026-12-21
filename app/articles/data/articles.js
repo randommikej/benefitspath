@@ -4,6 +4,153 @@
 
 export const articles = [
   {
+    slug: 'lost-job-pay-child-support-how-to-lower-payments-modification-2026',
+    title: 'Lost Your Job and Pay Child Support? How to Ask for a Lower Payment Before Debt Piles Up',
+    description: 'Lost your job and pay child support? Your order does not change on its own. Learn how to request a review, what proof to gather, and why timing matters.',
+    author: 'BenefitsPath Editorial Team',
+    publishedAt: '2026-12-21',
+    updatedAt: '2026-12-21',
+    category: 'Job Loss Finance',
+    tags: ['child support after job loss', 'lower child support payment', 'child support modification', 'child support review and adjustment', 'unemployment and child support', 'money while unemployed'],
+    readTime: '8 min read',
+    content: `
+**Losing your job does not lower your child support on its own. The amount in your order stays the same until a court or your child support agency officially changes it, so the most important step is to ask for a review right away.** Under federal law, a lower amount generally can only apply from the date the other parent is notified of your request, not from the day you lost your job. Every week you wait can turn into back support you still owe.
+
+*This is general information, not legal advice. Child support rules are set by each state and change over time. Confirm the details for your case with your local child support office or the court that issued your order.*
+
+If you just lost your paycheck and you pay support, you are probably worried about two things at once: taking care of your kids and keeping up with bills on much less money. This Q&A walks through the questions parents ask most, in plain language.
+
+## Does my child support go down automatically when I lose my job?
+
+No. Your order is a legal obligation, and it keeps running at the same amount until it is formally changed.
+
+The Texas Office of the Attorney General (2026) puts it plainly: "Informal agreements between parents do not change the court-ordered amount." In Texas, the amount can be changed only through a court hearing or the state's in-office review process. Other states work the same basic way, even if their process has a different name.
+
+That means even if the other parent says "don't worry about it this month," the full amount usually still counts as owed on paper.
+
+## Why does it matter so much to ask quickly?
+
+Because of a federal rule about past-due support. Federal law (42 U.S.C. 666(a)(9)) requires states to treat each missed payment as a judgment that is "not subject to retroactive modification." The law allows a change only for the period while a request is pending, "but only from the date that notice of such petition has been given" to the other parent.
+
+In everyday terms:
+
+- If you lose your job in January but don't ask for a change until May, the months in between generally stay at the old amount.
+- Any support you couldn't pay for those months becomes arrears (back support), which can lead to enforcement actions.
+- Asking early is one of the few things fully in your control.
+
+## Can I ask for a change even if my order is new?
+
+Usually, yes, if your situation has really changed. Federal law sets up two paths:
+
+1. **The regular review.** States must offer a review at least every 3 years if a parent asks, according to 42 U.S.C. 666(a)(10) and the federal regulation at 45 CFR 303.8.
+2. **A review sooner than 3 years.** The same regulation says that outside the 3-year cycle, the state must review the order and adjust it "if the requesting party demonstrates a substantial change in circumstances."
+
+A job loss is the kind of change these rules are designed for. The California Department of Child Support Services (2026) lists "You are laid off or fired from your job" as a reason to ask for a modification. The Texas Office of the Attorney General (2026) says a "material and substantial change in circumstances" includes when the paying parent's income "has increased or decreased."
+
+## How big does the change have to be?
+
+Each state sets its own threshold. Two examples:
+
+- **California:** The Department of Child Support Services (2026) says modifications generally happen if the support amount would change by 20% or $50, whichever is less.
+- **Texas:** The Texas Office of the Attorney General (2026) says an order can be reviewed if it is more than three years old and the amount would differ by 20% or $100 under the guidelines, or if there has been a material and substantial change in circumstances.
+
+Your state may use different numbers. Your local child support office can tell you its rule.
+
+## Will a judge assume I could still be earning my old pay?
+
+It depends on your state and your situation. Many states can "impute" income, which means basing support on what a court thinks you could earn instead of what you actually earn. This is more likely if it looks like someone quit or stopped working on purpose.
+
+Federal rules put limits on how states do this. Under 45 CFR 302.56, state guidelines must base support on the paying parent's earnings, income and "other evidence of ability to pay." If a state imputes income, it has to consider your specific circumstances, including your work history, job skills, education, health, your "record of seeking work," and the local job market.
+
+That is why your job search records matter. If you are collecting unemployment, you are probably already logging your job search each week for your state. Keep copies. The same records can help show a child support agency or judge that you are actively looking for work.
+
+## How do I ask for a lower payment?
+
+The exact steps vary, but most parents have two routes.
+
+### Route 1: Ask your child support agency for a review
+
+If your case is handled by your state's child support agency, you can ask it to review your order. The California Department of Child Support Services (2026) says asking for a review is free and that you need an open case, which can be opened at any time. In Texas, the Office of the Attorney General (2026) lets parents with an active case submit a Request for Review online or by mail, and it notes that "only 1 modification request should be submitted," since extra requests can slow things down.
+
+Once the agency has your request, federal rules (45 CFR 303.8) give the state up to 180 calendar days from receiving it, or from locating the other parent if that comes later, to review the order and either adjust it or decide it should not change.
+
+### Route 2: File with the court yourself
+
+If the agency can't handle your request, or your case isn't with the agency, you can usually file a motion with the court that issued your order. The California Department of Child Support Services (2026) says that if the agency can't request a modification for you, you can file your own motion, and that the county Family Law Facilitator can help for free. Many other states have court self-help centers that do similar work.
+
+Because a change usually can only reach back to when the other parent was notified, ask the agency or court clerk how notice works in your state and when your request officially counts as filed.
+
+## What proof should I gather?
+
+Gather what shows your old income, your new income and your efforts to find work. A good starting list:
+
+- Your termination or layoff letter, or anything in writing from your employer
+- Your last few pay stubs
+- Your unemployment approval letter and weekly benefit amount, or your denial notice if you were denied (the California Department of Child Support Services (2026) specifically lists unemployment benefit documentation as proof)
+- Any severance or final pay details
+- Your job search log, applications and interview emails
+- Your current monthly bills, if your state asks for a financial statement
+
+Not sure what your weekly unemployment amount will be yet? You can get a rough idea with the [BenefitsPath unemployment benefits calculator](/unemployment-benefits-calculator), then replace it with the real number once your state sends your determination.
+
+## Can my unemployment benefits be taken for child support?
+
+Yes, in many cases. States can withhold child support from unemployment benefits, often automatically once your claim is connected to your child support case. Our guide on [whether unemployment benefits can be garnished for child support or debts](/articles/can-unemployment-benefits-be-garnished-child-support-debt-collectors-2026) explains how that works.
+
+This is another reason to request a review. If your support amount was set based on a full paycheck, the withholding from a smaller unemployment check can take a much bigger bite. A review is how the amount gets matched to your new income.
+
+## Could asking for a review make my payment go up?
+
+It's possible, and it's fair to know that before you file. The Texas Office of the Attorney General (2026) says "it is possible that the amount of child support you are ordered to pay could go up," because modifications are based on the paying parent's current income. Federal rules also say a review can result in an "upward or downward change."
+
+For most people who just lost a job, a review is more likely to lower the amount than raise it. But if you get a new job at higher pay before the review is done, the outcome could change. Report changes honestly; the agency will use your current information.
+
+## What should I do while I wait for a decision?
+
+Reviews can take months. While yours is pending:
+
+- **Pay what you can.** Partial payments still reduce what you owe and show good faith.
+- **Keep your contact information current** with the agency and the court so you don't miss a notice or hearing date.
+- **Respond to every letter quickly.** Missing a deadline can delay your review or lead to a decision without your input.
+- **Keep filing for unemployment every week** if you are eligible, and keep your job search records.
+- **Talk to the other parent if it's safe to do so.** Being open about what's happening can reduce conflict, even though an informal deal does not change the legal amount.
+
+## What if my unemployment claim was denied?
+
+A denial makes this harder, because you may have no income at all while your support amount stays the same. You can usually appeal an unemployment denial, but deadlines are short. Our guide on [how to appeal an unemployment denial](/how-to-appeal-unemployment-denial) walks through the steps. If you'd like help from a lawyer with the denial, you can find an employment attorney through [BenefitsPath's legal help page](/legal-help). For child support itself, a family law attorney, legal aid office or court self-help center is the right place to ask.
+
+## Frequently asked questions
+
+### Can I just stop paying until I find a new job?
+
+Stopping without a formal change is risky. The full amount generally keeps adding up, and federal law generally prevents unpaid past amounts from being reduced later. Pay what you can and request a review right away.
+
+### Do I need a lawyer to lower my child support?
+
+Not always. Many parents ask their state child support agency for a review at no cost. In California, the Department of Child Support Services (2026) says a review is free and that the county Family Law Facilitator can help people file their own court motion. A lawyer can still help if your case is complicated or contested.
+
+### How long does a child support review take?
+
+Federal rules (45 CFR 303.8) give states up to 180 calendar days after receiving a request, or after locating the other parent, to finish a review. Some states move faster. Court timelines vary.
+
+### If I get a new job soon, should I still request a review?
+
+Ask your local child support office. If you expect to be back at similar pay within a few weeks, a review may not be worth it. If your job search could take months, or your new job pays much less, asking early protects you from back support building up.
+
+### What if the other parent receives public assistance?
+
+When the custodial parent receives certain public assistance, the state may have a direct interest in the case. You can still ask for a review. Contact the agency handling your case for how it works in your state.
+
+## Sources
+
+- U.S. Code, 42 U.S.C. 666 (State laws to improve child support enforcement, including (a)(9) on retroactive modification and (a)(10) on review and adjustment): https://www.law.cornell.edu/uscode/text/42/666
+- Electronic Code of Federal Regulations, 45 CFR 303.8, Review and adjustment of child support orders (2026): https://www.ecfr.gov/current/title-45/subtitle-B/chapter-III/part-303/section-303.8
+- Electronic Code of Federal Regulations, 45 CFR 302.56, Guidelines for setting child support orders (2026): https://www.ecfr.gov/current/title-45/subtitle-B/chapter-III/part-302/section-302.56
+- California Department of Child Support Services, Modify My Payment (2026): https://childsupport.ca.gov/modify-my-payment
+- Texas Office of the Attorney General, Support Modification Process (2026): https://texasattorneygeneral.gov/child-support/paying-and-receiving-child-support/get-back-track/modify-child-support/support-modification-process
+`
+  },
+  {
     slug: 'unemployment-claim-pending-issue-on-hold-what-to-do-2026',
     title: 'Unemployment Claim Stuck on "Pending"? What It Means and What to Do While You Wait',
     description: 'Your unemployment claim says pending or issue on file? Learn what it means, how long reviews take, and the steps that protect your back pay while you wait.',
