@@ -4,6 +4,191 @@
 
 export const articles = [
   {
+    slug: 'state-unemployment-website-down-cyberattack-how-to-file-december-2026',
+    title: 'State Unemployment Website Down After the Cyberattacks? How to File and Protect Your Benefits',
+    description: 'Unemployment website down after the December 2026 cyberattacks? See how to file or certify, what KS, MD, CT, ME, MS, TX and GA say, and how to avoid scams.',
+    author: 'BenefitsPath Editorial Team',
+    publishedAt: '2026-12-22',
+    updatedAt: '2026-12-22',
+    category: 'Unemployment News',
+    tags: ['unemployment website down', 'unemployment cyberattack 2026', 'file unemployment by phone', 'backdate unemployment claim', 'weekly certification outage', 'unemployment data breach'],
+    readTime: '9 min read',
+    content: `
+**If your state's unemployment website is down, try to file by phone or through your state's temporary process now, and keep written proof of every attempt.** Several states hit by this month's cyberattacks, including Kansas, Maryland, Maine and Georgia, have said that eligible people will not lose benefits because of an outage. The rules for catching up are different in each state, though, so the steps below explain what to do this week and where the hardest-hit states stand.
+
+*This is general information, not legal advice. The state details below were checked on December 22, 2026, and they are changing quickly. Confirm the latest instructions with your state unemployment agency before you act.*
+
+Losing a paycheck right before the holidays is hard enough. Finding a "system offline" message when you go to file makes it worse. You did nothing wrong, and there are useful things you can do while you wait.
+
+## Why are state unemployment websites down?
+
+In early December 2026, attackers went after unemployment systems across the country. CNBC (December 17, 2026), citing the Associated Press, reported disruptions in at least 17 states. Some states were attacked directly. Others, such as Georgia, took their sites down as a precaution.
+
+The U.S. Department of Labor (December 11, 2026) said its Office of Inspector General is leading a criminal investigation, and that no federal systems were compromised.
+
+There is also a knock-on delay. CNBC reports that the Social Security Administration temporarily cut its connections with state unemployment systems to protect its own data. States use those connections to check identities, so some claims may take longer even where the website works.
+
+## What should I do right now if I can't file?
+
+### Step 1: Go to your state's official website by typing the address
+
+Don't click a link in a text, email or search ad. Type the address yourself, and look for a notice about the outage. Many states have posted a temporary form, a phone number or a questions page there.
+
+### Step 2: Call, or ask about in-person help
+
+If the website won't take your claim, call. Michele Evermore of the National Employment Law Project told CNBC that states are generally required to offer other ways to file, such as by phone or in person. Expect long waits.
+
+Some states can't take new claims by any method today. If you hear that, ask these three questions:
+
+- Will you backdate my claim to the week I lost my job?
+- Is there a list or form I can use so you contact me when filing reopens?
+- Where will you post the reopening date?
+
+### Step 3: Write down every attempt
+
+Start a simple log on paper or in your phone. Include:
+
+- Your last day of work
+- The date and time of each try to file or certify
+- Screenshots of any error or outage message
+- Phone numbers you called, how long you waited, and the name of anyone you spoke with
+
+If there is ever a question about why your claim or weekly certification was late, this log helps you explain it.
+
+### Step 4: Keep doing your weekly job search
+
+An outage does not automatically pause work search rules. The Kansas Department of Labor (December 15, 2026) told claimants to keep records of their work search activities while its system is offline. Maryland's temporary form still asks for three job search activities a week.
+
+Write down the employer, the date, the job and how you applied. Our guide to [work search requirements](/articles/unemployment-work-search-requirements-2026) covers what usually counts.
+
+### Step 5: Catch up as soon as your state reopens
+
+Don't assume missed weeks will be added for you. In most of the states below, you still have to file or certify for each one, and there may be a time limit. Georgia, for example, is giving people two weeks to certify for the week they missed.
+
+## Where do things stand in my state?
+
+These are the states where we found recent, specific instructions. If yours isn't listed, check your state agency's website.
+
+### Kansas: website offline, weekly certifications open
+
+- **Already had a claim?** You can file missed weekly certifications through a temporary option at dol.ks.gov, according to WIBW (December 21, 2026).
+- **Need a new claim?** New claims could not be filed as of December 21, according to the Kansas Reflector's report that day. Governor Laura Kelly's Executive Order 26-08 suspends the usual two-week limit, so the state can accept backdated claims later.
+- **Appeals:** The Kansas Department of Labor (December 15, 2026) said appeals can be filed by mail or fax, and that scheduled hearings will continue.
+- **Phone:** 785-575-1460 or 1-800-292-6333.
+
+### Maryland: temporary certification, no new claims yet
+
+- **Already had a claim?** The Maryland Department of Labor (updated December 22, 2026) says you can certify with a short form at unemployment.maryland.gov, by phone at 667-207-6520, or in person at 100 S. Charles Street in Baltimore. Have an unexpired driver's license, state ID or passport ready.
+- **Need a new claim?** The state can't accept new claims right now. It says it will help people file backdated claims once filing resumes.
+- **Appeals:** Hearings already on the calendar will go on, but decisions may be delayed.
+
+### Connecticut: relaunch delayed
+
+- The Connecticut Department of Labor said on December 22, 2026, that ReEmployCT would not relaunch that day as planned because of problems found in testing. No new date was given.
+- The site is not taking new claims or weekly certifications. The state says eligible filers will receive funds for the days the system was shut down.
+- After the relaunch, people with existing claims will go first, and new applications will open later, according to a December 22 news report on the delay.
+
+### Maine: file by phone
+
+- ReEmployME went offline on December 14. You can file by calling 1-800-593-7660, according to Maine Public (December 16, 2026).
+- The state says eligible people won't lose benefits, but processing and payments will be slower.
+
+### Mississippi: file and certify by phone
+
+- The Mississippi Department of Employment Security says you can file claims and weekly certifications by calling 601-493-9427 during business hours.
+- The agency says yes, you can ask to backdate a claim by calling that same number. The line is closed December 24 and 25.
+
+### Texas: use the phone lines
+
+- The most recent reports we found, from December 17, 2026, said the online unemployment portal was still down.
+- To request a payment or check your claim, call Tele-Serv at 800-558-8321. To file a new claim, call a Tele-Center at 800-939-6631, according to ABC13 Houston (December 13, 2026).
+- CNBC reports that Texas extended deadlines that fell on or after December 4.
+
+### Georgia: back online, with a new identity step
+
+- The Georgia Department of Labor says its system is running again. WALB (December 22, 2026) reports that claimants must verify their identity through ID.me inside the MyUI portal before payments are released.
+- File your certification for the week you missed. You have two weeks to do it.
+
+If ID.me gives you trouble, see our guide on [what to do when your identity can't be verified](/articles/unemployment-denied-identity-not-verified-id-me-what-to-do-2026).
+
+## Was my personal information stolen?
+
+It depends on your state, and in some places the answer isn't known yet. Here is what two states have shared:
+
+- **Kansas:** People who filed a claim between July 1, 2018 and December 9, 2026 may be affected. The information may include names, birth dates, Social Security numbers or bank details, the Hays Post (December 21, 2026) reports. The state is mailing letters and offering free credit and identity monitoring.
+- **Connecticut:** CNBC reports that data for 66,399 filers was exposed. The state is mailing letters explaining how to sign up for credit monitoring. It also suggests that past and present filers tell their bank and watch their accounts.
+
+You don't have to wait for a letter to protect yourself. The Federal Trade Commission says a credit freeze is free, does not affect your credit score, and stays in place until you lift it. You need to contact all three credit bureaus: Equifax, Experian and TransUnion.
+
+If you learn that someone filed a claim using your name, follow the steps in our guide to [unemployment identity theft](/articles/unemployment-identity-theft-fraudulent-claim-what-to-do).
+
+## How do I spot a scam during the outage?
+
+Be careful with any message offering to "fix" or "restore" your claim. Outages give scammers an easy story to tell.
+
+- Connecticut says it does not do claims or account work by text or social media.
+- Georgia says it will not call, text or email to ask for your password, PIN, verification code or full Social Security number.
+- The Federal Trade Commission has long warned that scammers build fake unemployment websites and send people there by text and email. If you get a message about your claim, contact the agency using details from its official website.
+
+If you already gave information to a site you now doubt, go to IdentityTheft.gov for a recovery plan.
+
+## How do I cover bills until payments start?
+
+Start with the bill that has the most serious consequence if it's late, usually rent or utilities. Call before the due date, explain that your state's unemployment system is down, and ask for a short extension in writing. A screenshot of the outage notice can help. You can also call 211 to ask about local help.
+
+Our guide on [covering rent, utilities and bills while you wait for your first payment](/articles/waiting-for-first-unemployment-payment-how-to-cover-rent-utilities-bills-2026) has more options. To plan ahead, the [BenefitsPath unemployment benefits calculator](/unemployment-benefits-calculator) can give you a rough idea of your weekly amount.
+
+## What if I'm denied because I filed late?
+
+Read the notice closely and check the appeal deadline. If the outage caused the delay, say so in your appeal, and include your log and screenshots. Don't wait for the website to come back if your state accepts appeals by mail or fax.
+
+Our page on [how to appeal an unemployment denial](/how-to-appeal-unemployment-denial) walks through the process. If you'd like help, you can look for an employment attorney through [BenefitsPath's legal help page](/legal-help).
+
+## Frequently asked questions
+
+### Will I lose the weeks I couldn't file?
+
+Kansas, Maryland, Maine and Georgia have said eligible people won't lose benefits because of the outage. You still have to meet the normal rules, and you will usually need to file or certify for those weeks once you can.
+
+### Should I wait for the website instead of calling?
+
+If your state takes claims by phone, calling now is usually the safer choice. In many states, a claim starts the week you file, and backdating is not always automatic.
+
+### I already get benefits. Will my payments stop?
+
+They might be delayed. Some states kept paying people whose requests were already in, while others paused payments. Check your state's notice, and certify through any temporary option it offers.
+
+### Do I need to change my password?
+
+Yes, once your state's site is back. CNBC reports that Connecticut will require all users to update their passwords. If you used the same password for your bank or email, change it there now.
+
+### When will every state be back online?
+
+No one has given a date for all of them. Kansas had no estimated date for its public website, and Connecticut postponed its relaunch on December 22. Check your state's official page every day or two.
+
+## Sources
+
+- U.S. Department of Labor, statement on state unemployment systems (December 11, 2026): https://dol.gov/index.php/newsroom/releases/osec/osec20261211-0
+- Kansas Department of Labor update (December 15, 2026): https://content.govdelivery.com/accounts/KSOG/bulletins/4368105
+- WIBW, Kansas disaster declaration and executive order (December 21, 2026): https://www.wibw.com/2026/12/21/gov-kelly-issues-disaster-declaration-executive-order-response-kdol-ai-cyberattack/
+- Kansas Reflector, republished by Yahoo News (December 21, 2026): https://www.yahoo.com/news/us/articles/officials-offer-way-file-weekly-224557262.html
+- Hays Post, Kansas data exposure details (December 21, 2026): https://hayspost.com/posts/9a0ee8ff-e563-4401-bb0b-e4ea5bb85fe6
+- Maryland Department of Labor, BEACON incident questions and answers (updated December 22, 2026): https://labor.maryland.gov/unemployment-insurance/beacon-cybersecurity-faqs.shtml
+- Maryland Department of Labor announcement (December 18, 2026): https://www.einpresswire.com/article/963592856/gov-moore-maryland-department-of-labor-announce-new-options-for-unemployment-claimants-amid-ongoing-cyber-incident-response
+- Connecticut Department of Labor, ReEmployCT recovery page (December 22, 2026): https://portal.ct.gov/dol/knowledge-base/articles/reemployct-cyberattack-recovery
+- Yahoo News, Connecticut relaunch delay (December 22, 2026): https://www.yahoo.com/news/us/articles/relaunch-state-unemployment-system-delayed-161400312.html
+- Maine Public (December 16, 2026): https://www.mainepublic.org/maine/2026-12-16/maines-unemployment-system-temporarily-offline-due-to-cyberattack
+- Mississippi Department of Employment Security (2026): https://mdes.ms.gov/
+- ABC13 Houston, Texas phone options (December 13, 2026): https://abc13.com/story/texas-unemployment-website-remains-down-cyber-incident/20154081/
+- CBS Austin, Texas portal status (updated December 17, 2026): https://cbsaustin.com/news/local/texas-unemployment-portal-still-down-experts-discuss-potential-ai-assisted-attacks
+- Georgia Department of Labor (2026): https://dol.georgia.gov/
+- WALB, Georgia system back online (December 22, 2026): https://www.walb.com/2026/12/22/georgia-unemployment-system-back-online-after-cybersecurity-shutdown/
+- CNBC, where workers face delays (December 17, 2026): https://www.cnbc.com/2026/12/17/cyberattacks-unemployment-benefits.html
+- Federal Trade Commission, credit freezes and fraud alerts: https://consumer.ftc.gov/articles/credit-freezes-and-fraud-alerts
+- Federal Trade Commission, fake unemployment websites (2021): https://consumer.ftc.gov/consumer-alerts/2021/03/scammers-reportedly-using-fake-unemployment-benefits-websites-phishing-lures
+`,
+  },
+  {
     slug: 'lost-job-pay-child-support-how-to-lower-payments-modification-2026',
     title: 'Lost Your Job and Pay Child Support? How to Ask for a Lower Payment Before Debt Piles Up',
     description: 'Lost your job and pay child support? Your order does not change on its own. Learn how to request a review, what proof to gather, and why timing matters.',
