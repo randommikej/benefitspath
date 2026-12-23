@@ -4,6 +4,201 @@
 
 export const articles = [
   {
+    slug: 'how-to-file-unemployment-oregon-2026-guide',
+    title: 'How to File for Unemployment in Oregon: 7 Deadlines That Protect Your Benefits (2026-2027)',
+    description: 'How to file for unemployment in Oregon: 7 deadlines to know, the $902 weekly maximum, Frances Online, ID checks, work search rules and how to appeal.',
+    author: 'BenefitsPath Editorial Team',
+    publishedAt: '2026-12-23',
+    updatedAt: '2026-12-23',
+    category: 'State Guides',
+    tags: ['oregon unemployment', 'how to file unemployment oregon', 'frances online', 'oregon weekly claim', 'oregon unemployment maximum benefit', 'oregon unemployment appeal deadline'],
+    readTime: '9 min read',
+    content: `
+**To file for unemployment in Oregon, apply through Frances Online at frances.oregon.gov or call 1-877-345-3484, ideally the same week you lose your job or your hours are cut.** Then file a separate weekly claim starting the next Sunday, even if you haven't been approved yet. After that, most problems come down to missed deadlines, so this guide is built around the seven that matter most.
+
+*This is general information, not legal advice. It was checked against state sources on December 23, 2026. Rules change, so confirm the details of your own claim with the Oregon Employment Department.*
+
+If you just lost your income, you don't need to learn the whole system today. Start with Deadline 1, then come back for the rest.
+
+## The 7 deadlines at a glance
+
+1. **Apply:** the week you lose work
+2. **First weekly claim:** the Sunday through Saturday after you apply
+3. **Verify your identity:** 10 business days from the date the letter is sent
+4. **WorkSource Oregon tasks:** the date printed in your notice
+5. **Challenge a wrong benefit amount:** 10 calendar days from mailing
+6. **Work search and weekly claim:** every week
+7. **Appeal a denial:** 20 calendar days from mailing
+
+## Deadline 1: When should I apply?
+
+Apply as soon as you're out of work. According to the Oregon Employment Department's Claimant Handbook, new claims take effect the week you file your application, so waiting can cost you time.
+
+You can apply three ways:
+
+- **Online:** Frances Online, at frances.oregon.gov. The state says this is the fastest way.
+- **By phone:** 1-877-FILE-4-UI (1-877-345-3484). Interpreters are free.
+- **On paper:** Form 115, by mail or fax, if you can't use the other two.
+
+Have these ready:
+
+- Your Social Security number, or your USCIS, A-number or I-94 number
+- Names, addresses and phone numbers for every employer in the past 18 months
+- Your start and end dates at each job
+- Your bank routing and account numbers, if you want direct deposit
+
+Check everything before you hit submit. The state warns that you can't change a claim once it's sent, and a mistake can delay your money by days or weeks.
+
+**Filing over the holidays?** The department's alerts page says its offices are closed Friday, December 25, 2026, and phones reopen at 9 a.m. on Monday, December 28. Frances Online stays open, but payments may run one business day late.
+
+### Do I qualify?
+
+You generally need to be out of work, or working reduced hours, through no fault of your own. You also need enough recent work. Under Oregon law (ORS 657.150), you can meet that test in one of two ways:
+
+- You were paid at least $1,000 in your base year, **and** your total base year wages were at least one and a half times your highest quarter, **or**
+- You worked at least 500 hours in covered jobs during your base year
+
+Your base year is usually the first four of the last five completed calendar quarters. If you apply in October, November or December 2026, that's July 1, 2025 through June 30, 2026. A claim filed in the first quarter of 2027 would use October 1, 2025 through September 30, 2026.
+
+If you don't qualify that way, the state looks at your four most recently completed quarters instead. This is called the alternate base year.
+
+Were you fired, or did you quit? The handbook says neither one automatically makes you ineligible. The state reviews each case, so apply and describe what happened accurately.
+
+## Deadline 2: When do I file my first weekly claim?
+
+Your application does not get you paid by itself. You also have to file a weekly claim for each week you want benefits.
+
+An Oregon benefit week runs Sunday through Saturday. You can claim a week starting the Sunday after it ends, and you have until midnight the following Saturday.
+
+Here's an example. If you apply on Wednesday, December 23, 2026, you would claim that week between Sunday, December 27 and Saturday, January 2.
+
+File in Frances Online or call the automated line at 800-982-8920, which is open 24 hours a day. Three things to know:
+
+- **Your first eligible week is unpaid.** Oregon calls it the waiting week. You still have to claim it to get credit.
+- **Don't wait for approval.** If you're approved later, you can be paid for past eligible weeks, but only the ones you claimed.
+- **If you miss a week, restart your claim.** You can do that in Frances Online or by phone. The state says a missed week is the most common reason benefits are delayed.
+
+## Deadline 3: How long do I have to verify my identity?
+
+After you apply, the state usually sends a letter within a few days. You then have **10 business days from the date the letter is sent** to verify your identity in person. The letter also appears in your Frances Online account.
+
+You can do this at:
+
+- **A participating post office.** Sign up in Frances Online first. You then have seven days to go. If you run out of time, you can sign up again.
+- **A WorkSource Oregon center.** Bring two primary documents, such as a driver's license and a passport, or one primary and two secondary documents.
+
+If you miss the date, you're ineligible until you finish. Go as soon as you can. The state says the process is the same, and you don't need to call first.
+
+## Deadline 4: What do I have to do with WorkSource Oregon?
+
+Most people who live in Oregon, or commute to work there, must register at iMatchSkills.org and then meet one on one with WorkSource Oregon staff. The meeting can be online or in person.
+
+Your notice will list the due date, but you can book before it arrives. If you have to do this meeting and verify your identity, ask about doing both in one visit.
+
+If you live elsewhere and don't usually commute to Oregon, you register with your home state's job service and send Oregon proof.
+
+## Deadline 5: What if my benefit amount looks wrong?
+
+You'll get a Wage and Potential Benefit Report. It lists your employers, wages, hours, weekly benefit and total possible benefits. The state says most initial claims take about three weeks to review and decide.
+
+Read this report the day it comes. If you disagree with the wages or amounts, you have only **10 calendar days from the mailing date** to appeal.
+
+### How much does Oregon unemployment pay?
+
+Your weekly benefit is 1.25% of your total gross wages in the base year, within limits. For claims filed on or after June 28, 2026, the Oregon Employment Department sets the minimum at **$211 a week** and the maximum at **$902 a week**.
+
+- Base year wages of $30,000 come to about $375 a week
+- Base year wages of $41,600 come to $520 a week
+- Base year wages of $72,160 or more reach the $902 maximum
+
+You can collect up to 26 times your weekly amount in a 52-week benefit year. State law also caps the total at one-third of your base year wages, if that is less. That cap mostly affects people with low base year wages.
+
+For a quick estimate, try our [unemployment benefits calculator](/unemployment-benefits-calculator). You can also see our [Oregon unemployment benefits page](/unemployment-benefits-oregon).
+
+### Can I work part-time and still get paid?
+
+Often, yes. You must work less than 40 hours and earn less than your weekly benefit amount that week.
+
+You can earn up to one-third of your weekly benefit, or 10 times Oregon's highest minimum wage, whichever is greater, before your check shrinks. After that, it drops dollar for dollar. The Portland metro minimum wage is $16.80 through June 30, 2027, so the second figure is $168.
+
+For example, say your weekly benefit is $600 and you earn $300 in a week. One-third of your benefit is $200. The other $100 comes off your check, which leaves $500.
+
+Report gross pay, before taxes, for the week you **did the work**, not the week you got paid.
+
+## Deadline 6: What do I have to do every week?
+
+Oregon asks for **at least five work-search activities a week**, and at least two must be direct contact with employers. That means applying or asking about work in the way the employer wants.
+
+The other activities can include:
+
+- Updating your resume
+- Reviewing job listings
+- Using services at a WorkSource Oregon center
+- Going to an interview
+
+Write down the date, employer, job title, how you made contact and the result. You'll report these on your weekly claim.
+
+There is an exception for short layoffs. If you and your employer expect you to return to full-time work within four weeks, you may only need to stay in touch with that employer. Members in good standing with a closed union keep in contact with the union instead.
+
+## Deadline 7: How long do I have to appeal a denial?
+
+You have **20 calendar days from the date an administrative decision was mailed**. Look for the "date issued" in the top right corner of the first page. Don't mix this up with the shorter 10-day limit for benefit amounts.
+
+You can ask for a hearing:
+
+- In Frances Online, under "View or Change Benefit Details," then "File an Appeal"
+- By leaving a message at 503-947-3149
+- With Form 2602, by fax to 503-947-1335 or by mail
+
+Include your Social Security or customer ID number, the letter ID, the decision date, why you disagree, and any times you can't attend. Hearings are usually held by phone in front of an administrative law judge.
+
+**Keep filing weekly claims while you wait.** If you win, the state pays only for weeks you claimed on time and were otherwise eligible for.
+
+Our guide on [how to appeal an unemployment denial](/how-to-appeal-unemployment-denial) covers the general process. If your claim was denied and you'd like help, you can look for an employment attorney through [BenefitsPath's legal help page](/legal-help).
+
+## Frequently asked questions
+
+### How long does it take to get unemployment in Oregon?
+
+The state says most initial claims take about three weeks to review. Yours may take longer if you missed a weekly claim, worked in another state or for the federal government, or if there are questions about why you left your job.
+
+### Is Oregon unemployment taxed?
+
+Yes. The handbook says benefits are taxable by both the federal and state governments. You can choose to have federal tax, state tax, both or neither withheld, and you can change that choice later.
+
+### How will I be paid?
+
+By direct deposit or on a U.S. Bank ReliaCard, a prepaid Visa card. If you don't set up direct deposit before your first payment, the state mails you the card. Oregon says it will never charge you a fee to get benefits, so treat any request for money as a scam.
+
+### What if my hours were cut but I still have a job?
+
+You may still qualify. Oregon counts you as unemployed in any week you work less than 40 hours and earn less than your weekly benefit amount.
+
+### What does "In Review" mean in Frances Online?
+
+It means the state is checking whether you're eligible for that week. It is not a denial. Check your messages and mail every day, answer any questions quickly, and keep filing weekly.
+
+## Sources
+
+- Oregon Employment Department, How to Apply for Unemployment Insurance Benefits (2026): https://unemployment.oregon.gov/file-a-claim
+- Oregon Employment Department, How to File a Weekly Claim (2026): https://unemployment.oregon.gov/weekly-claims
+- Oregon Employment Department, Do I Qualify? (2026): https://unemployment.oregon.gov/eligibility
+- Oregon Employment Department, What Happens After I File? (2026): https://unemployment.oregon.gov/after-i-file
+- Oregon Employment Department, Verify Your Identity (2026): https://unemployment.oregon.gov/verify-identity
+- Oregon Employment Department, Job Seeking and WorkSource Oregon (2026): https://unemployment.oregon.gov/find-a-job
+- Oregon Employment Department, Restarting a Claim (2026): https://unemployment.oregon.gov/restarting-a-claim
+- Oregon Employment Department, Appeals Process (2026): https://unemployment.oregon.gov/appeals
+- Oregon Employment Department, Payment Delivery Options (2026): https://unemployment.oregon.gov/payment-options
+- Oregon Employment Department, Status Messages (2026): https://unemployment.oregon.gov/frances-status
+- Oregon Employment Department, Frequently Asked Questions (2026): https://unemployment.oregon.gov/questions
+- Oregon Employment Department, Unemployment Insurance Claimant Handbook: https://unemployment.oregon.gov/uploads/docs/UIPUB350-EN.pdf
+- Oregon Employment Department, Employer News, June 11, 2026 (2026 benefit amounts): https://www.oregon.gov/employ/Businesses/Documents/Employer%20News%20Archived%20issues/Employer%20News%2006.11.2026.pdf
+- Oregon Employment Department, Alerts (December 2026): https://www.oregon.gov/employ/Pages/Alerts.aspx
+- Oregon Bureau of Labor and Industries, Minimum Wage (2026-2027): https://www.oregon.gov/boli/workers/Pages/minimum-wage.aspx
+- Oregon Revised Statutes 657.150: https://oregon.public.law/statutes/ors_657.150
+`,
+  },
+  {
     slug: 'state-unemployment-website-down-cyberattack-how-to-file-december-2026',
     title: 'State Unemployment Website Down After the Cyberattacks? How to File and Protect Your Benefits',
     description: 'Unemployment website down after the December 2026 cyberattacks? See how to file or certify, what KS, MD, CT, ME, MS, TX and GA say, and how to avoid scams.',
