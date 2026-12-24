@@ -4,6 +4,156 @@
 
 export const articles = [
   {
+    slug: 'workplace-closed-for-holidays-shutdown-can-you-get-unemployment-2026',
+    title: 'Workplace Closed for the Holidays Without Pay? Can You Get Unemployment for a Short Shutdown?',
+    description: 'Job shut down between Christmas and New Year? How unemployment works for a short holiday layoff, and how holiday pay, PTO and waiting weeks change it.',
+    author: 'BenefitsPath Editorial Team',
+    publishedAt: '2026-12-24',
+    updatedAt: '2026-12-24',
+    category: 'Unemployment Eligibility',
+    tags: ['holiday shutdown unemployment', 'temporary layoff', 'holiday pay and unemployment', 'plant shutdown', 'waiting week', 'recall date'],
+    readTime: '8 min read',
+    content: `
+**Often, yes. If your employer closes for the holidays and doesn't pay you, you can usually apply for unemployment even though you still have a job to go back to.** But a short shutdown may not lead to a check. In many states the first week is unpaid, and holiday or vacation pay for those days can shrink or wipe out what you'd get.
+
+*This is general information, not legal advice. It was checked against state and federal sources on December 24, 2026. Rules differ by state and change, so confirm the details with your state unemployment agency.*
+
+The answers below use rules from several states as examples. Yours may work differently.
+
+## I still have my job. Does a holiday shutdown really count as unemployment?
+
+It can. A shutdown is generally treated as a temporary layoff: you're out of work because your employer has none for you right now, not because of something you did.
+
+States have their own names for this. Washington calls it "standby." According to the Washington Employment Security Department (2026), you may be on standby if you're temporarily unemployed because your employer didn't have work for you and you have a probable date to return.
+
+Massachusetts gives a holiday example. Its guidance for workers whose hours follow the school calendar says that if you aren't working over the break and aren't getting holiday pay, you may qualify. That can include people who work for private companies serving schools, such as some bus drivers. Many people employed directly by schools are treated differently if they have "reasonable assurance" of returning. Our article on [teachers and reasonable assurance](/articles/can-teachers-collect-unemployment-over-summer-reasonable-assurance-2026) explains that rule.
+
+You still have to meet your state's normal requirements, such as having earned enough wages before you applied.
+
+## Will I actually get paid for one week off?
+
+This is where many people are caught by surprise. Many states have a **waiting week**: the first week you qualify for, which you must claim but don't get paid for.
+
+- **California:** The Employment Development Department (EDD) says you must serve a one-week unpaid waiting period before getting paid. You only get credit for it if you certify for that week and meet all the requirements.
+- **New York:** The state Department of Labor says the first week is unpaid, and that you must still certify and complete three work search activities.
+- **Massachusetts:** The state says you won't be paid for the first week of a new claim.
+
+So if your shutdown lasts one week and this is a new claim, you may get nothing for it in a state like these. If it lasts two weeks, the second could be payable.
+
+There are two reasons it may still be worth applying:
+
+1. **Shutdowns sometimes get longer.** If your return date slips, your claim is already open.
+2. **You may be laid off again.** In many states you serve the waiting week once per claim year, so getting it done now could help later. Ask your state how it works.
+
+**Already have a claim from earlier this year?** You may only need to reopen it. Massachusetts, for example, tells workers with an existing claim to reopen it starting the week the break begins. See our guide to [reopening an unemployment claim](/articles/how-to-reopen-or-reactivate-unemployment-claim-2026-guide).
+
+## What if I'm getting holiday pay for Christmas or New Year's Day?
+
+Report it. Holiday pay often counts against your benefits for the week the holiday falls in, even if the money arrives in a later paycheck.
+
+- **Pennsylvania:** The Department of Labor & Industry says holiday pay is deductible for the week the holiday occurs, no matter when it's paid. It comes off once it's more than your "partial benefit credit," the amount you can earn before your benefit drops.
+- **Ohio:** State law (section 4141.31) reduces benefits by holiday pay that is assigned to a specific week.
+- **California:** A state appeals board case dealt with this exact situation. In Precedent Decision P-B-410 (1979), a plant closed from just before Christmas until after New Year's, with a set return date. The board found that pay for the December holidays counted as wages for that week. Because it was more than the worker's weekly benefit, no benefits were due for the week.
+
+This year, Christmas Day and New Year's Day both fall on a Friday. In a state with Sunday-to-Saturday benefit weeks, that puts them in two different weeks:
+
+- **December 20 to 26:** Christmas Eve and Christmas Day
+- **December 27 to January 2:** New Year's Eve and New Year's Day
+
+If you're paid for one holiday in a week, you might still get a partial benefit. If you're paid for several days, you might get nothing for that week. It depends on your pay, your weekly benefit and your state's formula. You can get a rough idea of your weekly benefit with our [unemployment benefits calculator](/unemployment-benefits-calculator).
+
+## My employer is making me use PTO. Can I still file?
+
+You can apply, but vacation pay during a short shutdown often counts against you. What usually matters is whether you have a **definite return date**.
+
+Pennsylvania says vacation pay is deducted only if it's above your partial benefit credit *and* you have a definite recall date. If your layoff is permanent or has no end date, it isn't deducted.
+
+California draws a similar line. EDD guidance says a fixed layoff with a specific recall date normally doesn't end your employment, so vacation pay for that time counts as wages. If you're laid off with no definite return date, vacation pay generally doesn't count.
+
+If you have no PTO left, or you're too new to have earned any, there may be no vacation pay to count. Those unpaid days are the ones to ask your state about.
+
+If your job has ended for good, different rules may apply. See [how a PTO payout affects unemployment](/articles/does-pto-vacation-payout-affect-unemployment-benefits-2026).
+
+## Do I have to look for another job for one or two weeks?
+
+Maybe not. Many states ease the job search rule if you have a return date, but you often have to tell them about it. Don't assume you're excused.
+
+- **Missouri:** Workers with an approved recall date don't have to search for work. If the layoff is eight weeks or less, you give the date when you file.
+- **Pennsylvania:** You may be exempt from work search and work registration if your recall date is *in writing*. The exemption ends on that date.
+- **Washington:** You don't have to look for work while you're on standby.
+
+**One simple step helps in any state:** ask your employer for a short email or notice with the last day of work, the date you're expected back, and which days will be paid. Save a copy.
+
+## When should I apply?
+
+Apply during the first week you're off, not after you're back at work. In Pennsylvania, for example, an application takes effect the Sunday that starts the week you apply. If you wait, you have to ask for the claim to be backdated, and the state decides whether to allow it.
+
+State offices and phone lines may be closed on the holidays, so try the online system first.
+
+When you apply:
+
+1. **Describe it accurately.** If your employer closed and plans to bring you back, that's a temporary layoff for lack of work, not a quit.
+2. **Give your exact return date** if you have one.
+3. **Report all holiday, vacation and other pay** for each week, before taxes, even if you haven't received it yet.
+4. **File your weekly claim** for every week you're off, including an unpaid waiting week.
+5. **Report your return to work.** Claim the weeks you were off, then stop once you're back full time.
+
+If you leave out holiday pay by accident, correct it as soon as you can. Unreported pay can lead to an [overpayment notice](/articles/unemployment-overpayment-notice-what-to-do) later.
+
+Wondering if a January claim would pay more? Read [whether to wait until January to file](/articles/should-you-wait-until-january-2027-to-file-unemployment-benefit-increases) first.
+
+## I'm on salary. Can my employer skip my pay for the shutdown?
+
+It depends on whether you did any work that week. The U.S. Department of Labor says salaried workers who are exempt from overtime must generally get their full salary for any week in which they do any work. They don't have to be paid for a workweek in which they do no work at all.
+
+So if you're exempt and worked Monday before a Tuesday closing, federal rules generally call for your full salary that week. Being paid in full also means you likely wouldn't qualify for unemployment for it. If your check looks short, ask payroll first. You can also call the Labor Department at 1-866-487-2365.
+
+Different rules apply to hourly workers, who are generally paid for the hours they work.
+
+## What if my claim is denied?
+
+Read the reason on the notice and check the appeal deadline right away. In a shutdown case, look for these mix-ups:
+
+- The state thinks you quit
+- Holiday or vacation pay was counted in the wrong week
+- The state doesn't have your return date
+
+A note from your employer may help clear these up. If you disagree with the decision, our guide on [how to appeal an unemployment denial](/how-to-appeal-unemployment-denial) covers the steps. You can also look for an employment attorney through [BenefitsPath's legal help page](/legal-help).
+
+## Frequently asked questions
+
+### Will filing for unemployment get me in trouble with my boss?
+
+Your employer will normally be told about the claim, because the state checks why you're off work. Filing for a temporary layoff is a routine use of the system. If you're treated badly for it, write down what happened and ask your state labor agency about your rights.
+
+### Can I travel while my workplace is closed?
+
+Check before you go. Most states expect you to be available for work, and travel can affect that. Pennsylvania says claimants generally aren't eligible while out of the country, and asks you to report it if you were away for any part of a week.
+
+### What if my employer pushes back the reopening date?
+
+Tell your state agency and get the new date in writing. Pennsylvania requires written notice of the change to keep certain exemptions. Keep filing your weekly claims in the meantime.
+
+### What if the shutdown becomes a permanent layoff?
+
+Update your claim. Your job search duties may start, and vacation pay may be treated differently once you have no return date.
+
+## Sources
+
+- California EDD, Total and Partial Unemployment TPU 460.75 (vacation, sick and holiday pay): https://edd.ca.gov/en/uibdg/total_and_partial_unemployment_tpu_46075
+- California Unemployment Insurance Appeals Board, Precedent Decision P-B-410: https://cuiab.ca.gov/wp-content/uploads/sites/13/precedent-decisions/pb410.pdf
+- California EDD, Receive Your First Payment: https://edd.ca.gov/en/unemployment/step-6-receive-your-first-payment/
+- Massachusetts, Unemployment Benefits for Workers Whose Hours Change With the School Calendar: https://www.mass.gov/info-details/unemployment-benefits-for-workers-whose-hours-change-with-the-school-calendar
+- Missouri Department of Labor, Work Search Waiver (Recall Date): https://labor.mo.gov/faqs/knowledge-base/help-how-can-i-request-work-search-waiver-recall-date-my-employees-who-will-be
+- New York State Department of Labor, After You've Applied FAQ: https://dol.ny.gov/after-youve-applied-unemployment-frequently-asked-questions
+- Ohio Revised Code, Section 4141.31: https://codes.ohio.gov/ohio-revised-code/section-4141.31
+- Pennsylvania Department of Labor & Industry, UC Benefits Information: https://www.pa.gov/agencies/dli/programs-services/unemployment/for-employers/uc-benefits
+- Pennsylvania Department of Labor & Industry, Filing FAQs: https://www.pa.gov/agencies/dli/resources/for-claimants-workers/benefits-information/using-the-uc-system/claimant-faqs/filing-for-unemployment-compensation-faqs.html
+- U.S. Department of Labor, Fact Sheet 17G (Salary Basis): https://www.dol.gov/agencies/whd/fact-sheets/17G-overtime-salary
+- Washington Employment Security Department, Temporary Layoffs and Furloughs: https://esd.wa.gov/get-financial-help/unemployment-benefits/basic-eligibility-requirements/temporary-layoffs-and-furloughs
+`,
+  },
+  {
     slug: 'how-to-file-unemployment-oregon-2026-guide',
     title: 'How to File for Unemployment in Oregon: 7 Deadlines That Protect Your Benefits (2026-2027)',
     description: 'How to file for unemployment in Oregon: 7 deadlines to know, the $902 weekly maximum, Frances Online, ID checks, work search rules and how to appeal.',
