@@ -4,6 +4,180 @@
 
 export const articles = [
   {
+    slug: 'accused-of-unemployment-fraud-honest-mistake-what-to-do-2026',
+    title: 'Accused of Unemployment Fraud Over an Honest Mistake? What to Do Before the Deadline',
+    description: 'Got a letter saying you committed unemployment fraud? How states tell a mistake from fraud, what the penalties are, and how to appeal step by step.',
+    author: 'BenefitsPath Editorial Team',
+    publishedAt: '2026-12-25',
+    updatedAt: '2026-12-25',
+    category: 'Unemployment Appeals',
+    tags: ['unemployment fraud appeal', 'false statement penalty', 'willful misrepresentation', 'unemployment overpayment', 'unreported earnings', 'unemployment hearing'],
+    readTime: '8 min read',
+    content: `
+**If your state says you committed unemployment fraud but you made an honest mistake, appeal in writing before the deadline on your letter.** Fraud generally means you *knowingly* gave false information or hid something to get benefits. You can challenge the fraud finding even if you agree that you were paid too much.
+
+*This is general information, not legal advice. It was checked against state and federal sources on December 25, 2026. Rules differ by state and change, so confirm the details with your state unemployment agency.*
+
+A letter like this is frightening, especially when money is already tight. The most useful thing you can do today is find two things on it: the deadline and the reason.
+
+## What does "fraud" mean on an unemployment letter?
+
+States use different names for it: "false statement," "willful misrepresentation," "concealment" or simply "fraud." The common thread is intent.
+
+- **Ohio:** The state's overpayment policy (October 2026) says fraud is when a person knowingly gave false information or withheld information to receive benefits. A mistake or misunderstanding is listed as non-fraud.
+- **New York:** The Unemployment Insurance Appeal Board's manual (2020) says willful means "knowingly," "intentionally" or "deliberately" making a false statement. It doesn't require a criminal plan to defraud.
+- **Wisconsin:** In a 2015 decision, the Labor and Industry Review Commission said an honest mistake isn't concealment. The state has the burden of proving that you meant to mislead it.
+
+So there are really two questions in your case: **Were you overpaid?** And if so, **did you do it on purpose?** You can lose the first and still win the second.
+
+## Why does the fraud label matter so much?
+
+It usually costs more, and it can close off other help. Federal law (42 U.S.C. 503) requires states to add a penalty of at least 15% when an overpayment was caused by the person's fraud. Many go higher:
+
+- **New York:** $100 or 15% of the overpaid benefits, whichever is greater, according to the Appeal Board manual (2020). You can also lose some future benefits.
+- **Ohio:** 25%, plus interest if you haven't repaid within 30 days after the final order. Non-fraud overpayments carry no penalty or interest.
+- **Connecticut:** 50% for a first fraud overpayment and 100% for later ones, according to the state Department of Labor.
+
+Here's what that looks like. On a $2,000 overpayment, a 25% penalty adds $500, for a total of $2,500. If the fraud finding is reversed but the overpayment stands, you'd owe the $2,000.
+
+There's also the question of a **waiver**, which means the state forgives the debt. Maryland, for example, says an overpayment can't be waived if it was due to fraud. Removing the fraud finding may put that option back on the table.
+
+## What counts as an honest mistake?
+
+No list covers every case, but published decisions show how judges think.
+
+**Things that have helped people:**
+
+- **A true slip.** New York's manual says an inadvertent error isn't willful. Its example is a person who certified before the week was over and got the days wrong.
+- **Relying on what the employer said.** One New York worker's letter blamed downsizing, so choosing "lack of work" wasn't a willful false statement.
+- **Trying to get it right.** Legal Aid at Work, a California nonprofit, suggests showing the steps you took, such as calling the agency or asking for advice.
+
+**Things that have hurt people:**
+
+- **Not reading the handbook.** New York's manual says this generally isn't an excuse if the handbook would have given you the answer.
+- **Reporting take-home pay when the question asked for gross pay,** if you knew that gross pay was required.
+- **Taking a boss's word for it.** In the 2015 Wisconsin case, a supervisor told a worker she didn't have to report a second job. She lost, partly because she never checked with the state.
+- **Guessing.** A California precedent decision (P-B-436, 1984) found that a careless or reckless answer can count as a knowing false statement.
+
+If one of the second group sounds like you, you can still appeal. It just means you should be ready to explain what you understood at the time, and why.
+
+## What should I do now? 7 steps
+
+### 1. Find your deadline today
+
+It's printed on the notice, and it may run from the mailing date rather than the day you opened it. New York and Maryland both allow 30 days. Some states give you less time, so go by your own letter.
+
+If the date has passed, file anyway and explain why you're late. Our guide to [late appeals and good cause](/articles/missed-unemployment-appeal-deadline-late-appeal-good-cause-2026) covers how that works.
+
+### 2. Work out what kind of letter you have
+
+Some letters only *ask questions*. Others are an official decision. If yours asks for information, answer by the date given. U.S. Department of Labor guidance (Program Letter 1-16, 2015) says states must contact you and give you a reasonable amount of time to be heard before deciding a payment was improper.
+
+If it's a decision, that same guidance says it must be in writing, include the facts and legal basis, and explain how and when to appeal.
+
+### 3. Appeal every decision you disagree with
+
+You may get more than one notice: one for the weeks you weren't eligible, one for the overpayment and one for the penalty. Check whether each needs its own appeal. If you're not sure, list every notice by date and number in your appeal.
+
+You don't need to argue the whole case yet. Something short and true works, such as:
+
+*I am appealing the decision dated [date], including the finding of fraud, the overpayment and any penalty. I did not knowingly give false information. I request a hearing.*
+
+Only say what is accurate for you. If you agree you were overpaid, you can appeal just the fraud finding and penalty. Keep a copy and proof of when you sent it.
+
+### 4. Ask for the evidence
+
+Ask for your claim file, including the answers you submitted each week and the exact questions you were shown. The wording matters. If a question was confusing, or no answer fit your situation, that can help explain what happened.
+
+Many cases start with a computer match between benefit records and employer wage reports. Federal guidance says that when a state gets a match, it must gather the relevant information and give you a chance to respond.
+
+### 5. Rebuild the weeks in question
+
+Make a simple table with one row per week:
+
+- The days you worked
+- Your gross pay (before taxes) for those days
+- The date you were paid
+- What you reported to the state
+
+This often shows the cause. A common one is reporting pay in the week you *received* it when your state wanted it in the week you *earned* it. It can also reveal errors in the state's math. Our [guide to working part time on unemployment](/articles/working-part-time-while-on-unemployment-2026) explains more about reporting earnings.
+
+### 6. Gather proof of what you were thinking
+
+At the hearing, the judge will want to know why you answered the way you did. Useful items include:
+
+- Pay stubs, schedules and bank deposits
+- Texts or emails with your employer about your hours or why you left
+- Call logs or notes from conversations with the unemployment agency
+- Any letter showing the state knew the facts and approved you anyway
+- Records of a health, language or reading difficulty that affected how you understood the form
+
+See [what the judge may ask at a hearing](/articles/unemployment-appeal-hearing-questions-what-the-judge-will-ask-2026) to practice your answers.
+
+### 7. Fix anything that's still wrong
+
+If you're still claiming benefits and realize you've been reporting something incorrectly, correct it now. New York's manual describes a case where only the benefits paid *before* the person gave the right information could be recovered. If you remain unemployed, ask your agency whether to keep filing weekly claims while you appeal.
+
+## When should I talk to a lawyer first?
+
+Consider getting legal help before you give a statement if:
+
+- An investigator, prosecutor or police officer has contacted you
+- The letter mentions criminal charges
+- The amount is large or covers many weeks
+- You aren't sure that everything you reported was true
+
+Some states can prosecute unemployment fraud, and what you say in an appeal may be used elsewhere. A lawyer can help you decide what to say and when.
+
+You can look for an employment attorney through [BenefitsPath's legal help page](/legal-help). If you can't afford one, the Legal Services Corporation has a free online tool for finding legal aid near you. In New York, the state's Claimant Advocate Office offers free, confidential help preparing for a hearing at 855-528-5618, though its advocates can't represent you.
+
+## What happens if I ignore the letter?
+
+The decision will usually become final, and it gets much harder to argue that it was a mistake. The state can then try to collect. Depending on where you live, that can mean holding back future benefits, garnishing wages or taking tax refunds.
+
+Federal refunds can be reached too. Under 26 U.S.C. 6402(f), the debts that qualify include final overpayments caused by fraud or by failing to report earnings. The state must first notify you and give you at least 60 days to show that you don't owe the debt.
+
+## Frequently asked questions
+
+### Can I appeal only the fraud part?
+
+Generally, yes. If you agree with the overpayment but not the reason, say so clearly. Legal Aid at Work notes that in California you can contest the false statement penalty even if the overpayment amount is right.
+
+### Do I have to pay while my appeal is pending?
+
+It depends on the state. Maryland says you don't need to repay until you've received a final decision. Ask your agency, and get the answer in writing if you can.
+
+### What if I never filed the claim at all?
+
+That may be identity theft, which is handled differently. Follow our steps for [reporting a fraudulent claim filed in your name](/articles/unemployment-identity-theft-fraudulent-claim-what-to-do), and still pay attention to any appeal deadline.
+
+### Will I be able to get unemployment again?
+
+Often, but there may be a waiting period or a debt to clear first. Maryland says a fraud finding makes you ineligible to apply for one year. Ohio requires fraud overpayments to be repaid in full before you can qualify again.
+
+### What if I lose the hearing?
+
+You can usually appeal to a higher board, and there's a new deadline for that. Read [how second-level appeals work](/articles/lost-unemployment-appeal-hearing-second-level-board-review-what-next-2026). For the basics of a first appeal, see [how to appeal an unemployment denial](/how-to-appeal-unemployment-denial).
+
+## Sources
+
+- California Unemployment Insurance Appeals Board, Precedent Decision P-B-436: https://cuiab.ca.gov/wp-content/uploads/sites/13/precedent-decisions/pb436.pdf
+- Connecticut Department of Labor, What Is a Monetary Penalty?: https://portal.ct.gov/dol/knowledge-base/articles/ui-overpayments/what-is-a-monetary-penalty?language=en_US
+- Legal Aid at Work, False Statement Determinations: https://legalaidatwork.org/factsheet/false-statement/
+- Legal Aid at Work, Unemployment Insurance Overpayment: https://legalaidatwork.org/factsheet/unemployment-insurance-overpayment/
+- Legal Services Corporation, Get Legal Help: https://www.lsc.gov/about-lsc/what-legal-aid/get-legal-help
+- Maryland Department of Labor, Overpayments: Steps You Can Take: https://labor.maryland.gov/unemployment-insurance/claimants/audits-and-overpayments/steps-you-can-take.shtml
+- New York Codes, 12 NYCRR 461.1 (hearing requests): https://www.law.cornell.edu/regulations/new-york/12-NYCRR-461.1
+- New York State Department of Labor, Claimant Advocate Office: https://dol.ny.gov/unemployment-insurance-claimant-advocate-office
+- New York Unemployment Insurance Appeal Board, Overpayments and Willful Misrepresentations: https://uiappeals.ny.gov/system/files/documents/2025/05/part-2-chapter-9-op-wm.pdf
+- Ohio Department of Job and Family Services, Overpayments Policy: https://dam.assets.ohio.gov/image/upload/jfs.ohio.gov/EBS/Programs%20Rules%20and%20Resources/OUIO/Overpayments.pdf
+- U.S. Code, 26 U.S.C. 6402 (tax refund offsets): https://www.law.cornell.edu/uscode/text/26/6402
+- U.S. Code, 42 U.S.C. 503 (state unemployment laws): https://www.law.cornell.edu/uscode/text/42/503
+- U.S. Department of Labor, Unemployment Insurance Program Letter 1-16: https://dol.gov/sites/dolgov/files/ETA/advisories/UIPL/2015/UIPL_01-16_Acc.pdf
+- Wisconsin Labor and Industry Review Commission, McGee decision (2015): https://lirc.wisconsin.gov/ucdecsns/4098.htm
+`,
+  },
+  {
     slug: 'workplace-closed-for-holidays-shutdown-can-you-get-unemployment-2026',
     title: 'Workplace Closed for the Holidays Without Pay? Can You Get Unemployment for a Short Shutdown?',
     description: 'Job shut down between Christmas and New Year? How unemployment works for a short holiday layoff, and how holiday pay, PTO and waiting weeks change it.',
