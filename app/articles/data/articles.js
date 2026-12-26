@@ -4,6 +4,189 @@
 
 export const articles = [
   {
+    slug: 'no-taxes-withheld-from-unemployment-january-15-estimated-payment-2027',
+    title: 'No Taxes Taken Out of Your Unemployment? What to Do Before January 15, 2027',
+    description: 'No tax withheld from your 2026 unemployment? See if you need a January 15 estimated payment, how to figure it, and what to do if you cannot pay the IRS.',
+    author: 'BenefitsPath Editorial Team',
+    publishedAt: '2026-12-26',
+    updatedAt: '2026-12-26',
+    category: 'Job Loss Finance',
+    tags: ['taxes on unemployment', 'estimated tax payment', 'January 15 tax deadline', 'form W-4V', 'IRS payment plan', 'underpayment penalty'],
+    readTime: '9 min read',
+    content: `
+**If no tax was taken out of your 2026 unemployment benefits, you may be able to limit an IRS penalty by making an estimated tax payment by January 15, 2027.** Not everyone needs to: if you'll owe less than $1,000 after withholding, or enough was already taken from your paychecks, you're generally fine to wait and settle up when you file. If you can't pay, file your return on time anyway and ask the IRS for a payment plan.
+
+*This is general information, not tax or legal advice. It was checked against IRS sources on December 26, 2026. It covers federal tax only. Rules change, so confirm tax details with the IRS or a tax professional, and confirm your benefit and withholding details with your state unemployment agency.*
+
+If this is the first you've heard of owing tax on unemployment, you're not alone, and it can be sorted out. Start by finding out whether January 15 matters to you at all.
+
+## Do I need to pay anything by January 15?
+
+Go through these checks in order. You can stop at the first "yes."
+
+**Check 1: Did you owe no federal income tax for 2025?** According to IRS Form 1040-ES (2026), you don't have to pay estimated tax for 2026 if your total 2025 tax was zero or you didn't have to file. You must have been a U.S. citizen or resident for that full 12-month year. A refund isn't the same thing as zero tax, so look at the "total tax" line on your 2025 return.
+
+**Check 2: Will you owe less than $1,000 for 2026?** That means your total tax minus the tax withheld from your pay and benefits, and minus refundable credits. If the result is under $1,000, the IRS says most people avoid the penalty.
+
+**Check 3: Was enough already withheld?** You're generally covered if your withholding and refundable credits add up to at least the *smaller* of these:
+
+- 90% of your 2026 tax
+- 100% of the tax on your 2025 return (if it covered all 12 months)
+
+If you had a higher income in 2025, the second number is 110%. Form 1040-ES sets that line at an adjusted gross income over $150,000, or $75,000 if you're married filing separately for 2026.
+
+If all three answers are "no," a January payment is worth considering.
+
+## How do I estimate what I owe?
+
+A rough number is enough for now. You'll need:
+
+- Your last 2026 pay stub, showing wages and federal tax withheld for the year
+- Your total 2026 unemployment payments, from your state's online account
+- Any other income, including a spouse's if you file together
+
+Count the full benefit amount, before anything was taken out. Your Form 1099-G will show it, but that form may not arrive before January 15.
+
+Then subtract your standard deduction. For 2026, the IRS lists:
+
+- **Single or married filing separately:** $16,100
+- **Head of household:** $24,150
+- **Married filing jointly:** $32,200
+
+For a single person, the first $12,400 of what's left is taxed at 10%. The part from there to $50,400 is taxed at 12%. Other filing statuses have different brackets, which are listed in Form 1040-ES.
+
+### Example: one worker, two outcomes
+
+This is a made-up example. Dana is single and earned $24,000 in wages before a layoff. The employer withheld $1,000 in federal tax. Dana has no other income and no credits.
+
+**If Dana got $10,000 in unemployment:**
+
+- Total income is $34,000. After the $16,100 deduction, $17,900 is taxable.
+- The tax is $1,900. After the $1,000 withheld, Dana owes $900.
+- That's under $1,000, so Dana can generally wait until filing without an estimated tax penalty.
+
+**If Dana got $14,000 in unemployment:**
+
+- Total income is $38,000, so $21,900 is taxable.
+- The tax is $2,380. After the $1,000 withheld, Dana owes $1,380.
+- That's over $1,000. Unless Dana's 2025 tax was $1,000 or less, a January payment could help limit a penalty.
+
+If you want help with the first piece of the puzzle, our [unemployment benefits calculator](/unemployment-benefits-calculator) can estimate weekly benefits. Use your actual payment history for your taxes, though.
+
+## If I missed the earlier due dates, is it too late?
+
+It's too late to be on time for those periods, but paying now can still help. The IRS splits the year into four payment periods. For 2026, the due dates were April 15, June 15 and September 15, with the last one on January 15, 2027.
+
+The penalty is figured separately for each due date. So a January payment can cover the last period and stop charges from growing on earlier ones, but it may not erase them.
+
+**If your benefits started late in the year,** there's a rule that may help. The IRS normally assumes your income came in evenly. If it didn't, you can use the "annualized income installment method" on Form 2210, Schedule AI. It matches your required payments to when you actually received the money. The form is detailed, so this is a good one to bring to a tax preparer.
+
+The IRS can also waive the penalty for a casualty, disaster or "other unusual circumstance" when charging it would be unfair. It can do the same for some people who retired after 62 or became disabled. A layoff isn't on that list by name, so don't count on a waiver. You can still explain what happened and ask.
+
+## How do I make the payment?
+
+The IRS offers a few ways to pay:
+
+- **IRS Direct Pay:** free, straight from a checking or savings account
+- **Your IRS Online Account,** or the IRS app
+- **Debit or credit card:** processing fees apply
+- **Check or money order,** mailed with the 1040-ES voucher for the January 15 payment
+
+When you pay online, choose **estimated tax** and tax year **2026**. It's easy to pick 2027 by mistake in January. Save the confirmation, because you'll report the payment on your return.
+
+You don't have to pay the full amount. A partial payment lowers the balance that a penalty or interest is based on.
+
+### Can I skip January 15 if I file early?
+
+Yes, for that last payment. Form 1040-ES says you don't have to make the January 15 payment if you file your 2026 return by **February 1, 2027** and pay the entire balance with it. You could still owe a penalty for the earlier periods.
+
+This only works if your tax forms arrive in time, so don't rush out a return with missing income.
+
+## What if I can't afford to pay right now?
+
+If the choice is between an estimated payment and rent, food or medicine, it helps to know what waiting costs. The estimated tax penalty works like interest on the amount you're short. The IRS underpayment rate is 7% a year for the last quarter of 2026 and 8% for January through March 2027. It's a real cost, but it isn't an all-or-nothing deadline.
+
+The bigger date is your tax return. For most people, 2026 returns and payments are due April 15, 2027. Do these two things even if you have no money to send:
+
+### 1. File on time
+
+Filing late costs far more than paying late. According to the IRS (2026):
+
+- **Filing late:** 5% of the unpaid tax for each month or part of a month, up to 25%
+- **Paying late:** 0.5% of the unpaid tax for each month or part of a month, up to 25%
+
+On a $1,000 balance, that's about $50 a month compared with $5 a month, plus interest. And if a return is more than 60 days late, the minimum penalty is $525 or the full amount of unpaid tax, whichever is less.
+
+An extension gives you more time to *file*. It doesn't give you more time to *pay*.
+
+### 2. Ask for a payment plan
+
+You can apply on IRS.gov once you know your balance. You don't have to wait for a bill.
+
+- **Up to 180 days:** no setup fee. You can apply online if you owe less than $100,000 in tax, penalties and interest.
+- **Monthly payments, automatic withdrawal:** $29 to set up online. The fee is waived if you qualify as low income.
+- **Monthly payments, paid another way:** $69 to set up online, or $43 if you qualify as low income. You may get that back when you finish the plan.
+
+You can apply online for a monthly plan if you owe $50,000 or less and have filed all required returns. Penalties and interest keep adding up until you've paid. But if you filed on time, the late payment penalty drops to 0.25% a month while you're on an approved plan.
+
+### What if I can't pay anything at all?
+
+If paying would keep you from covering basic living expenses, you can ask the IRS to delay collection. Call 800-829-1040 and have your income and expense details ready. The debt doesn't go away, and penalties and interest continue. The IRS may also still file a tax lien, which is a public claim against your property.
+
+## How do I keep this from happening in 2027?
+
+If you're still collecting benefits, ask your state to withhold federal tax. Use your state's own form or online setting if it has one. Otherwise, you can use IRS **Form W-4V**. The rate is a flat 10% of each payment, and no other amount is allowed.
+
+On a $400 weekly benefit, that's $40 a week. If you need every dollar now, you can leave it off, and you can stop withholding later by submitting a new form. Just remember that the tax will still come due.
+
+Ten percent may not cover everything, especially if you or your spouse has other income. When you start a new job, the IRS Tax Withholding Estimator can help you adjust your paycheck withholding to catch up.
+
+## Where can I get free help?
+
+- **VITA** is an IRS-supported program that offers free basic tax preparation. It generally serves people who make about $70,244 or less, though sites can set their own limits. Call 800-906-9887 to find one.
+- **Tax Counseling for the Elderly** focuses on people 60 and older.
+- **Low Income Taxpayer Clinics** help people with low incomes who have a dispute with the IRS.
+
+Services vary by site, so ask what you need to bring before you go.
+
+## Frequently asked questions
+
+### Does my state want an estimated payment too?
+
+Maybe. Some states tax unemployment and some don't, and each sets its own rules. Our [guide to taxes on unemployment benefits](/articles/are-unemployment-benefits-taxable-federal-state-tax-guide-2026) is a starting point. Check with your state's tax department before you pay.
+
+### My 2026 benefits were paid in January 2027. Which year do they count for?
+
+Form 1099-G reports what was paid to you during the calendar year. A payment you received in January 2027 will generally belong on your 2027 return, even if it covers a week in December.
+
+### I had to pay some benefits back. Do I still owe tax on them?
+
+It depends on when you repaid them. See [how to handle a repaid overpayment on your taxes](/articles/repaid-unemployment-overpayment-how-to-handle-taxes-1099-g-2026).
+
+### My claim was denied. Does any of this apply to me?
+
+Not if you received no benefits. But if you win an appeal and get back pay, that money is taxable too. Here's [how to appeal an unemployment denial](/how-to-appeal-unemployment-denial). You can also look for an employment attorney through [BenefitsPath's legal help page](/legal-help).
+
+## Sources
+
+- IRS, Form 1040-ES, Estimated Tax for Individuals (2026): https://www.irs.gov/pub/irs-pdf/f1040es.pdf
+- IRS, Publication 505, Tax Withholding and Estimated Tax (2026): https://www.irs.gov/publications/p505
+- IRS, Publication 509, Tax Calendars (2027): https://www.irs.gov/publications/p509
+- IRS, Topic 306, Penalty for Underpayment of Estimated Tax: https://www.irs.gov/taxtopics/tc306
+- IRS, Underpayment of Estimated Tax by Individuals Penalty: https://www.irs.gov/payments/underpayment-of-estimated-tax-by-individuals-penalty
+- IRS, Instructions for Form 2210: https://www.irs.gov/instructions/i2210
+- IRS, Quarterly Interest Rates: https://www.irs.gov/payments/quarterly-interest-rates
+- IRS, Topic 418, Unemployment Compensation: https://www.irs.gov/taxtopics/tc418
+- IRS, Form W-4V, Voluntary Withholding Request: https://www.irs.gov/pub/irs-pdf/fw4v.pdf
+- IRS, Failure to File Penalty: https://www.irs.gov/payments/failure-to-file-penalty
+- IRS, Failure to Pay Penalty: https://www.irs.gov/payments/failure-to-pay-penalty
+- IRS, Payment Plans and Installment Agreements: https://www.irs.gov/payments/payment-plans-installment-agreements
+- IRS, Topic 202, Tax Payment Options: https://www.irs.gov/taxtopics/tc202
+- IRS, Free Tax Return Preparation (VITA and TCE): https://www.irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers
+- IRS, Low Income Taxpayer Clinics: https://www.irs.gov/advocate/low-income-taxpayer-clinics
+`,
+  },
+  {
     slug: 'accused-of-unemployment-fraud-honest-mistake-what-to-do-2026',
     title: 'Accused of Unemployment Fraud Over an Honest Mistake? What to Do Before the Deadline',
     description: 'Got a letter saying you committed unemployment fraud? How states tell a mistake from fraud, what the penalties are, and how to appeal step by step.',
