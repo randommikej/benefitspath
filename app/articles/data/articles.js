@@ -10799,7 +10799,7 @@ If you quit, were fired, or there is any question about why you left work, TWC w
 
 ## How Much You Can Receive in Texas
 
-In 2026, Texas weekly unemployment benefits range from a minimum of about **$75** to a maximum of around **$591** per week. Your exact amount is calculated from your highest-earning quarter in the base period, divided by 25, up to the state maximum.
+In 2026, Texas weekly unemployment benefits range from a minimum of about **$75** to a maximum of **$605** per week, according to the US Department of Labor (July 2026). Your exact amount is calculated from your highest-earning quarter in the base period, divided by 25, up to the state maximum.
 
 Most claimants can receive benefits for up to **26 weeks** within a one-year benefit period. Extended benefits sometimes become available during periods of high statewide unemployment, but they depend on economic triggers and are not always active.
 
@@ -10973,7 +10973,7 @@ If you quit, were fired, or there is any question about why you left work, NYSDO
 
 ## How Much You Can Receive in New York
 
-In 2026, New York weekly unemployment benefits range from a minimum of around **$124** to a maximum of approximately **$504** per week for most claimants. Your weekly rate is calculated from your high-quarter earnings in the base period, using formulas set by state law.
+In 2026, New York weekly unemployment benefits range from a minimum of around **$124** to a maximum of **$869** per week, according to the US Department of Labor (July 2026). Your weekly rate is calculated from your high-quarter earnings in the base period, using formulas set by state law.
 
 Most claimants can receive benefits for up to **26 weeks** within a one-year benefit year. Extended benefits can become available during periods of high statewide unemployment, but they depend on economic triggers and are not always active.
 
