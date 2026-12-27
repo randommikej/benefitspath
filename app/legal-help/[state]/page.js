@@ -31,9 +31,9 @@ export default function StateLegalHelp({ params }) {
     <SeoLayout>
       <h1 className="guide-title">Unemployment legal help in {sd.name}</h1>
       <p className="guide-lede">
-        If your {sd.name} unemployment claim was denied or your employer is fighting it, you usually have about {sd.appealDays} days to appeal.
-        These offices and attorneys help workers with unemployment problems. Tap a button to email or call them with your situation already written out.
+        Denied, or is your employer fighting your claim? Contact more than one place below. Tap a button to call or email with your situation already written out.
       </p>
+      <p className="rs-alert">In {sd.name} you usually have about {sd.appealDays} days to appeal a denial.</p>
       <p className="guide-aside">
         Not sure you qualify yet? <Link href="/">Check your eligibility</Link> or read the <Link href={`/unemployment-benefits-${sd.slug}`}>{sd.name} benefits guide</Link>.
       </p>

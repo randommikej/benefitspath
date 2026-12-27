@@ -108,7 +108,7 @@ export default function Page({ params }) {
 
       <FAQSection faqs={faqs} title="Preguntas frecuentes" />
 
-      <p className="prose-p" style={{ fontSize: 13, color: '#8a8078' }}>
+      <p className="prose-p" style={{ fontSize: 13, color: '#4f6057' }}>
         Esta guía es informativa y no es asesoría legal. Las reglas y cantidades pueden cambiar; confirme los detalles con la agencia de desempleo de {n}.
       </p>
     </SeoLayout>

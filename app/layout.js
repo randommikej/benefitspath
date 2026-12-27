@@ -1,4 +1,5 @@
 import './globals.css'
+import './roadsign.css'
 import Script from 'next/script'
 import { Analytics } from '@vercel/analytics/react'
 

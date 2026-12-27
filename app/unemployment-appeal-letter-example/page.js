@@ -19,9 +19,9 @@ export default function Page() {
       <CTABlock title="Skip the Template — Generate Your Letter" description="Enter your details and get a complete, personalized appeal letter for your state in under 2 minutes. Free, always." href="/" btnText="Generate My Letter Now" variant="green" />
 
       <h2 className="prose-h2">Sample Unemployment Appeal Letter</h2>
-      <p style={{ fontSize: 15, color: '#5a524a', marginBottom: 16 }}>Below is an example of a well-structured unemployment appeal letter for someone who was laid off:</p>
+      <p style={{ fontSize: 15, color: '#33423b', marginBottom: 16 }}>Below is an example of a well-structured unemployment appeal letter for someone who was laid off:</p>
 
-      <div style={{ background: '#fff', border: '1px solid #e5e0d8', borderRadius: 14, padding: 28, fontFamily: 'Courier New, monospace', fontSize: 13, lineHeight: 1.8, whiteSpace: 'pre-wrap', color: '#1a1714', marginBottom: 32, overflowX: 'auto' }}>{`Jane Smith
+      <div style={{ background: '#fff', border: '1px solid #c3cec8', borderRadius: 14, padding: 28, fontFamily: 'Courier New, monospace', fontSize: 13, lineHeight: 1.8, whiteSpace: 'pre-wrap', color: '#14201b', marginBottom: 32, overflowX: 'auto' }}>{`Jane Smith
 123 Main Street
 Anytown, CA 90210
 (555) 000-1234
@@ -97,9 +97,9 @@ Attachments:
         ['Legal reference', 'Citing the relevant section of state unemployment law signals that the claimant understands their rights.'],
         ['Clear ask', 'The letter ends with a specific request: a hearing and approval of benefits. Don\'t leave the reader wondering what you want.'],
       ].map(([t, d]) => (
-        <div key={t} style={{ display: 'flex', gap: 14, marginBottom: 16, padding: '14px 0', borderBottom: '1px solid #e5e0d8' }}>
-          <div style={{ color: '#2d6a4f', marginTop: 2 }}>✓</div>
-          <div><strong style={{ fontSize: 15, color: '#1a1714' }}>{t}:</strong> <span style={{ fontSize: 15, color: '#5a524a' }}>{d}</span></div>
+        <div key={t} style={{ display: 'flex', gap: 14, marginBottom: 16, padding: '14px 0', borderBottom: '1px solid #c3cec8' }}>
+          <div style={{ color: '#00573d', marginTop: 2 }}>✓</div>
+          <div><strong style={{ fontSize: 15, color: '#14201b' }}>{t}:</strong> <span style={{ fontSize: 15, color: '#33423b' }}>{d}</span></div>
         </div>
       ))}
 

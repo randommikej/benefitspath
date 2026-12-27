@@ -54,20 +54,19 @@ export default function CertReminderSignup({ lang = 'en', defaultState = '', sou
     } catch { setStatus('error') }
   }
 
-  const box = { background: '#fff', border: '1px solid #e5e0d8', borderRadius: 14, padding: '20px 20px 18px', margin: '32px 0' }
   if (status === 'done') {
-    return <div style={box} role="status"><strong style={{ color: '#2d6a4f' }}>✓</strong> {t.done(t.days[Number(weekday)])}</div>
+    return <div className="crs" role="status"><strong style={{ color: '#00573d' }}>✓</strong> {t.done(t.days[Number(weekday)])}</div>
   }
 
   return (
-    <form style={box} onSubmit={submit} aria-labelledby={`crs-${source}`}>
-      <div id={`crs-${source}`} style={{ fontFamily: "'Instrument Serif', serif", fontSize: 24, lineHeight: 1.2, marginBottom: 6, color: '#1a1714' }}>{t.title}</div>
-      <p style={{ fontSize: 14, color: '#5a524a', lineHeight: 1.6, margin: '0 0 14px' }}>{t.sub}</p>
+    <form className="crs" onSubmit={submit} aria-labelledby={`crs-${source}`}>
+      <div id={`crs-${source}`} className="sectit">{t.title}</div>
+      <p style={{ fontSize: 18, margin: "0 0 18px", maxWidth: "38em" }}>{t.sub}</p>
       <div className="ig">
         <label className="ilbl" htmlFor={`crs-email-${source}`}>{t.email}</label>
         <input id={`crs-email-${source}`} className="inp" type="email" autoComplete="email" placeholder="you@example.com" value={email} onChange={e => setEmail(e.target.value)} />
       </div>
-      <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 10 }}>
+      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(220px, 100%), 1fr))', columnGap: 12 }}>
         <div className="ig">
           <label className="ilbl" htmlFor={`crs-state-${source}`}>{t.state}</label>
           <select id={`crs-state-${source}`} className="inp" value={state} onChange={e => setState(e.target.value)}>
@@ -87,8 +86,8 @@ export default function CertReminderSignup({ lang = 'en', defaultState = '', sou
       <button type="submit" className="btn bp" disabled={!ready || status === 'sending'} style={{ opacity: ready ? 1 : .45 }}>
         {status === 'sending' ? t.sending : t.btn}
       </button>
-      {status === 'error' && <p role="alert" style={{ fontSize: 13, color: '#b91c1c', margin: '10px 0 0' }}>{t.err}</p>}
-      <p style={{ fontSize: 12, color: '#8a8078', margin: '10px 0 0' }}>{t.fine}</p>
+      {status === 'error' && <p role="alert" style={{ fontSize: 16, color: '#b91c1c', margin: '10px 0 0' }}>{t.err}</p>}
+      <p style={{ fontSize: 15, color: '#4f6057', margin: '10px 0 0' }}>{t.fine}</p>
     </form>
   )
 }

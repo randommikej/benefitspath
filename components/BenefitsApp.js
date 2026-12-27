@@ -1,9 +1,10 @@
 'use client'
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import Link from 'next/link'
 import { STATE_DATA, STATES, computeEligibility, generateAppealLetter } from '../lib/data'
 import LegalHelpDirectory from './LegalHelpDirectory'
 import CertReminderSignup from './CertReminderSignup'
+import { SiteHeader, SiteFooter } from './SiteChrome'
 
 const SHEETS_WEBHOOK_URL = process.env.NEXT_PUBLIC_SHEETS_WEBHOOK_URL || ''
 
@@ -40,6 +41,13 @@ const Mlico = () => <svg width="18" height="18" viewBox="0 0 24 24" fill="none" 
 const GlobeIco = () => <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
 const CvDown = () => <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><polyline points="6 9 12 15 18 9"/></svg>
 
+const Sign = () => <svg width="34" height="22" viewBox="0 0 34 22" fill="none" stroke="currentColor" strokeWidth="4" aria-hidden="true"><path d="M0 11h30M21 2l9 9-9 9"/></svg>
+
+// Pages elsewhere on the site link to /#appeal, /#privacy and so on.
+const HASH_SCREENS = { '#check': 'state', '#appeal': 'appeal_intro', '#lawyer': 'lawyer', '#privacy': 'privacy' }
+
+const RESULT_TITLE = { High: 'You likely qualify in', Moderate: 'You may qualify in', Lower: 'It may be harder to qualify in', Uncertain: 'It may be hard to qualify in' }
+
 // ─── ADSENSE SLOT ─────────────────────────────────────────────────────────────
 const ADSENSE_ID = 'ca-pub-7064375540718559'
 
@@ -61,14 +69,13 @@ function AdSlot({ slot = 'inline', style = {} }) {
 
 // ─── ATTORNEY CARDS ───────────────────────────────────────────────────────────
 // ─── MAIN APP ─────────────────────────────────────────────────────────────────
-export default function BenefitsApp() {
+export default function BenefitsApp({ latest = [] }) {
   const [screen, setScreen] = useState('home')
   const [prevScreen, setPrevScreen] = useState('home')
   const [answers, setAnswers] = useState({})
   const [aData, setAData] = useState({})
   const [letter, setLetter] = useState('')
   const [cpyOk, setCpyOk] = useState(false)
-  const [scrolled, setScrolled] = useState(false)
   const [lForm, setLForm] = useState({ name: '', phone: '', email: '', situation: '', state: '', consent: false })
   const [lSent, setLSent] = useState(false)
   const [lSending, setLSending] = useState(false)
@@ -77,17 +84,26 @@ export default function BenefitsApp() {
   const [lastNameVal, setLastNameVal] = useState('')
   const [phoneVal, setPhoneVal] = useState('')
   const [submitting, setSubmitting] = useState(false)
-  const [homeEmail, setHomeEmail] = useState('')
-  const [homeEmailSent, setHomeEmailSent] = useState(false)
 
   const si = answers.state ? STATE_DATA[answers.state] : null
   const elig = answers.state && answers.endReason && answers.employmentLength
     ? computeEligibility(answers) : null
 
-  const stepMap = { home:0, state:1, situation:2, employment:3, applied:4, email_capture:5, result:6, forms:6, appeal_intro:6, appeal_form:6, appeal_letter:6, lawyer:6, privacy:6 }
-  const progress = ((stepMap[screen] || 0) / 6) * 100
 
   const go = (s) => { setPrevScreen(screen); setScreen(s); window.scrollTo(0, 0) }
+  const pickState = (e) => { const state = e.target.value; setAnswers(a => ({ ...a, state })) }
+
+  useEffect(() => {
+    const open = () => {
+      const s = HASH_SCREENS[window.location.hash]
+      if (!s) return
+      setPrevScreen('home'); setScreen(s); window.scrollTo(0, 0)
+      window.history.replaceState(null, '', window.location.pathname)
+    }
+    open()
+    window.addEventListener('hashchange', open)
+    return () => window.removeEventListener('hashchange', open)
+  }, [])
 
   const sheetPayload = (extra = {}) => ({
     email: answers.email || extra.email || '(not provided)',
@@ -165,99 +181,70 @@ export default function BenefitsApp() {
   }
 
   return (
-    <div className="app" onScroll={e => setScrolled(e.target.scrollTop > 4)}>
-
-      {/* HEADER */}
-      <header className={`hdr${scrolled ? ' sc' : ''}`}>
-        <div className="logo" onClick={() => go('home')} style={{ cursor: 'pointer' }}>
-          <div className="lmark"><Shld /></div>
-          <span className="ltxt">BenefitsPath</span>
-        </div>
-        <nav className="topnav-links">
-          <a href="/es" className="topnav-link topnav-opt" hrefLang="es" lang="es">Español</a>
-          <a href="/articles" className="topnav-link topnav-opt">Articles</a>
-          <a href="/legal-help" className="topnav-link">Find a Lawyer</a>
-          <span className="fbadge">100% Free</span>
-        </nav>
-      </header>
-      <div className="pbar"><div className="pfill" style={{ width: `${progress}%` }} /></div>
+    <div className="app">
+      <SiteHeader onHome={() => go('home')} />
 
       {/* ── HOME ── */}
       {screen === 'home' && (
-        <div className="scr">
-          <div style={{ padding: '12px 0 28px' }}>
-            <div className="eyebrow">Benefits Navigator</div>
-            <h1 className="htitle">Lost your job?<br />We'll help you figure out <em>what to do next.</em></h1>
-            <p className="hsub">Answer a few quick questions and we'll guide you to the right benefits, forms, and support — completely free.</p>
-            <div className="hfeats">
-              {[['Check if you qualify', 'Takes about 2 minutes'], ['Get your state\'s forms & links', 'Direct to official portals'], ['Generate an appeal letter', 'If your claim was denied'], ['Connect with a lawyer', 'If you think you were wronged']].map(([l, d], i) => (
-                <div className="hfeat" key={l}><span className="hnum">{String(i + 1).padStart(2, '0')}</span><div><strong>{l}</strong><span className="hfd">{d}</span></div></div>
-              ))}
-            </div>
-            <button className="btn bp" onClick={() => go('state')}>Check Your Benefits <Arr s={18} /></button>
-          </div>
-          <div className="trust">
-            <div className="tlbl">Who we help</div>
-            <div className="titems">
-              {[['50', 'States covered'], ['Free', 'Always, forever'], ['5 min', 'Average check time']].map(([n, l]) => (
-                <div className="titem" key={l}><div className="tnum">{n}</div><div className="tsub">{l}</div></div>
-              ))}
-            </div>
-          </div>
-          <div className="fbanner"><Shld /><p className="fbtxt">This service costs nothing. Access to benefits information should be simple and free for everyone.</p></div>
-          <div className="dvdr">or jump to</div>
-          <button className="jrow" onClick={() => go('appeal_intro')}><span>Generate an appeal letter</span><Arr s={16} /></button>
-          <button className="jrow" style={{ marginBottom: 16 }} onClick={() => go('lawyer')}><span>Talk to an employment lawyer</span><Arr s={16} /></button>
-          <button className="skip" onClick={() => go('privacy')}>Privacy Policy</button>
-          {/* EMAIL CAPTURE — for visitors not ready to start the quiz */}
-          <div className="ecap">
-            <div className="ecap-t">Not ready yet? Stay informed.</div>
-            <p className="ecap-s">Get a free guide to unemployment benefits and deadlines for your state — delivered to your inbox.</p>
-            {homeEmailSent ? (
-              <div style={{ padding: '12px 16px', background: 'white', borderRadius: 8, fontSize: 14, color: 'var(--green)', fontWeight: 500, textAlign: 'center' }}>Thank you! Check your inbox.</div>
-            ) : (
-              <div style={{ display: 'flex', gap: 8 }}>
-                <input
-                  className="inp"
-                  type="email"
-                  placeholder="you@example.com"
-                  value={homeEmail}
-                  onChange={e => setHomeEmail(e.target.value)}
-                  onKeyDown={e => {
-                    if (e.key === 'Enter' && homeEmail.includes('@')) {
-                      submitLead({ email: homeEmail, type: 'homepage_signup' })
-                      submitToSheets({ email: homeEmail, source: 'homepage_signup' })
-                      setHomeEmailSent(true)
-                    }
-                  }}
-                  style={{ flex: 1, minWidth: 0, margin: 0 }}
-                />
-                <button
-                  className="btn bp"
-                  disabled={!homeEmail.includes('@')}
-                  onClick={() => {
-                    submitLead({ email: homeEmail, type: 'homepage_signup' })
-                    submitToSheets({ email: homeEmail, source: 'homepage_signup' })
-                    setHomeEmailSent(true)
-                  }}
-                  style={{ margin: 0, width: 'auto', flex: 'none', padding: '0 20px', fontSize: 15, borderRadius: 'var(--rs)', opacity: homeEmail.includes('@') ? 1 : .45 }}
-                >Send</button>
+        <main>
+          <section className="rs-hero">
+            <div className="rs-wrap rs-hero-in">
+              <div>
+                <h1>Lost your job? Here&apos;s the way through.</h1>
+                <p className="rs-lede">See if you qualify for unemployment, file in the right place, and fight a denial. Free in every state.</p>
               </div>
-            )}
-          </div>
-          {/* SEO Links */}
-          <div style={{ marginTop: 24, paddingTop: 20, borderTop: '1px solid var(--border)' }}>
-            <div className="tlbl" style={{ marginBottom: 12 }}>Helpful Guides</div>
-            {[
-              ['/how-to-appeal-unemployment-denial', 'How to Appeal an Unemployment Denial'],
-              ['/reasons-unemployment-claims-get-denied', 'Why Unemployment Claims Get Denied'],
-              ['/unemployment-appeal-letter-example', 'Unemployment Appeal Letter Example'],
-              ['/how-to-apply-for-unemployment', 'How to Apply for Unemployment'],
-            ].map(([href, label]) => (
-              <Link key={href} href={href} style={{ display: 'block', fontSize: 14, color: 'var(--green)', marginBottom: 8, textDecoration: 'none' }}>→ {label}</Link>
-            ))}
-          </div>
-        </div>
+              <div className="rs-panel">
+                <label htmlFor="home-state">Which state did you work in?</label>
+                <select id="home-state" className="rs-select" value={answers.state || ''} onChange={pickState}>
+                  <option value="">Choose your state</option>
+                  {STATES.map(s => <option key={s.code} value={s.code}>{s.name}</option>)}
+                </select>
+                {si && (
+                  <div className="rs-facts" aria-live="polite">
+                    <div><b>${si.weeklyMax.toLocaleString('en-US')}</b><span>most you can get a week{si.weeklyMaxDep ? `, or $${si.weeklyMaxDep.toLocaleString('en-US')} with dependents` : ''}</span></div>
+                    <div><b>{si.avgWeeks}</b><span>weeks of benefits, at most</span></div>
+                    <div><b>{si.appealDays}</b><span>days to appeal a denial</span></div>
+                  </div>
+                )}
+                <button className="rs-go" onClick={() => go(answers.state ? 'situation' : 'state')}>Check if I qualify</button>
+                <p className="rs-small">Five questions, about two minutes. You don&apos;t need an account.</p>
+              </div>
+            </div>
+          </section>
+
+          <section className="rs-wrap rs-sec">
+            <h2 className="rs-h2">Where are you right now?</h2>
+            <div className="rs-rows">
+              <button className="rs-row" onClick={() => go(answers.state ? 'situation' : 'state')}><b>I haven&apos;t filed yet</b><span><i style={{ fontStyle: 'normal' }}>Check if you qualify</i> <Sign /></span></button>
+              <Link className="rs-row" href="/how-long-unemployment-benefits-take"><b>I filed and I&apos;m waiting</b><span><i style={{ fontStyle: 'normal' }}>See how long it takes</i> <Sign /></span></Link>
+              <button className="rs-row hot" onClick={() => go('appeal_intro')}><b>I was denied, and the clock is running</b><span><i style={{ fontStyle: 'normal' }}>Write my appeal letter</i> <Sign /></span></button>
+              <button className="rs-row" onClick={() => go('lawyer')}><b>I think I need a lawyer</b><span><i style={{ fontStyle: 'normal' }}>Free legal aid and attorneys</i> <Sign /></span></button>
+            </div>
+          </section>
+
+          {latest.length > 0 && (
+            <section className="rs-wrap rs-sec">
+              <div className="rs-between"><h2 className="rs-h2">New guides</h2><Link href="/articles">All guides</Link></div>
+              <div className="rs-list">
+                {latest.map(a => <Link key={a.slug} className="rs-item" href={`/articles/${a.slug}`}><h3>{a.title}</h3><small>{a.readTime}</small></Link>)}
+              </div>
+            </section>
+          )}
+
+          <section className="rs-wrap rs-sec">
+            <h2 className="rs-h2">Start with the basics</h2>
+            <div className="state-index" style={{ columns: '2 320px' }}>
+              {[
+                ['/how-to-apply-for-unemployment', 'How to apply for unemployment'],
+                ['/reasons-unemployment-claims-get-denied', 'Why unemployment claims get denied'],
+                ['/how-to-appeal-unemployment-denial', 'How to appeal an unemployment denial'],
+                ['/unemployment-appeal-letter-example', 'Unemployment appeal letter example'],
+              ].map(([href, label]) => <Link key={href} href={href}>{label}</Link>)}
+            </div>
+          </section>
+
+          <section className="rs-tint"><div className="rs-wrap"><CertReminderSignup key={answers.state || 'none'} defaultState={answers.state} source="home" /></div></section>
+        </main>
       )}
 
       {/* ── STATE ── */}
@@ -268,7 +255,7 @@ export default function BenefitsApp() {
           <h2 className="qtitle">What state did you work in?</h2>
           <p className="qsub">We'll find the right benefits rules and links for your state.</p>
           <div className="swrap">
-            <select value={answers.state || ''} onChange={e => setAnswers(a => ({ ...a, state: e.target.value }))}>
+            <select value={answers.state || ''} onChange={pickState}>
               <option value="">Select your state…</option>
               {STATES.map(s => <option key={s.code} value={s.code}>{s.name}</option>)}
             </select>
@@ -304,11 +291,11 @@ export default function BenefitsApp() {
               { v: 'quit_good_cause', i: '🚪', l: 'Quit with good cause', d: 'Unsafe conditions, harassment, or major job change' },
               { v: 'quit', i: '👋', l: 'Quit voluntarily', d: 'I chose to leave' },
             ].map(o => (
-              <div key={o.v} className={`opt${answers.endReason === o.v ? ' sel' : ''}`} onClick={() => setAnswers(a => ({ ...a, endReason: o.v }))}>
+              <button type="button" aria-pressed={answers.endReason === o.v} key={o.v} className={`opt${answers.endReason === o.v ? ' sel' : ''}`} onClick={() => setAnswers(a => ({ ...a, endReason: o.v }))}>
                 <div className="oico">{o.i}</div>
                 <div className="otxt"><div className="olbl">{o.l}</div><div className="odsc">{o.d}</div></div>
                 <div className="ochk" />
-              </div>
+              </button>
             ))}
           </div>
           <div className="bnav">
@@ -326,9 +313,9 @@ export default function BenefitsApp() {
           <p className="qsub">Most states require a minimum amount of work history.</p>
           <div className="opts">
             {[{ v: 'under3', l: 'Less than 3 months', i: '🌱' }, { v: '3to6', l: '3–6 months', i: '📅' }, { v: '6to12', l: '6–12 months', i: '🗓️' }, { v: '1to2', l: '1–2 years', i: '⏳' }, { v: '2plus', l: 'More than 2 years', i: '🏆' }].map(o => (
-              <div key={o.v} className={`opt${answers.employmentLength === o.v ? ' sel' : ''}`} onClick={() => setAnswers(a => ({ ...a, employmentLength: o.v }))}>
+              <button type="button" aria-pressed={answers.employmentLength === o.v} key={o.v} className={`opt${answers.employmentLength === o.v ? ' sel' : ''}`} onClick={() => setAnswers(a => ({ ...a, employmentLength: o.v }))}>
                 <div className="oico">{o.i}</div><div className="otxt"><div className="olbl">{o.l}</div></div><div className="ochk" />
-              </div>
+              </button>
             ))}
           </div>
           <div className="bnav">
@@ -346,9 +333,9 @@ export default function BenefitsApp() {
           <p className="qsub">This helps us give you the right next steps.</p>
           <div className="opts">
             {[{ v: 'no', i: '❌', l: "No, I haven't applied yet" }, { v: 'yes_pending', i: '⏳', l: 'Yes, still pending' }, { v: 'yes_approved', i: '✅', l: 'Yes, I was approved' }, { v: 'yes_denied', i: '🚫', l: 'Yes, I was denied' }].map(o => (
-              <div key={o.v} className={`opt${answers.applicationStatus === o.v ? ' sel' : ''}`} onClick={() => setAnswers(a => ({ ...a, applicationStatus: o.v }))}>
+              <button type="button" aria-pressed={answers.applicationStatus === o.v} key={o.v} className={`opt${answers.applicationStatus === o.v ? ' sel' : ''}`} onClick={() => setAnswers(a => ({ ...a, applicationStatus: o.v }))}>
                 <div className="oico">{o.i}</div><div className="otxt"><div className="olbl">{o.l}</div></div><div className="ochk" />
-              </div>
+              </button>
             ))}
           </div>
           <div className="bnav">
@@ -361,7 +348,7 @@ export default function BenefitsApp() {
       {screen === 'email_capture' && (
         <div className="scr">
           <button className="bkbtn" onClick={() => go('applied')}><ArrL /> Back</button>
-          <div className="qlbl">Step 5 of 5 — Almost there!</div>
+          <div className="qlbl">Step 5 of 5</div>
           <div className="ehero">
             <div className="eemoji">📬</div>
             <h2 className="etitle">Where should we send your results?</h2>
@@ -388,7 +375,7 @@ export default function BenefitsApp() {
             ) : (
               <>
                 <button className="btn bp" disabled={!emailVal || !emailVal.includes('@')} onClick={handleEmailSubmit} style={{ opacity: emailVal && emailVal.includes('@') ? 1 : .4 }}><Mlico /> Send My Results</button>
-                <button className="skip" onClick={handleEmailSkip}>Skip — just show me my results</button>
+                <button className="skip" onClick={handleEmailSkip}>Skip this and show my results</button>
               </>
             )}
           </div>
@@ -397,36 +384,31 @@ export default function BenefitsApp() {
 
       {/* ── RESULT ── */}
       {screen === 'result' && elig && si && (
-        <div className="scr">
-          <button className="bkbtn" onClick={() => go('email_capture')}><ArrL /> Back</button>
-          <div className="sectit">Your Eligibility Summary</div>
-          <p className="secsub">Based on your answers for <strong>{si.name}</strong></p>
-          <div className="rcrd">
-            <div className="rmeter">
-              <div className="rcirc" style={{ background: elig.color + '22', border: `3px solid ${elig.color}` }}>
-                <div className="rpct" style={{ color: elig.color }}>{elig.score}%</div>
-                <div className="rlbl2" style={{ color: elig.color }}>likely</div>
+        <>
+        <section className="rs-result">
+          <div className="rs-wrap" style={{ paddingTop: 12 }}><button className="rs-back" onClick={() => go('email_capture')}><ArrL /> Back</button></div>
+          <div className="rs-wrap rs-hero-in" style={{ paddingTop: 8 }}>
+            <div><h1 style={{ margin: '0 0 18px', textWrap: 'balance' }}>{RESULT_TITLE[elig.likelihood]} {si.name}</h1><p style={{ fontSize: 20, margin: 0 }}>{elig.message}</p></div>
+            <div className="rs-panel">
+              <div className="rs-facts two">
+                <div><b>${si.weeklyMax.toLocaleString('en-US')}</b><span>most you can get a week{si.weeklyMaxDep ? `, or $${si.weeklyMaxDep.toLocaleString('en-US')} with dependents` : ''}</span></div>
+                <div><b>{si.avgWeeks}</b><span>weeks of benefits, at most</span></div>
               </div>
-              <div>
-                <div className="rlik" style={{ color: elig.color }}>{elig.likelihood} Likelihood</div>
-                <div className="rlsub">of qualifying for benefits</div>
-              </div>
+              <a className="rs-go" href={si.portal} target="_blank" rel="noopener noreferrer">{answers.applicationStatus === 'no' ? `File my ${si.name} claim` : `Open the ${si.name} claims site`}</a>
+              <p className="rs-small">Opens the state&apos;s official website.</p>
             </div>
-            <div className="rmsg">{elig.message}</div>
           </div>
-          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 10, marginBottom: 20 }}>
-            <div className="ic" style={{ margin: 0 }}><div className="ict">Max Weekly</div><div className="icv">${si.weeklyMax.toLocaleString()}</div><div className="ics">per week</div></div>
-            <div className="ic" style={{ margin: 0 }}><div className="ict">Up to</div><div className="icv">{si.avgWeeks} wks</div><div className="ics">of benefits</div></div>
-          </div>
+        </section>
+        <div className="scr">
           {answers.applicationStatus === 'yes_denied' && (
-            <div className="dbox"><div className="dboxt">⚠️ You were denied — you can appeal!</div><div className="dboxb">You have <strong>{si.appealDays} days</strong> from your denial date to file an appeal.</div></div>
+            <div className="dbox"><div className="dboxt">You were denied — you can appeal!</div><div className="dboxb">You have <strong>{si.appealDays} days</strong> from your denial date to file an appeal.</div></div>
           )}
 
           {/* ── AD SLOT: below results ── */}
           <AdSlot slot="result-below" />
 
           <div style={{ marginBottom: 24 }}>
-            <div className="sectit" style={{ fontSize: 18 }}>Your Next Steps</div>
+            <div className="sectit" style={{ fontSize: 18 }}>Your next steps</div>
             <div className="steps" style={{ marginTop: 14 }}>
               {(answers.applicationStatus === 'no' ? [
                 ['Apply online now', `Visit ${si.name}'s official portal — takes about 20 minutes.`],
@@ -449,20 +431,17 @@ export default function BenefitsApp() {
           {/* Legal help */}
           <div className="hnote" style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 12, flexWrap: 'wrap' }}>
             <span><strong>Need legal help?</strong> See free legal aid and employment attorneys in {si.name}, and contact them in one tap.</span>
-            <button className="btn bog" style={{ width: 'auto', margin: 0 }} onClick={() => go('lawyer')}>⚖️ Find legal help</button>
+            <button className="btn bog" style={{ width: 'auto', margin: 0 }} onClick={() => go('lawyer')}>Find legal help</button>
           </div>
 
-          <a className="plink" href={si.portal} target="_blank" rel="noopener noreferrer">
-            <div className="plink-l"><div className="plico"><GlobeIco /></div><div><div style={{ fontWeight: 600, fontSize: 14 }}>Apply on {si.name}'s official site</div><div style={{ fontSize: 12, color: 'var(--text3)' }}>Official government portal</div></div></div>
-            <Ext />
-          </a>
           <div className="bnav">
-            {answers.applicationStatus === 'yes_denied' && <button className="btn bamb" onClick={() => go('appeal_intro')}>✉️ Generate Appeal Letter</button>}
-            <button className="btn bs" onClick={() => go('forms')}>📄 View Required Documents</button>
-            {(answers.endReason === 'fired' || answers.endReason === 'quit_good_cause') && <button className="btn bog" onClick={() => go('lawyer')}>⚖️ Talk to a Lawyer</button>}
+            {answers.applicationStatus === 'yes_denied' && <button className="btn bamb" onClick={() => go('appeal_intro')}>Generate Appeal Letter</button>}
+            <button className="btn bs" onClick={() => go('forms')}>View Required Documents</button>
+            {(answers.endReason === 'fired' || answers.endReason === 'quit_good_cause') && <button className="btn bog" onClick={() => go('lawyer')}>Talk to a Lawyer</button>}
           </div>
           {answers.applicationStatus !== 'yes_denied' && <CertReminderSignup defaultState={answers.state} source="result" />}
         </div>
+        </>
       )}
 
       {/* ── FORMS ── */}
@@ -476,7 +455,7 @@ export default function BenefitsApp() {
             <div style={{ fontWeight: 600, fontSize: 15, marginBottom: 12 }}>Required Documents</div>
             {[['🪪', 'Photo ID or Social Security Card', 'Government-issued ID or your SSN card'], ['💼', 'Employment information', 'Employer name, address, phone; your job title'], ['📅', 'Work history', 'Start and end dates for jobs in the past 18 months'], ['💵', 'Earnings information', 'Your wages and hours for the last 12–18 months'], ['📝', 'Separation information', 'Reason for separation; any documents from your employer'], ['🏦', 'Bank account details', 'Routing and account number for direct deposit']].map(([ico, t, d]) => (
               <div key={t} style={{ display: 'flex', gap: 12, padding: '12px 0', borderBottom: '1px solid var(--border)' }}>
-                <div style={{ fontSize: 20 }}>{ico}</div><div><div style={{ fontWeight: 500, fontSize: 14 }}>{t}</div><div style={{ fontSize: 13, color: 'var(--text2)' }}>{d}</div></div>
+                <div><div style={{ fontWeight: 500, fontSize: 14 }}>{t}</div><div style={{ fontSize: 13, color: 'var(--text2)' }}>{d}</div></div>
               </div>
             ))}
           </div>
@@ -514,7 +493,7 @@ export default function BenefitsApp() {
             <div className="ig">
               <label className="ilbl">Your state *</label>
               <div className="swrap">
-                <select value={answers.state || ''} onChange={e => setAnswers(a => ({ ...a, state: e.target.value }))}>
+                <select value={answers.state || ''} onChange={pickState}>
                   <option value="">Select state…</option>
                   {STATES.map(s => <option key={s.code} value={s.code}>{s.name}</option>)}
                 </select>
@@ -564,7 +543,7 @@ export default function BenefitsApp() {
           <p className="secsub" style={{ marginBottom: 12 }}>Review, then copy, print, or email this letter.</p>
           {si && (
             <div className="dbox" style={{ marginBottom: 16 }}>
-              <div className="dboxt">⏰ File by your deadline</div>
+              <div className="dboxt">File by your deadline</div>
               <div className="dboxb">{si.name} allows <strong>{si.appealDays} days</strong> from your denial to appeal.<br /><br /><strong>Submit to:</strong> <a href={si.portal} target="_blank" rel="noopener noreferrer" style={{ color: 'var(--amber)' }}>{si.portal}</a> or call {si.phone}</div>
             </div>
           )}
@@ -575,7 +554,7 @@ export default function BenefitsApp() {
             <button className="btn bs bsm" onClick={handlePrint}><Prt /> Print / PDF</button>
           </div>
           <div className="hnote"><strong>Tips:</strong> Include supporting documents (pay stubs, emails, termination notice). Keep a copy for your records. Call your state office to confirm receipt.</div>
-          <div className="bnav"><button className="btn bog" onClick={() => go('lawyer')}>⚖️ Also speak with a lawyer</button></div>
+          <div className="bnav"><button className="btn bog" onClick={() => go('lawyer')}>Also speak with a lawyer</button></div>
         </div>
       )}
 
@@ -667,6 +646,7 @@ export default function BenefitsApp() {
           <div className="bnav"><button className="btn bs" onClick={() => go(prevScreen || 'home')}>← Back</button></div>
         </div>
       )}
+      <SiteFooter />
     </div>
   )
 }

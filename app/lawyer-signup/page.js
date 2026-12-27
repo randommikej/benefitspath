@@ -2,17 +2,18 @@
 import { useState, useEffect } from 'react'
 import { captureRepFromUrl, getStoredRep } from '../../components/RepCapture'
 import Link from 'next/link'
+import { SiteHeader } from '../../components/SiteChrome'
 
 const S = {
-  page: { fontFamily: "'DM Sans', system-ui, sans-serif", background: '#f7f5f0', minHeight: '100vh', color: '#1a1714' },
+  page: { fontFamily: "var(--sans)", background: '#ffffff', minHeight: '100vh', color: '#14201b' },
   wrap: { maxWidth: 560, margin: '0 auto', padding: '40px 24px 80px' },
-  card: { background: '#fff', borderRadius: 20, padding: 36, border: '1px solid #e5e0d8', boxShadow: '0 4px 24px rgba(0,0,0,0.06)' },
-  label: { display: 'block', fontSize: 13, fontWeight: 600, marginBottom: 5, color: '#5a524a' },
-  input: { width: '100%', padding: '11px 14px', border: '1.5px solid #e5e0d8', borderRadius: 10, fontFamily: 'inherit', fontSize: 15, color: '#1a1714', background: '#fff', outline: 'none', boxSizing: 'border-box', marginBottom: 18 },
-  textarea: { width: '100%', padding: '11px 14px', border: '1.5px solid #e5e0d8', borderRadius: 10, fontFamily: 'inherit', fontSize: 15, color: '#1a1714', background: '#fff', outline: 'none', boxSizing: 'border-box', marginBottom: 18, minHeight: 90, resize: 'vertical' },
-  btn: { width: '100%', padding: '15px 24px', background: '#2d6a4f', color: '#fff', border: 'none', borderRadius: 12, fontFamily: 'inherit', fontSize: 16, fontWeight: 700, cursor: 'pointer', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 8 },
+  card: { background: '#fff', borderRadius: 20, padding: 36, border: '1px solid #c3cec8', boxShadow: '0 4px 24px rgba(0,0,0,0.06)' },
+  label: { display: 'block', fontSize: 13, fontWeight: 600, marginBottom: 5, color: '#33423b' },
+  input: { width: '100%', padding: '11px 14px', border: '1.5px solid #c3cec8', borderRadius: 10, fontFamily: 'inherit', fontSize: 15, color: '#14201b', background: '#fff', outline: 'none', boxSizing: 'border-box', marginBottom: 18 },
+  textarea: { width: '100%', padding: '11px 14px', border: '1.5px solid #c3cec8', borderRadius: 10, fontFamily: 'inherit', fontSize: 15, color: '#14201b', background: '#fff', outline: 'none', boxSizing: 'border-box', marginBottom: 18, minHeight: 90, resize: 'vertical' },
+  btn: { width: '100%', padding: '15px 24px', background: '#00573d', color: '#fff', border: 'none', borderRadius: 12, fontFamily: 'inherit', fontSize: 16, fontWeight: 700, cursor: 'pointer', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 8 },
   section: { marginBottom: 28 },
-  hint: { fontSize: 13, color: '#8a8078', marginTop: -14, marginBottom: 18, display: 'block' },
+  hint: { fontSize: 13, color: '#4f6057', marginTop: -14, marginBottom: 18, display: 'block' },
 }
 
 export default function LawyerSignupPage() {
@@ -63,40 +64,29 @@ export default function LawyerSignupPage() {
 
   return (
     <>
-      <link rel="preconnect" href="https://fonts.googleapis.com" />
-      <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-      <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet" />
       <div style={S.page}>
         {/* Nav */}
-        <nav className="topnav">
-          <Link href="/" className="topnav-logo">
-            <div className="topnav-mark">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" strokeWidth="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-            </div>
-            <span className="topnav-word">BenefitsPath</span>
-          </Link>
-          <Link href="/for-attorneys" className="topnav-link">← Learn more</Link>
-        </nav>
+        <SiteHeader />
 
         <div style={S.wrap}>
           {/* Header */}
           <div style={{ textAlign: 'center', marginBottom: 32 }}>
-            <h1 style={{ fontFamily: "'Instrument Serif', serif", fontSize: 34, marginBottom: 8 }}>Create your listing</h1>
-            <p style={{ color: '#5a524a', fontSize: 16 }}>$250/month · Cancel anytime · No contracts</p>
+            <h1 style={{ fontFamily: "var(--sans)", fontWeight: 800, fontSize: 34, marginBottom: 8 }}>Create your listing</h1>
+            <p style={{ color: '#33423b', fontSize: 16 }}>$250/month · Cancel anytime · No contracts</p>
           </div>
 
           {/* Price callout */}
-          <div style={{ background: '#d8f3dc', border: '1px solid #b7e4c7', borderRadius: 14, padding: '16px 20px', marginBottom: 28, display: 'flex', alignItems: 'center', gap: 14 }}>
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2d6a4f" strokeWidth="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          <div style={{ background: '#dcebe3', border: '1px solid #c3cec8', borderRadius: 14, padding: '16px 20px', marginBottom: 28, display: 'flex', alignItems: 'center', gap: 14 }}>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#00573d" strokeWidth="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
             <div>
-              <div style={{ fontWeight: 600, color: '#1a1714', fontSize: 15 }}>Attorney Listing — $250/mo</div>
-              <div style={{ fontSize: 13, color: '#2d6a4f' }}>Reach thousands of unemployed Americans seeking legal help</div>
+              <div style={{ fontWeight: 600, color: '#14201b', fontSize: 15 }}>Attorney Listing — $250/mo</div>
+              <div style={{ fontSize: 13, color: '#00573d' }}>Reach thousands of unemployed Americans seeking legal help</div>
             </div>
           </div>
 
           <form onSubmit={handleSubmit} style={S.card}>
             <div style={S.section}>
-              <h2 style={{ fontSize: 16, fontWeight: 600, marginBottom: 18, paddingBottom: 10, borderBottom: '1px solid #f0ede6' }}>Your information</h2>
+              <h2 style={{ fontSize: 16, fontWeight: 600, marginBottom: 18, paddingBottom: 10, borderBottom: '1px solid #e6eee9' }}>Your information</h2>
               <label style={S.label}>Full Name *</label>
               <input style={S.input} type="text" placeholder="e.g. Sarah Mitchell" value={form.name} onChange={set('name')} required />
 
@@ -114,7 +104,7 @@ export default function LawyerSignupPage() {
             </div>
 
             <div style={S.section}>
-              <h2 style={{ fontSize: 16, fontWeight: 600, marginBottom: 18, paddingBottom: 10, borderBottom: '1px solid #f0ede6' }}>Listing details</h2>
+              <h2 style={{ fontSize: 16, fontWeight: 600, marginBottom: 18, paddingBottom: 10, borderBottom: '1px solid #e6eee9' }}>Listing details</h2>
               <label style={S.label}>States You Practice In</label>
               <input style={S.input} type="text" placeholder="CA, TX, NY  (leave blank for all 50 states)" value={form.states} onChange={set('states')} />
               <span style={S.hint}>Comma-separated abbreviations, e.g. "CA, TX" — or leave blank for all states</span>
@@ -144,14 +134,14 @@ export default function LawyerSignupPage() {
               )}
             </button>
             <style>{`@keyframes spin { from { transform: rotate(0deg) } to { transform: rotate(360deg) } }`}</style>
-            <p style={{ textAlign: 'center', fontSize: 13, color: '#8a8078', marginTop: 14 }}>
+            <p style={{ textAlign: 'center', fontSize: 13, color: '#4f6057', marginTop: 14 }}>
               You'll be redirected to Stripe to complete payment securely. Cancel anytime.
-              <br />Questions? <a href="mailto:support@benefitspath.org" style={{ color: '#2d6a4f' }}>support@benefitspath.org</a>
+              <br />Questions? <a href="mailto:support@benefitspath.org" style={{ color: '#00573d' }}>support@benefitspath.org</a>
             </p>
           </form>
 
           <div style={{ marginTop: 24, textAlign: 'center' }}>
-            <Link href="/for-attorneys" style={{ fontSize: 14, color: '#2d6a4f', textDecoration: 'none' }}>← Back to listing details</Link>
+            <Link href="/for-attorneys" style={{ fontSize: 14, color: '#00573d', textDecoration: 'none' }}>← Back to listing details</Link>
           </div>
         </div>
       </div>

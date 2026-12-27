@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;700;800&display=swap');
 
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -16,7 +16,7 @@
 
 html, body { height: 100%; }
 body {
-  font-family: 'DM Sans', system-ui, sans-serif;
+  font-family: var(--sans);
   background: var(--bg); color: var(--text);
   font-size: 16px; line-height: 1.6;
   -webkit-font-smoothing: antialiased;
@@ -33,7 +33,7 @@ body {
 .hdr.sc { border-bottom-color: var(--border); background: rgba(247,245,240,.96); backdrop-filter: blur(8px); }
 .logo { display: flex; align-items: center; gap: 8px; cursor: pointer; text-decoration: none; }
 .lmark { width: 32px; height: 32px; background: var(--green); border-radius: 8px; display: flex; align-items: center; justify-content: center; }
-.ltxt { font-family: 'Instrument Serif', serif; font-size: 17px; color: var(--text); }
+.ltxt { font-family: var(--serif); font-size: 17px; color: var(--text); }
 .fbadge { background: var(--gl); color: var(--green); font-size: 11px; font-weight: 600; padding: 3px 8px; border-radius: 20px; }
 
 /* ─── PROGRESS ──────────────────────────────────────────────────────────────── */
@@ -46,7 +46,7 @@ body {
 
 /* ─── HERO ──────────────────────────────────────────────────────────────────── */
 .eyebrow { font-size: 12px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); margin-bottom: 12px; }
-.htitle { font-family: 'Instrument Serif', serif; font-size: 36px; line-height: 1.15; margin-bottom: 14px; }
+.htitle { font-family: var(--serif); font-size: 36px; line-height: 1.15; margin-bottom: 14px; }
 .htitle em { font-style: italic; color: var(--green); }
 .hsub { font-size: 16px; color: var(--text2); line-height: 1.6; margin-bottom: 28px; }
 .hfeats { display: flex; flex-direction: column; gap: 10px; margin-bottom: 32px; }
@@ -58,7 +58,7 @@ body {
 .tlbl { font-size: 12px; font-weight: 600; color: var(--text3); text-transform: uppercase; letter-spacing: .06em; margin-bottom: 12px; }
 .titems { display: flex; gap: 16px; justify-content: space-between; }
 .titem { text-align: center; flex: 1; }
-.tnum { font-family: 'Instrument Serif', serif; font-size: 22px; color: var(--green); }
+.tnum { font-family: var(--serif); font-size: 22px; color: var(--green); }
 .tsub { font-size: 11px; color: var(--text3); line-height: 1.3; margin-top: 2px; }
 
 /* ─── BUTTONS ───────────────────────────────────────────────────────────────── */
@@ -74,7 +74,7 @@ body {
 
 /* ─── QUESTION CARD ─────────────────────────────────────────────────────────── */
 .qlbl { font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; color: var(--text3); margin-bottom: 8px; }
-.qtitle { font-family: 'Instrument Serif', serif; font-size: 26px; line-height: 1.25; margin-bottom: 8px; }
+.qtitle { font-family: var(--serif); font-size: 26px; line-height: 1.25; margin-bottom: 8px; }
 .qsub { font-size: 14px; color: var(--text2); margin-bottom: 24px; }
 .opts { display: flex; flex-direction: column; gap: 10px; }
 .opt { display: flex; align-items: center; gap: 14px; padding: 16px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--rs); cursor: pointer; transition: all .15s; -webkit-tap-highlight-color: transparent; }
@@ -107,9 +107,9 @@ body {
 .rcrd { background: var(--surface); border-radius: var(--r); padding: 24px; box-shadow: var(--shm); margin-bottom: 20px; }
 .rmeter { display: flex; align-items: center; gap: 16px; margin-bottom: 20px; }
 .rcirc { width: 72px; height: 72px; border-radius: 50%; display: flex; flex-direction: column; align-items: center; justify-content: center; flex-shrink: 0; }
-.rpct { font-family: 'Instrument Serif', serif; font-size: 22px; }
+.rpct { font-family: var(--serif); font-size: 22px; }
 .rlbl2 { font-size: 9px; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; opacity: .8; }
-.rlik { font-family: 'Instrument Serif', serif; font-size: 24px; }
+.rlik { font-family: var(--serif); font-size: 24px; }
 .rlsub { font-size: 13px; color: var(--text2); margin-top: 2px; }
 .rmsg { font-size: 15px; color: var(--text2); line-height: 1.6; border-top: 1px solid var(--border); padding-top: 16px; }
 
@@ -130,7 +130,7 @@ body {
 .sdsc { font-size: 13px; color: var(--text2); line-height: 1.5; }
 
 /* ─── SECTION ───────────────────────────────────────────────────────────────── */
-.sectit { font-family: 'Instrument Serif', serif; font-size: 22px; margin-bottom: 6px; }
+.sectit { font-family: var(--serif); font-size: 22px; margin-bottom: 6px; }
 .secsub { font-size: 14px; color: var(--text2); margin-bottom: 20px; line-height: 1.5; }
 
 /* ─── LETTER ────────────────────────────────────────────────────────────────── */
@@ -139,7 +139,7 @@ body {
 
 /* ─── LAWYER ────────────────────────────────────────────────────────────────── */
 .lhero { background: linear-gradient(135deg,#1e3a5f 0%,#1e40af 100%); border-radius: var(--r); padding: 24px; color: #fff; margin-bottom: 20px; }
-.lhtit { font-family: 'Instrument Serif', serif; font-size: 24px; margin-bottom: 8px; }
+.lhtit { font-family: var(--serif); font-size: 24px; margin-bottom: 8px; }
 .lhsub { font-size: 14px; opacity: .85; line-height: 1.6; }
 .rlist { display: flex; flex-direction: column; gap: 10px; margin-bottom: 20px; }
 .ritem { display: flex; gap: 12px; align-items: flex-start; padding: 14px; background: var(--bl); border-radius: var(--rs); }
@@ -178,7 +178,7 @@ body {
 /* ─── EMAIL CAPTURE ─────────────────────────────────────────────────────────── */
 .ehero { background: linear-gradient(160deg,#f0faf4 0%,#e8f5e9 100%); border-radius: var(--r); padding: 28px 24px; margin-bottom: 24px; border: 1px solid #c8e6c9; }
 .eemoji { font-size: 36px; margin-bottom: 12px; }
-.etitle { font-family: 'Instrument Serif', serif; font-size: 26px; line-height: 1.2; margin-bottom: 8px; }
+.etitle { font-family: var(--serif); font-size: 26px; line-height: 1.2; margin-bottom: 8px; }
 .esub { font-size: 14px; color: var(--text2); line-height: 1.6; }
 .eperks { display: flex; flex-direction: column; gap: 10px; margin-bottom: 20px; }
 .eperk { display: flex; align-items: flex-start; gap: 10px; font-size: 14px; color: var(--text2); }
@@ -205,7 +205,7 @@ body {
 .attorney-card { background: var(--surface); border-radius: var(--r); padding: 20px; box-shadow: var(--shm); margin-bottom: 16px; border: 1px solid var(--border); }
 .attorney-card.featured { border-color: var(--green); border-width: 2px; }
 .attorney-badge { background: var(--gl); color: var(--green); font-size: 10px; font-weight: 700; padding: 2px 8px; border-radius: 20px; text-transform: uppercase; letter-spacing: .06em; margin-bottom: 10px; display: inline-block; }
-.attorney-name { font-family: 'Instrument Serif', serif; font-size: 20px; margin-bottom: 4px; }
+.attorney-name { font-family: var(--serif); font-size: 20px; margin-bottom: 4px; }
 .attorney-firm { font-size: 13px; color: var(--text3); margin-bottom: 10px; }
 .attorney-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
 .attorney-tag { background: var(--bl); color: var(--blue); font-size: 12px; padding: 3px 10px; border-radius: 20px; font-weight: 500; }
@@ -216,8 +216,8 @@ body {
 
 /* ─── SEO PAGES ─────────────────────────────────────────────────────────────── */
 .seo-page { max-width: 700px; margin: 0 auto; padding: 40px 24px; }
-.seo-page h1 { font-family: 'Instrument Serif', serif; font-size: clamp(28px, 5vw, 44px); line-height: 1.15; margin-bottom: 20px; color: var(--text); }
-.seo-page h2 { font-family: 'Instrument Serif', serif; font-size: clamp(22px, 4vw, 32px); margin-bottom: 16px; margin-top: 40px; color: var(--text); }
+.seo-page h1 { font-family: var(--serif); font-size: clamp(28px, 5vw, 44px); line-height: 1.15; margin-bottom: 20px; color: var(--text); }
+.seo-page h2 { font-family: var(--serif); font-size: clamp(22px, 4vw, 32px); margin-bottom: 16px; margin-top: 40px; color: var(--text); }
 .seo-page h3 { font-size: 18px; font-weight: 600; margin-bottom: 10px; margin-top: 24px; color: var(--text); }
 .seo-page p { font-size: 16px; color: var(--text2); line-height: 1.75; margin-bottom: 16px; }
 .seo-page ul, .seo-page ol { padding-left: 22px; margin-bottom: 16px; }
@@ -243,7 +243,7 @@ body {
 .state-hero p { color: rgba(255,255,255,.85); margin-bottom: 0; }
 .state-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 24px 0; }
 .state-stat { background: var(--surface); border-radius: var(--rs); padding: 16px; text-align: center; border: 1px solid var(--border); }
-.state-stat-val { font-family: 'Instrument Serif', serif; font-size: 24px; color: var(--green); }
+.state-stat-val { font-family: var(--serif); font-size: 24px; color: var(--green); }
 .state-stat-lbl { font-size: 12px; color: var(--text3); margin-top: 4px; }
 
 /* ── Legal help directory ─────────────────────────────────────────────── */
@@ -256,13 +256,13 @@ body {
 .lh-grid { display: grid; grid-template-columns: 1fr; gap: 8px; }
 @media (min-width: 560px) { .lh-grid { grid-template-columns: 1fr 1fr 1fr; } }
 .lh-box { background: var(--surface2); border-radius: var(--r); padding: 16px; margin-bottom: 20px; }
-.lh-h2 { font-family: 'Instrument Serif', serif; font-size: 22px; margin-bottom: 4px; color: var(--text); }
+.lh-h2 { font-family: var(--serif); font-size: 22px; margin-bottom: 4px; color: var(--text); }
 .lh-h3 { font-weight: 600; font-size: 15px; margin-bottom: 4px; }
 .lh-muted { font-size: 14px; color: var(--text2); line-height: 1.55; margin: 0 0 12px; }
 .lh-section { margin: 24px 0; }
 .lh-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--r); padding: 16px; margin-bottom: 12px; box-shadow: var(--shm); }
 .lh-slim { padding: 14px 16px; }
-.lh-name { font-family: 'Instrument Serif', serif; font-size: 19px; color: var(--text); margin-bottom: 2px; }
+.lh-name { font-family: var(--serif); font-size: 19px; color: var(--text); margin-bottom: 2px; }
 .lh-meta { font-size: 13px; color: var(--text3); margin-bottom: 6px; }
 .lh-note { font-size: 14px; color: var(--text2); line-height: 1.5; margin-bottom: 10px; }
 .lh-badge { display: inline-block; background: var(--bl); color: var(--blue); font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 20px; margin-bottom: 8px; text-transform: uppercase; letter-spacing: .04em; }

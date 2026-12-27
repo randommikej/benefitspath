@@ -1,4 +1,5 @@
 import BenefitsApp from '../components/BenefitsApp'
+import { getAllArticles } from './articles/data/articles'
 
 export const metadata = {
   title: 'BenefitsPath — Free Unemployment Benefits Navigator',
@@ -10,5 +11,6 @@ export const metadata = {
 }
 
 export default function HomePage() {
-  return <BenefitsApp />
+  const latest = getAllArticles().filter((a) => a.lang !== 'es').slice(0, 3).map(({ slug, title, readTime }) => ({ slug, title, readTime }))
+  return <BenefitsApp latest={latest} />
 }

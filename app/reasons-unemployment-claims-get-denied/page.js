@@ -28,10 +28,10 @@ export default function Page() {
       <CTABlock title="Check Your Eligibility First" description="Answer 5 quick questions and get a personalized eligibility assessment for your state." href="/" btnText="Check My Eligibility" variant="green" />
 
       {reasons.map(r => (
-        <div key={r.title} style={{ background: '#fff', border: '1px solid #e5e0d8', borderRadius: 14, padding: 24, marginBottom: 16 }}>
+        <div key={r.title} style={{ background: '#fff', border: '1px solid #c3cec8', borderRadius: 14, padding: 24, marginBottom: 16 }}>
           <div style={{ fontSize: 28, marginBottom: 10 }}>{r.icon}</div>
-          <h2 style={{ fontFamily: "'Instrument Serif', serif", fontSize: 22, marginBottom: 10, marginTop: 0 }}>{r.title}</h2>
-          <p style={{ fontSize: 15, color: '#5a524a', lineHeight: 1.75, marginBottom: 0 }}>{r.desc}</p>
+          <h2 style={{ fontFamily: "var(--sans)", fontWeight: 800, fontSize: 22, marginBottom: 10, marginTop: 0 }}>{r.title}</h2>
+          <p style={{ fontSize: 15, color: '#33423b', lineHeight: 1.75, marginBottom: 0 }}>{r.desc}</p>
         </div>
       ))}
 
@@ -39,7 +39,7 @@ export default function Page() {
       <p className="prose-p">A denial is not the end. Here's what to do immediately:</p>
       <ol className="prose-ul prose-end">
         {['Read your denial notice carefully — understand the exact reason given', 'Note your appeal deadline (usually 10–30 days from the denial date)', 'Gather any documentation that contradicts the reason for denial', 'Write a clear, factual appeal letter addressing the denial reason', 'Submit your appeal before the deadline and keep copies of everything', 'Prepare for your hearing by organizing your evidence and your account of events'].map(s => (
-          <li key={s} style={{ fontSize: 16, color: '#5a524a', lineHeight: 1.75, marginBottom: 8 }}>{s}</li>
+          <li key={s} style={{ fontSize: 16, color: '#33423b', lineHeight: 1.75, marginBottom: 8 }}>{s}</li>
         ))}
       </ol>
 

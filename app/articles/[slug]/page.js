@@ -2,6 +2,7 @@ import Link from 'next/link'
 import { getArticleBySlug, getAllArticles } from '../data/articles'
 import { notFound } from 'next/navigation'
 import CertReminderSignup from '../../../components/CertReminderSignup'
+import { SiteHeader, SiteFooter } from '../../../components/SiteChrome'
 
 export async function generateStaticParams() {
   return getAllArticles().map((article) => ({ slug: article.slug }))
@@ -30,8 +31,8 @@ export async function generateMetadata({ params }) {
   }
 }
 
-const P_STYLE = { fontSize: 16, lineHeight: 1.8, color: '#3a352e', marginBottom: 14 }
-const LINK_STYLE = { color: '#2d6a4f', textDecoration: 'underline' }
+const slugify = (s) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60)
+const plainText = (s) => s.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/\*+/g, '')
 
 // Inline markdown: **bold**, *italic*, [text](url) and bare https:// URLs.
 function renderInline(text, keyBase = 'x') {
@@ -45,17 +46,17 @@ function renderInline(text, keyBase = 'x') {
     const tok = m[0]
     const key = `${keyBase}-${n++}`
     if (tok.startsWith('**')) {
-      out.push(<strong key={key} style={{ color: '#1a1714' }}>{renderInline(tok.slice(2, -2), key)}</strong>)
+      out.push(<strong key={key}>{renderInline(tok.slice(2, -2), key)}</strong>)
     } else if (tok.startsWith('[')) {
       const close = tok.indexOf('](')
       const label = tok.slice(1, close)
       const href = tok.slice(close + 2, -1)
-      if (href.startsWith('/')) out.push(<Link key={key} href={href} style={LINK_STYLE}>{label}</Link>)
-      else out.push(<a key={key} href={href} target="_blank" rel="noopener noreferrer" style={LINK_STYLE}>{label}</a>)
+      if (href.startsWith('/')) out.push(<Link key={key} href={href}>{label}</Link>)
+      else out.push(<a key={key} href={href} target="_blank" rel="noopener noreferrer">{label}</a>)
     } else if (tok.startsWith('http')) {
       const trail = tok.match(/[.,;:]+$/)
       const url = trail ? tok.slice(0, -trail[0].length) : tok
-      out.push(<a key={key} href={url} target="_blank" rel="noopener noreferrer" style={{ ...LINK_STYLE, wordBreak: 'break-word' }}>{url}</a>)
+      out.push(<a key={key} href={url} target="_blank" rel="noopener noreferrer">{url}</a>)
       if (trail) out.push(trail[0])
     } else {
       out.push(<em key={key}>{tok.slice(1, -1)}</em>)
@@ -78,7 +79,7 @@ function renderMarkdown(content) {
 
     if (line.startsWith('## ')) {
       elements.push(
-        <h2 key={i} style={{ fontFamily: "'Instrument Serif', serif", fontSize: 28, marginTop: 40, marginBottom: 14, fontWeight: 400, color: '#1a1714' }}>
+        <h2 key={i} id={slugify(plainText(line.slice(3).trim()))}>
           {renderInline(line.slice(3), `h${i}`)}
         </h2>
       )
@@ -88,7 +89,7 @@ function renderMarkdown(content) {
 
     if (line.startsWith('### ')) {
       elements.push(
-        <h3 key={i} style={{ fontSize: 18, fontWeight: 600, marginTop: 28, marginBottom: 10, color: '#1a1714' }}>
+        <h3 key={i}>
           {renderInline(line.slice(4), `h${i}`)}
         </h3>
       )
@@ -105,8 +106,8 @@ function renderMarkdown(content) {
         i++
       }
       elements.push(
-        <ul key={start} style={{ paddingLeft: 22, marginBottom: 16 }}>
-          {items.map((it, j) => <li key={j} style={{ fontSize: 16, lineHeight: 1.7, color: '#3a352e', marginBottom: 6 }}>{renderInline(it, `u${start}-${j}`)}</li>)}
+        <ul key={start}>
+          {items.map((it, j) => <li key={j}>{renderInline(it, `u${start}-${j}`)}</li>)}
         </ul>
       )
       continue
@@ -121,8 +122,8 @@ function renderMarkdown(content) {
         i++
       }
       elements.push(
-        <ol key={start} style={{ paddingLeft: 22, marginBottom: 16 }}>
-          {items.map((it, j) => <li key={j} style={{ fontSize: 16, lineHeight: 1.7, color: '#3a352e', marginBottom: 6 }}>{renderInline(it, `o${start}-${j}`)}</li>)}
+        <ol key={start}>
+          {items.map((it, j) => <li key={j}>{renderInline(it, `o${start}-${j}`)}</li>)}
         </ol>
       )
       continue
@@ -133,7 +134,7 @@ function renderMarkdown(content) {
       continue
     }
 
-    elements.push(<p key={i} style={P_STYLE}>{renderInline(line, `p${i}`)}</p>)
+    elements.push(<p key={i}>{renderInline(line, `p${i}`)}</p>)
     i++
   }
 
@@ -196,125 +197,63 @@ export default function ArticlePage({ params }) {
     mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
   } : null
 
+  const es = article.lang === 'es'
+  // The first paragraph answers the question, so it gets the yellow box. Very long openings stay in the text.
+  const paras = article.content.trim().split(/\n\s*\n/)
+  // Newer guides open with a bold answer. Older ones open with a "Quick Answer: ..." heading and then the answer.
+  const quick = /^## .*(quick answer|short answer|respuesta corta|respuesta rápida)/i.test(paras[0] || '')
+  const at = quick ? 1 : 0
+  const first = (paras[at] || '').trim()
+  const isLead = (quick || first.startsWith('**')) && !!first && !/^(#|[-*] |\d+\. |\|)/.test(first) && !first.includes('\n') && plainText(first).length <= 620
+  const ask = quick ? plainText(paras[0].slice(3)).replace(/^[^:]*(answer|corta|rápida)\s*:?\s*/i, '').trim() : ''
+  const body = isLead ? paras.slice(at + 1).join('\n\n') : article.content
+  const toc = [...body.matchAll(/^## (.+)$/gm)].map((m) => plainText(m[1].trim()))
+
   return (
     <>
-      <link rel="preconnect" href="https://fonts.googleapis.com" />
-      <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-      <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet" />
 
       {/* JSON-LD Structured Data for SEO */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }} />
       {faqLd && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />}
 
-      <div style={{ fontFamily: "'DM Sans', system-ui, sans-serif", background: '#f7f5f0', minHeight: '100vh', color: '#1a1714' }}>
-
-        {/* Nav */}
-        <nav className="topnav">
-          <Link href="/" className="topnav-logo">
-            <div className="topnav-mark">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" strokeWidth="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-            </div>
-            <span className="topnav-word">BenefitsPath</span>
-          </Link>
-          <div className="topnav-links">
-            <Link href="/articles" className="topnav-link topnav-opt is-on">Articles</Link>
-            <Link href="/for-attorneys" className="topnav-link">For Attorneys</Link>
-          </div>
-        </nav>
-
-        {/* Breadcrumb */}
-        <div style={{ maxWidth: 720, margin: '0 auto', padding: '20px 24px 0' }}>
-          <nav style={{ fontSize: 13, color: '#8a8078' }}>
-            <Link href="/" style={{ color: '#8a8078', textDecoration: 'none' }}>Home</Link>
-            {' / '}
-            <Link href="/articles" style={{ color: '#8a8078', textDecoration: 'none' }}>Articles</Link>
-            {' / '}
-            <span style={{ color: '#5a524a' }}>{article.category}</span>
-          </nav>
-        </div>
-
-        {/* Article Header */}
-        <header style={{ maxWidth: 720, margin: '0 auto', padding: '32px 24px 0' }}>
-          <div style={{ display: 'flex', alignItems: 'center', gap: 10, marginBottom: 16 }}>
-            <span style={{
-              background: '#d8f3dc',
-              color: '#2d6a4f',
-              fontSize: 12,
-              fontWeight: 600,
-              padding: '3px 10px',
-              borderRadius: 8,
-              textTransform: 'uppercase',
-              letterSpacing: '0.03em',
-            }}>
-              {article.category}
-            </span>
-            <span style={{ fontSize: 13, color: '#8a8078' }}>{article.readTime}</span>
-          </div>
-          <h1 style={{ fontFamily: "'Instrument Serif', serif", fontSize: 'clamp(28px, 5vw, 42px)', lineHeight: 1.2, marginBottom: 16, fontWeight: 400 }}>
-            {article.title}
-          </h1>
-          <p style={{ fontSize: 17, color: '#5a524a', lineHeight: 1.6, marginBottom: 16 }}>
-            {article.description}
-          </p>
-          <div style={{ display: 'flex', alignItems: 'center', gap: 16, fontSize: 14, color: '#8a8078', paddingBottom: 24, borderBottom: '1px solid #e5e0d8' }}>
-            <span>{article.author}</span>
-            <span>·</span>
-            <time dateTime={article.publishedAt}>
-              {new Date(article.publishedAt).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}
-            </time>
-            {article.updatedAt !== article.publishedAt && (
-              <>
-                <span>·</span>
-                <span>Updated {new Date(article.updatedAt).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}</span>
-              </>
-            )}
-          </div>
-        </header>
-
-        {/* Article Body */}
-        <article style={{ maxWidth: 720, margin: '0 auto', padding: '32px 24px 48px' }}>
-          {renderMarkdown(article.content)}
-          <CertReminderSignup source={`article-${article.slug}`.slice(0, 80)} />
-        </article>
-
-        {/* CTA Box */}
-        <div style={{ maxWidth: 720, margin: '0 auto', padding: '0 24px 48px' }}>
-          <div style={{ background: '#2d6a4f', borderRadius: 20, padding: '40px 32px', textAlign: 'center', color: '#fff' }}>
-            <h2 style={{ fontFamily: "'Instrument Serif', serif", fontSize: 28, marginBottom: 10, fontWeight: 400 }}>
-              Were you denied unemployment benefits?
-            </h2>
-            <p style={{ opacity: 0.9, marginBottom: 24, fontSize: 15, maxWidth: 440, margin: '0 auto 24px' }}>
-              Take our free eligibility assessment and get connected with an employment attorney in your state.
+      <div lang={es ? 'es' : 'en'}>
+        <SiteHeader lang={es ? 'es' : 'en'} />
+        <main>
+          <header className="rs-art-head"><div className="rs-wrap">
+            <nav className="rs-crumbs" aria-label="Breadcrumb"><Link href="/">Home</Link> / <Link href="/articles">Guides</Link></nav>
+            <h1>{article.title}</h1>
+            <p>
+              {article.updatedAt !== article.publishedAt ? (es ? 'Actualizado el ' : 'Updated ') : (es ? 'Publicado el ' : 'Published ')}
+              <time dateTime={article.updatedAt}>{new Date(`${article.updatedAt}T12:00:00Z`).toLocaleDateString(es ? 'es-US' : 'en-US', { year: 'numeric', month: 'long', day: 'numeric' })}</time>
+              {`, ${article.readTime}, ${article.author}`}
             </p>
-            <Link href="/" style={{ display: 'inline-block', background: '#fff', color: '#2d6a4f', padding: '14px 32px', borderRadius: 12, fontWeight: 700, fontSize: 15, textDecoration: 'none' }}>
-              Check Your Eligibility — Free →
-            </Link>
+          </div></header>
+          <div className="rs-wrap rs-art">
+            <article>
+              {isLead && <div className="rs-short"><h2>{ask || (es ? 'La respuesta corta' : 'The short answer')}</h2><p>{renderInline(first, 'short')}</p></div>}
+              {renderMarkdown(body)}
+              <CertReminderSignup lang={es ? 'es' : 'en'} source={`article-${article.slug}`.slice(0, 80)} />
+            </article>
+            <aside>
+              {es ? (
+                <div className="rs-box"><h2>¿Le negaron el desempleo?</h2><p>Vea si califica y cuánto tiempo tiene para apelar en su estado. Es gratis.</p><Link className="rs-go" href="/es">Ver si califico</Link></div>
+              ) : (
+                <>
+                  <div className="rs-box"><h2>Not sure you qualify?</h2><p>Five questions, about two minutes. It&apos;s free and you don&apos;t need an account.</p><a className="rs-go" href="/#check">Check if I qualify</a></div>
+                  <div className="rs-box"><h2>Were you denied?</h2><p>Answer a few questions and we&apos;ll write the first draft of your appeal letter.</p><a className="rs-go" href="/#appeal">Write my appeal letter</a></div>
+                </>
+              )}
+              {toc.length > 2 && (
+                <nav className="rs-toc" aria-label={es ? 'En esta página' : 'On this page'}>
+                  <h2>{es ? 'En esta página' : 'On this page'}</h2>
+                  {toc.map((h) => <a key={h} href={`#${slugify(h)}`}>{h}</a>)}
+                </nav>
+              )}
+            </aside>
           </div>
-        </div>
-
-        {/* Tags */}
-        <div style={{ maxWidth: 720, margin: '0 auto', padding: '0 24px 48px' }}>
-          <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
-            {article.tags.map((tag) => (
-              <span key={tag} style={{
-                background: '#fff',
-                border: '1px solid #e5e0d8',
-                fontSize: 13,
-                color: '#5a524a',
-                padding: '4px 12px',
-                borderRadius: 8,
-              }}>
-                {tag}
-              </span>
-            ))}
-          </div>
-        </div>
-
-        {/* Footer */}
-        <div style={{ background: '#1a1714', padding: '24px', textAlign: 'center' }}>
-          <p style={{ color: '#5a524a', fontSize: 13 }}>© 2025 BenefitsPath. <Link href="/" style={{ color: '#5a524a' }}>Back to homepage</Link></p>
-        </div>
+        </main>
+        <SiteFooter lang={es ? 'es' : 'en'} />
       </div>
     </>
   )
