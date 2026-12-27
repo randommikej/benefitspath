@@ -3,7 +3,7 @@ import CertReminderSignup from '../../components/CertReminderSignup'
 
 export const metadata = {
   title: 'Unemployment Benefits in Hawaii — 2026 Guide',
-  description: 'Complete guide to unemployment benefits in Hawaii. Eligibility requirements, weekly benefit amounts up to $648/week, how to apply, and how to appeal a denial.',
+  description: 'Complete guide to unemployment benefits in Hawaii. Eligibility requirements, weekly benefit amounts up to $868/week, how to apply, and how to appeal a denial.',
   alternates: {
     canonical: 'https://www.benefitspath.org/unemployment-benefits-hawaii',
     languages: { 'en-US': 'https://www.benefitspath.org/unemployment-benefits-hawaii', 'es-US': 'https://www.benefitspath.org/es/desempleo/hawaii', 'x-default': 'https://www.benefitspath.org/unemployment-benefits-hawaii' },
@@ -11,13 +11,13 @@ export const metadata = {
 }
 
 export default function Page() {
-  const stats = [['$648', 'Max Weekly Benefit'], ['26 wks', 'Max Duration'], ['20 days', 'Appeal Deadline']]
+  const stats = [['$868', 'Max Weekly Benefit'], ['26 wks', 'Max Duration'], ['10 days', 'Appeal Deadline']]
   const faqs = [
-    { q: 'How much will I receive in unemployment benefits in Hawaii?', a: 'In Hawaii, the maximum weekly benefit is $648 per week. Your actual amount depends on your earnings during the base period. Most claimants receive between $5–$648 per week.' },
+    { q: 'How much will I receive in unemployment benefits in Hawaii?', a: 'In Hawaii, the maximum weekly benefit is $868 per week. Your actual amount depends on your earnings during the base period. Most claimants receive between $5–$868 per week.' },
     { q: 'How long can I collect unemployment in Hawaii?', a: 'Hawaii offers up to 26 weeks of unemployment benefits during normal economic conditions. Extended benefits may be available during periods of high statewide unemployment.' },
-    { q: 'What is the appeal deadline in Hawaii?', a: 'You have 20 calendar days from the date of your denial notice to file an appeal in Hawaii. Missing this deadline typically means losing your right to appeal that specific determination.' },
+    { q: 'What is the appeal deadline in Hawaii?', a: 'You have 10 calendar days from the date of your denial notice to file an appeal in Hawaii. Missing this deadline typically means losing your right to appeal that specific determination.' },
     { q: 'Can I work part-time and still collect benefits in Hawaii?', a: 'Yes, in most cases. Hawaii allows you to earn some income while collecting benefits. Your benefits will be reduced proportionally based on your part-time earnings. Report all earnings when you certify each week.' },
-    { q: 'What if my employer contests my Hawaii unemployment claim?', a: 'Your employer has the right to contest your claim. If they do, your case will be reviewed and you may need to provide additional information. If denied after a contest, you have 20 days to appeal.' },
+    { q: 'What if my employer contests my Hawaii unemployment claim?', a: 'Your employer has the right to contest your claim. If they do, your case will be reviewed and you may need to provide additional information. If denied after a contest, you have 10 days to appeal.' },
   ]
 
   return (
@@ -55,7 +55,7 @@ export default function Page() {
 
       <h2 className="prose-h2">Weekly Benefit Amounts in Hawaii</h2>
       <p className="prose-p">
-        Hawaii weekly benefit amounts range from <strong>$5–$648</strong> per week, with a maximum of <strong>$648 per week</strong>. Benefits are calculated based on your earnings during the base period — typically the first four of the last five completed calendar quarters.
+        Hawaii weekly benefit amounts range from <strong>$5–$868</strong> per week, with a maximum of <strong>$868 per week</strong>. Benefits are calculated based on your earnings during the base period — typically the first four of the last five completed calendar quarters.
       </p>
       <p className="prose-p prose-end">
         You can receive benefits for up to <strong>26 weeks</strong> in Hawaii. During periods of high statewide unemployment, extended benefits may be available.
@@ -74,10 +74,10 @@ export default function Page() {
 
       <h2 className="prose-h2">How to Appeal a Denial in Hawaii</h2>
       <div className="sg-deadline">
-        <strong>Hawaii Appeal Deadline: 20 calendar days from your denial notice</strong>
+        <strong>Hawaii Appeal Deadline: 10 calendar days from your denial notice</strong>
       </div>
       <p className="prose-p prose-end">
-        Hawaii gives 20 calendar days to appeal. File in writing to the Employment Security Appeals Referees Office.
+        Hawaii gives 10 calendar days to appeal. File in writing to the Employment Security Appeals Referees Office.
       </p>
 
       <CTABlock title="Generate Your Hawaii Appeal Letter" description="Our free tool creates a professional appeal letter tailored to your situation and Hawaii unemployment law." href="/" btnText="Create My Appeal Letter" variant="green" />

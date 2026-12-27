@@ -3,7 +3,7 @@ import CertReminderSignup from '../../components/CertReminderSignup'
 
 export const metadata = {
   title: 'Unemployment Benefits in South Carolina — 2026 Guide',
-  description: 'Complete guide to unemployment benefits in South Carolina. Eligibility requirements, weekly benefit amounts up to $326/week, how to apply, and how to appeal a denial.',
+  description: 'Complete guide to unemployment benefits in South Carolina. Eligibility requirements, weekly benefit amounts up to $350/week, how to apply, and how to appeal a denial.',
   alternates: {
     canonical: 'https://www.benefitspath.org/unemployment-benefits-south-carolina',
     languages: { 'en-US': 'https://www.benefitspath.org/unemployment-benefits-south-carolina', 'es-US': 'https://www.benefitspath.org/es/desempleo/south-carolina', 'x-default': 'https://www.benefitspath.org/unemployment-benefits-south-carolina' },
@@ -11,9 +11,9 @@ export const metadata = {
 }
 
 export default function Page() {
-  const stats = [['$326', 'Max Weekly Benefit'], ['20 wks', 'Max Duration'], ['10 days', 'Appeal Deadline']]
+  const stats = [['$350', 'Max Weekly Benefit'], ['20 wks', 'Max Duration'], ['10 days', 'Appeal Deadline']]
   const faqs = [
-    { q: 'How much will I receive in unemployment benefits in South Carolina?', a: 'In South Carolina, the maximum weekly benefit is $326 per week. Your actual amount depends on your earnings during the base period. Most claimants receive between $42–$326 per week.' },
+    { q: 'How much will I receive in unemployment benefits in South Carolina?', a: 'In South Carolina, the maximum weekly benefit is $350 per week. Your actual amount depends on your earnings during the base period. Most claimants receive between $42–$350 per week.' },
     { q: 'How long can I collect unemployment in South Carolina?', a: 'South Carolina offers up to 20 weeks of unemployment benefits during normal economic conditions. Extended benefits may be available during periods of high statewide unemployment.' },
     { q: 'What is the appeal deadline in South Carolina?', a: 'You have 10 calendar days from the date of your denial notice to file an appeal in South Carolina. Missing this deadline typically means losing your right to appeal that specific determination.' },
     { q: 'Can I work part-time and still collect benefits in South Carolina?', a: 'Yes, in most cases. South Carolina allows you to earn some income while collecting benefits. Your benefits will be reduced proportionally based on your part-time earnings. Report all earnings when you certify each week.' },
@@ -55,7 +55,7 @@ export default function Page() {
 
       <h2 className="prose-h2">Weekly Benefit Amounts in South Carolina</h2>
       <p className="prose-p">
-        South Carolina weekly benefit amounts range from <strong>$42–$326</strong> per week, with a maximum of <strong>$326 per week</strong>. Benefits are calculated based on your earnings during the base period — typically the first four of the last five completed calendar quarters.
+        South Carolina weekly benefit amounts range from <strong>$42–$350</strong> per week, with a maximum of <strong>$350 per week</strong>. Benefits are calculated based on your earnings during the base period — typically the first four of the last five completed calendar quarters.
       </p>
       <p className="prose-p prose-end">
         You can receive benefits for up to <strong>20 weeks</strong> in South Carolina. During periods of high statewide unemployment, extended benefits may be available.

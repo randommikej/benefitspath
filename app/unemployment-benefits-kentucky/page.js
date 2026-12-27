@@ -3,7 +3,7 @@ import CertReminderSignup from '../../components/CertReminderSignup'
 
 export const metadata = {
   title: 'Unemployment Benefits in Kentucky — 2026 Guide',
-  description: 'Complete guide to unemployment benefits in Kentucky. Eligibility requirements, weekly benefit amounts up to $552/week, how to apply, and how to appeal a denial.',
+  description: 'Complete guide to unemployment benefits in Kentucky. Eligibility requirements, weekly benefit amounts up to $720/week, how to apply, and how to appeal a denial.',
   alternates: {
     canonical: 'https://www.benefitspath.org/unemployment-benefits-kentucky',
     languages: { 'en-US': 'https://www.benefitspath.org/unemployment-benefits-kentucky', 'es-US': 'https://www.benefitspath.org/es/desempleo/kentucky', 'x-default': 'https://www.benefitspath.org/unemployment-benefits-kentucky' },
@@ -11,10 +11,10 @@ export const metadata = {
 }
 
 export default function Page() {
-  const stats = [['$552', 'Max Weekly Benefit'], ['26 wks', 'Max Duration'], ['15 days', 'Appeal Deadline']]
+  const stats = [['$720', 'Max Weekly Benefit'], ['24 wks', 'Max Duration'], ['15 days', 'Appeal Deadline']]
   const faqs = [
-    { q: 'How much will I receive in unemployment benefits in Kentucky?', a: 'In Kentucky, the maximum weekly benefit is $552 per week. Your actual amount depends on your earnings during the base period. Most claimants receive between $39–$552 per week.' },
-    { q: 'How long can I collect unemployment in Kentucky?', a: 'Kentucky offers up to 26 weeks of unemployment benefits during normal economic conditions. Extended benefits may be available during periods of high statewide unemployment.' },
+    { q: 'How much will I receive in unemployment benefits in Kentucky?', a: 'In Kentucky, the maximum weekly benefit is $720 per week. Your actual amount depends on your earnings during the base period. Most claimants receive between $39–$720 per week.' },
+    { q: 'How long can I collect unemployment in Kentucky?', a: 'Kentucky offers up to 24 weeks of unemployment benefits during normal economic conditions. Extended benefits may be available during periods of high statewide unemployment.' },
     { q: 'What is the appeal deadline in Kentucky?', a: 'You have 15 calendar days from the date of your denial notice to file an appeal in Kentucky. Missing this deadline typically means losing your right to appeal that specific determination.' },
     { q: 'Can I work part-time and still collect benefits in Kentucky?', a: 'Yes, in most cases. Kentucky allows you to earn some income while collecting benefits. Your benefits will be reduced proportionally based on your part-time earnings. Report all earnings when you certify each week.' },
     { q: 'What if my employer contests my Kentucky unemployment claim?', a: 'Your employer has the right to contest your claim. If they do, your case will be reviewed and you may need to provide additional information. If denied after a contest, you have 15 days to appeal.' },
@@ -55,10 +55,10 @@ export default function Page() {
 
       <h2 className="prose-h2">Weekly Benefit Amounts in Kentucky</h2>
       <p className="prose-p">
-        Kentucky weekly benefit amounts range from <strong>$39–$552</strong> per week, with a maximum of <strong>$552 per week</strong>. Benefits are calculated based on your earnings during the base period — typically the first four of the last five completed calendar quarters.
+        Kentucky weekly benefit amounts range from <strong>$39–$720</strong> per week, with a maximum of <strong>$720 per week</strong>. Benefits are calculated based on your earnings during the base period — typically the first four of the last five completed calendar quarters.
       </p>
       <p className="prose-p prose-end">
-        You can receive benefits for up to <strong>26 weeks</strong> in Kentucky. During periods of high statewide unemployment, extended benefits may be available.
+        You can receive benefits for up to <strong>24 weeks</strong> in Kentucky. During periods of high statewide unemployment, extended benefits may be available.
       </p>
 
       <h2 className="prose-h2">How to Apply for Unemployment in Kentucky</h2>

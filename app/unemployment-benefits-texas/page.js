@@ -3,7 +3,7 @@ import CertReminderSignup from '../../components/CertReminderSignup'
 
 export const metadata = {
   title: 'Unemployment Benefits in Texas — 2026 Guide',
-  description: 'Complete guide to unemployment benefits in Texas. Eligibility requirements, weekly benefit amounts up to $563/week, how to apply, and how to appeal a denial.',
+  description: 'Complete guide to unemployment benefits in Texas. Eligibility requirements, weekly benefit amounts up to $605/week, how to apply, and how to appeal a denial.',
   alternates: {
     canonical: 'https://www.benefitspath.org/unemployment-benefits-texas',
     languages: { 'en-US': 'https://www.benefitspath.org/unemployment-benefits-texas', 'es-US': 'https://www.benefitspath.org/es/desempleo/texas', 'x-default': 'https://www.benefitspath.org/unemployment-benefits-texas' },
@@ -11,9 +11,9 @@ export const metadata = {
 }
 
 export default function Page() {
-  const stats = [['$563', 'Max Weekly Benefit'], ['26 wks', 'Max Duration'], ['14 days', 'Appeal Deadline']]
+  const stats = [['$605', 'Max Weekly Benefit'], ['26 wks', 'Max Duration'], ['14 days', 'Appeal Deadline']]
   const faqs = [
-    { q: 'How much will I receive in unemployment benefits in Texas?', a: 'In Texas, the maximum weekly benefit is $563 per week. Your actual amount depends on your earnings during the base period. Most claimants receive between $69–$563 per week.' },
+    { q: 'How much will I receive in unemployment benefits in Texas?', a: 'In Texas, the maximum weekly benefit is $605 per week. Your actual amount depends on your earnings during the base period. Most claimants receive between $69–$605 per week.' },
     { q: 'How long can I collect unemployment in Texas?', a: 'Texas offers up to 26 weeks of unemployment benefits during normal economic conditions. Extended benefits may be available during periods of high statewide unemployment.' },
     { q: 'What is the appeal deadline in Texas?', a: 'You have 14 calendar days from the date of your denial notice to file an appeal in Texas. Missing this deadline typically means losing your right to appeal that specific determination.' },
     { q: 'Can I work part-time and still collect benefits in Texas?', a: 'Yes, in most cases. Texas allows you to earn some income while collecting benefits. Your benefits will be reduced proportionally based on your part-time earnings. Report all earnings when you certify each week.' },
@@ -55,7 +55,7 @@ export default function Page() {
 
       <h2 className="prose-h2">Weekly Benefit Amounts in Texas</h2>
       <p className="prose-p">
-        Texas weekly benefit amounts range from <strong>$69–$563</strong> per week, with a maximum of <strong>$563 per week</strong>. Benefits are calculated based on your earnings during the base period — typically the first four of the last five completed calendar quarters.
+        Texas weekly benefit amounts range from <strong>$69–$605</strong> per week, with a maximum of <strong>$605 per week</strong>. Benefits are calculated based on your earnings during the base period — typically the first four of the last five completed calendar quarters.
       </p>
       <p className="prose-p prose-end">
         You can receive benefits for up to <strong>26 weeks</strong> in Texas. During periods of high statewide unemployment, extended benefits may be available.

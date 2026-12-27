@@ -11,13 +11,13 @@ export const metadata = {
 }
 
 export default function Page() {
-  const stats = [['$390', 'Max Weekly Benefit'], ['26 wks', 'Max Duration'], ['18 days', 'Appeal Deadline']]
+  const stats = [['$390', 'Max Weekly Benefit'], ['26 wks', 'Max Duration'], ['15 days', 'Appeal Deadline']]
   const faqs = [
     { q: 'How much will I receive in unemployment benefits in Indiana?', a: 'In Indiana, the maximum weekly benefit is $390 per week. Your actual amount depends on your earnings during the base period. Most claimants receive between $37–$390 per week.' },
     { q: 'How long can I collect unemployment in Indiana?', a: 'Indiana offers up to 26 weeks of unemployment benefits during normal economic conditions. Extended benefits may be available during periods of high statewide unemployment.' },
-    { q: 'What is the appeal deadline in Indiana?', a: 'You have 18 calendar days from the date of your denial notice to file an appeal in Indiana. Missing this deadline typically means losing your right to appeal that specific determination.' },
+    { q: 'What is the appeal deadline in Indiana?', a: 'You have 15 calendar days from the date of your denial notice to file an appeal in Indiana. Missing this deadline typically means losing your right to appeal that specific determination.' },
     { q: 'Can I work part-time and still collect benefits in Indiana?', a: 'Yes, in most cases. Indiana allows you to earn some income while collecting benefits. Your benefits will be reduced proportionally based on your part-time earnings. Report all earnings when you certify each week.' },
-    { q: 'What if my employer contests my Indiana unemployment claim?', a: 'Your employer has the right to contest your claim. If they do, your case will be reviewed and you may need to provide additional information. If denied after a contest, you have 18 days to appeal.' },
+    { q: 'What if my employer contests my Indiana unemployment claim?', a: 'Your employer has the right to contest your claim. If they do, your case will be reviewed and you may need to provide additional information. If denied after a contest, you have 15 days to appeal.' },
   ]
 
   return (
@@ -74,10 +74,10 @@ export default function Page() {
 
       <h2 className="prose-h2">How to Appeal a Denial in Indiana</h2>
       <div className="sg-deadline">
-        <strong>Indiana Appeal Deadline: 18 calendar days from your denial notice</strong>
+        <strong>Indiana Appeal Deadline: 15 calendar days from your denial notice</strong>
       </div>
       <p className="prose-p prose-end">
-        Indiana gives 18 calendar days from the date of the determination notice to file an appeal.
+        Indiana gives 15 calendar days from the date of the determination notice to file an appeal.
       </p>
 
       <CTABlock title="Generate Your Indiana Appeal Letter" description="Our free tool creates a professional appeal letter tailored to your situation and Indiana unemployment law." href="/" btnText="Create My Appeal Letter" variant="green" />

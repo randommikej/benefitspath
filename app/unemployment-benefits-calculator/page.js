@@ -1,4 +1,9 @@
 import { SeoLayout, CTABlock, FAQSection } from '../../components/SeoTemplate'
+import { STATE_DATA } from '../../lib/data'
+
+const TABLE = Object.values(STATE_DATA)
+  .sort((a, b) => b.weeklyMax - a.weeklyMax)
+  .map((d) => [d.name, `$${d.weeklyMax.toLocaleString('en-US')}${d.weeklyMaxDep ? ` (up to $${d.weeklyMaxDep.toLocaleString('en-US')} with dependents)` : ''}`, `${d.avgWeeks} weeks`, `/unemployment-benefits-${d.slug}`])
 
 export const metadata = {
   title: 'Unemployment Benefits Calculator — Estimate Your Weekly Pay',
@@ -41,7 +46,7 @@ export default function Page() {
       </div>
 
       <h2 className="prose-h2">Weekly Benefit Maximums by State</h2>
-      <p style={{ fontSize: 15, color: '#5a524a', marginBottom: 16 }}>Weekly benefit maximums vary widely across states. Here are some examples:</p>
+      <p style={{ fontSize: 15, color: '#5a524a', marginBottom: 16 }}>Weekly benefit maximums vary widely across states. These are the July 2026 figures published by the US Department of Labor. Your own amount depends on what you earned.</p>
       <div style={{ overflowX: 'auto', marginBottom: 32 }}>
         <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: 15 }}>
           <thead>
@@ -52,20 +57,7 @@ export default function Page() {
             </tr>
           </thead>
           <tbody>
-            {[
-              ['Washington', '$1,079', '26 weeks', '/unemployment-benefits-washington'],
-              ['Massachusetts', '$1,033', '30 weeks', '/unemployment-benefits-massachusetts'],
-              ['Minnesota', '$857', '26 weeks', '/unemployment-benefits-minnesota'],
-              ['New Jersey', '$830', '26 weeks', '/unemployment-benefits-new-jersey'],
-              ['Oregon', '$783', '26 weeks', '/unemployment-benefits-oregon'],
-              ['Colorado', '$781', '26 weeks', '/unemployment-benefits-colorado'],
-              ['Connecticut', '$760', '26 weeks', '/unemployment-benefits-connecticut'],
-              ['Illinois', '$742', '26 weeks', '/unemployment-benefits-illinois'],
-              ['Texas', '$563', '26 weeks', '/unemployment-benefits-texas'],
-              ['California', '$450', '26 weeks', '/unemployment-benefits-california'],
-              ['Florida', '$275', '12 weeks', '/unemployment-benefits-florida'],
-              ['Mississippi', '$235', '13 weeks', '/unemployment-benefits-mississippi'],
-            ].map(([state, wba, dur, href]) => (
+            {TABLE.map(([state, wba, dur, href]) => (
               <tr key={state} style={{ borderBottom: '1px solid #e5e0d8' }}>
                 <td style={{ padding: '10px 14px', fontWeight: 500 }}>{state}</td>
                 <td style={{ padding: '10px 14px', color: '#2d6a4f', fontWeight: 600 }}>{wba}</td>

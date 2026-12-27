@@ -11,13 +11,13 @@ export const metadata = {
 }
 
 export default function Page() {
-  const stats = [['$370', 'Max Weekly Benefit'], ['26 wks', 'Max Duration'], ['21 days', 'Appeal Deadline']]
+  const stats = [['$370', 'Max Weekly Benefit'], ['26 wks', 'Max Duration'], ['14 days', 'Appeal Deadline']]
   const faqs = [
     { q: 'How much will I receive in unemployment benefits in Wisconsin?', a: 'In Wisconsin, the maximum weekly benefit is $370 per week. Your actual amount depends on your earnings during the base period. Most claimants receive between $54–$370 per week.' },
     { q: 'How long can I collect unemployment in Wisconsin?', a: 'Wisconsin offers up to 26 weeks of unemployment benefits during normal economic conditions. Extended benefits may be available during periods of high statewide unemployment.' },
-    { q: 'What is the appeal deadline in Wisconsin?', a: 'You have 21 calendar days from the date of your denial notice to file an appeal in Wisconsin. Missing this deadline typically means losing your right to appeal that specific determination.' },
+    { q: 'What is the appeal deadline in Wisconsin?', a: 'You have 14 calendar days from the date of your denial notice to file an appeal in Wisconsin. Missing this deadline typically means losing your right to appeal that specific determination.' },
     { q: 'Can I work part-time and still collect benefits in Wisconsin?', a: 'Yes, in most cases. Wisconsin allows you to earn some income while collecting benefits. Your benefits will be reduced proportionally based on your part-time earnings. Report all earnings when you certify each week.' },
-    { q: 'What if my employer contests my Wisconsin unemployment claim?', a: 'Your employer has the right to contest your claim. If they do, your case will be reviewed and you may need to provide additional information. If denied after a contest, you have 21 days to appeal.' },
+    { q: 'What if my employer contests my Wisconsin unemployment claim?', a: 'Your employer has the right to contest your claim. If they do, your case will be reviewed and you may need to provide additional information. If denied after a contest, you have 14 days to appeal.' },
   ]
 
   return (
@@ -74,10 +74,10 @@ export default function Page() {
 
       <h2 className="prose-h2">How to Appeal a Denial in Wisconsin</h2>
       <div className="sg-deadline">
-        <strong>Wisconsin Appeal Deadline: 21 calendar days from your denial notice</strong>
+        <strong>Wisconsin Appeal Deadline: 14 calendar days from your denial notice</strong>
       </div>
       <p className="prose-p prose-end">
-        Wisconsin gives 21 calendar days from the date of determination to file an appeal with the Labor and Industry Review Commission.
+        Wisconsin gives 14 calendar days from the date of determination to file an appeal with the Labor and Industry Review Commission.
       </p>
 
       <CTABlock title="Generate Your Wisconsin Appeal Letter" description="Our free tool creates a professional appeal letter tailored to your situation and Wisconsin unemployment law." href="/" btnText="Create My Appeal Letter" variant="green" />

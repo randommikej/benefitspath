@@ -3,7 +3,7 @@ import CertReminderSignup from '../../components/CertReminderSignup'
 
 export const metadata = {
   title: 'Unemployment Benefits in Rhode Island — 2026 Guide',
-  description: 'Complete guide to unemployment benefits in Rhode Island. Eligibility requirements, weekly benefit amounts up to $617/week, how to apply, and how to appeal a denial.',
+  description: 'Complete guide to unemployment benefits in Rhode Island. Eligibility requirements, weekly benefit amounts up to $777/week, how to apply, and how to appeal a denial.',
   alternates: {
     canonical: 'https://www.benefitspath.org/unemployment-benefits-rhode-island',
     languages: { 'en-US': 'https://www.benefitspath.org/unemployment-benefits-rhode-island', 'es-US': 'https://www.benefitspath.org/es/desempleo/rhode-island', 'x-default': 'https://www.benefitspath.org/unemployment-benefits-rhode-island' },
@@ -11,9 +11,9 @@ export const metadata = {
 }
 
 export default function Page() {
-  const stats = [['$617', 'Max Weekly Benefit'], ['26 wks', 'Max Duration'], ['15 days', 'Appeal Deadline']]
+  const stats = [['$777', 'Max Weekly Benefit'], ['26 wks', 'Max Duration'], ['15 days', 'Appeal Deadline']]
   const faqs = [
-    { q: 'How much will I receive in unemployment benefits in Rhode Island?', a: 'In Rhode Island, the maximum weekly benefit is $617 per week. Your actual amount depends on your earnings during the base period. Most claimants receive between $66–$617 per week.' },
+    { q: 'How much will I receive in unemployment benefits in Rhode Island?', a: 'In Rhode Island, the maximum weekly benefit is $777 per week. Your actual amount depends on your earnings during the base period. Most claimants receive between $66–$777 per week.' },
     { q: 'How long can I collect unemployment in Rhode Island?', a: 'Rhode Island offers up to 26 weeks of unemployment benefits during normal economic conditions. Extended benefits may be available during periods of high statewide unemployment.' },
     { q: 'What is the appeal deadline in Rhode Island?', a: 'You have 15 calendar days from the date of your denial notice to file an appeal in Rhode Island. Missing this deadline typically means losing your right to appeal that specific determination.' },
     { q: 'Can I work part-time and still collect benefits in Rhode Island?', a: 'Yes, in most cases. Rhode Island allows you to earn some income while collecting benefits. Your benefits will be reduced proportionally based on your part-time earnings. Report all earnings when you certify each week.' },
@@ -55,7 +55,7 @@ export default function Page() {
 
       <h2 className="prose-h2">Weekly Benefit Amounts in Rhode Island</h2>
       <p className="prose-p">
-        Rhode Island weekly benefit amounts range from <strong>$66–$617</strong> per week, with a maximum of <strong>$617 per week</strong>. Benefits are calculated based on your earnings during the base period — typically the first four of the last five completed calendar quarters.
+        Rhode Island weekly benefit amounts range from <strong>$66–$777</strong> per week, with a maximum of <strong>$777 per week</strong>. Benefits are calculated based on your earnings during the base period — typically the first four of the last five completed calendar quarters.
       </p>
       <p className="prose-p prose-end">
         You can receive benefits for up to <strong>26 weeks</strong> in Rhode Island. During periods of high statewide unemployment, extended benefits may be available.

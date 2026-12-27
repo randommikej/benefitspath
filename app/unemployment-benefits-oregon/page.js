@@ -3,7 +3,7 @@ import CertReminderSignup from '../../components/CertReminderSignup'
 
 export const metadata = {
   title: 'Unemployment Benefits in Oregon — 2026 Guide',
-  description: 'Complete guide to unemployment benefits in Oregon. Eligibility requirements, weekly benefit amounts up to $783/week, how to apply, and how to appeal a denial.',
+  description: 'Complete guide to unemployment benefits in Oregon. Eligibility requirements, weekly benefit amounts up to $902/week, how to apply, and how to appeal a denial.',
   alternates: {
     canonical: 'https://www.benefitspath.org/unemployment-benefits-oregon',
     languages: { 'en-US': 'https://www.benefitspath.org/unemployment-benefits-oregon', 'es-US': 'https://www.benefitspath.org/es/desempleo/oregon', 'x-default': 'https://www.benefitspath.org/unemployment-benefits-oregon' },
@@ -11,9 +11,9 @@ export const metadata = {
 }
 
 export default function Page() {
-  const stats = [['$783', 'Max Weekly Benefit'], ['26 wks', 'Max Duration'], ['20 days', 'Appeal Deadline']]
+  const stats = [['$902', 'Max Weekly Benefit'], ['26 wks', 'Max Duration'], ['20 days', 'Appeal Deadline']]
   const faqs = [
-    { q: 'How much will I receive in unemployment benefits in Oregon?', a: 'In Oregon, the maximum weekly benefit is $783 per week. Your actual amount depends on your earnings during the base period. Most claimants receive between $151–$783 per week.' },
+    { q: 'How much will I receive in unemployment benefits in Oregon?', a: 'In Oregon, the maximum weekly benefit is $902 per week. Your actual amount depends on your earnings during the base period. Most claimants receive between $151–$902 per week.' },
     { q: 'How long can I collect unemployment in Oregon?', a: 'Oregon offers up to 26 weeks of unemployment benefits during normal economic conditions. Extended benefits may be available during periods of high statewide unemployment.' },
     { q: 'What is the appeal deadline in Oregon?', a: 'You have 20 calendar days from the date of your denial notice to file an appeal in Oregon. Missing this deadline typically means losing your right to appeal that specific determination.' },
     { q: 'Can I work part-time and still collect benefits in Oregon?', a: 'Yes, in most cases. Oregon allows you to earn some income while collecting benefits. Your benefits will be reduced proportionally based on your part-time earnings. Report all earnings when you certify each week.' },
@@ -55,7 +55,7 @@ export default function Page() {
 
       <h2 className="prose-h2">Weekly Benefit Amounts in Oregon</h2>
       <p className="prose-p">
-        Oregon weekly benefit amounts range from <strong>$151–$783</strong> per week, with a maximum of <strong>$783 per week</strong>. Benefits are calculated based on your earnings during the base period — typically the first four of the last five completed calendar quarters.
+        Oregon weekly benefit amounts range from <strong>$151–$902</strong> per week, with a maximum of <strong>$902 per week</strong>. Benefits are calculated based on your earnings during the base period — typically the first four of the last five completed calendar quarters.
       </p>
       <p className="prose-p prose-end">
         You can receive benefits for up to <strong>26 weeks</strong> in Oregon. During periods of high statewide unemployment, extended benefits may be available.

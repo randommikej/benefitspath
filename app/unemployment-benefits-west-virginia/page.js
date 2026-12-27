@@ -3,7 +3,7 @@ import CertReminderSignup from '../../components/CertReminderSignup'
 
 export const metadata = {
   title: 'Unemployment Benefits in West Virginia — 2026 Guide',
-  description: 'Complete guide to unemployment benefits in West Virginia. Eligibility requirements, weekly benefit amounts up to $424/week, how to apply, and how to appeal a denial.',
+  description: 'Complete guide to unemployment benefits in West Virginia. Eligibility requirements, weekly benefit amounts up to $662/week, how to apply, and how to appeal a denial.',
   alternates: {
     canonical: 'https://www.benefitspath.org/unemployment-benefits-west-virginia',
     languages: { 'en-US': 'https://www.benefitspath.org/unemployment-benefits-west-virginia', 'es-US': 'https://www.benefitspath.org/es/desempleo/west-virginia', 'x-default': 'https://www.benefitspath.org/unemployment-benefits-west-virginia' },
@@ -11,13 +11,13 @@ export const metadata = {
 }
 
 export default function Page() {
-  const stats = [['$424', 'Max Weekly Benefit'], ['26 wks', 'Max Duration'], ['14 days', 'Appeal Deadline']]
+  const stats = [['$662', 'Max Weekly Benefit'], ['26 wks', 'Max Duration'], ['8 days', 'Appeal Deadline']]
   const faqs = [
-    { q: 'How much will I receive in unemployment benefits in West Virginia?', a: 'In West Virginia, the maximum weekly benefit is $424 per week. Your actual amount depends on your earnings during the base period. Most claimants receive between $24–$424 per week.' },
+    { q: 'How much will I receive in unemployment benefits in West Virginia?', a: 'In West Virginia, the maximum weekly benefit is $662 per week. Your actual amount depends on your earnings during the base period. Most claimants receive between $24–$662 per week.' },
     { q: 'How long can I collect unemployment in West Virginia?', a: 'West Virginia offers up to 26 weeks of unemployment benefits during normal economic conditions. Extended benefits may be available during periods of high statewide unemployment.' },
-    { q: 'What is the appeal deadline in West Virginia?', a: 'You have 14 calendar days from the date of your denial notice to file an appeal in West Virginia. Missing this deadline typically means losing your right to appeal that specific determination.' },
+    { q: 'What is the appeal deadline in West Virginia?', a: 'You have 8 calendar days from the date of your denial notice to file an appeal in West Virginia. Missing this deadline typically means losing your right to appeal that specific determination.' },
     { q: 'Can I work part-time and still collect benefits in West Virginia?', a: 'Yes, in most cases. West Virginia allows you to earn some income while collecting benefits. Your benefits will be reduced proportionally based on your part-time earnings. Report all earnings when you certify each week.' },
-    { q: 'What if my employer contests my West Virginia unemployment claim?', a: 'Your employer has the right to contest your claim. If they do, your case will be reviewed and you may need to provide additional information. If denied after a contest, you have 14 days to appeal.' },
+    { q: 'What if my employer contests my West Virginia unemployment claim?', a: 'Your employer has the right to contest your claim. If they do, your case will be reviewed and you may need to provide additional information. If denied after a contest, you have 8 days to appeal.' },
   ]
 
   return (
@@ -55,7 +55,7 @@ export default function Page() {
 
       <h2 className="prose-h2">Weekly Benefit Amounts in West Virginia</h2>
       <p className="prose-p">
-        West Virginia weekly benefit amounts range from <strong>$24–$424</strong> per week, with a maximum of <strong>$424 per week</strong>. Benefits are calculated based on your earnings during the base period — typically the first four of the last five completed calendar quarters.
+        West Virginia weekly benefit amounts range from <strong>$24–$662</strong> per week, with a maximum of <strong>$662 per week</strong>. Benefits are calculated based on your earnings during the base period — typically the first four of the last five completed calendar quarters.
       </p>
       <p className="prose-p prose-end">
         You can receive benefits for up to <strong>26 weeks</strong> in West Virginia. During periods of high statewide unemployment, extended benefits may be available.
@@ -74,10 +74,10 @@ export default function Page() {
 
       <h2 className="prose-h2">How to Appeal a Denial in West Virginia</h2>
       <div className="sg-deadline">
-        <strong>West Virginia Appeal Deadline: 14 calendar days from your denial notice</strong>
+        <strong>West Virginia Appeal Deadline: 8 calendar days from your denial notice</strong>
       </div>
       <p className="prose-p prose-end">
-        West Virginia allows 14 calendar days from the mailing date to file an appeal.
+        West Virginia allows 8 calendar days from the mailing date to file an appeal.
       </p>
 
       <CTABlock title="Generate Your West Virginia Appeal Letter" description="Our free tool creates a professional appeal letter tailored to your situation and West Virginia unemployment law." href="/" btnText="Create My Appeal Letter" variant="green" />

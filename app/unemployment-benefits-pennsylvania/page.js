@@ -3,7 +3,7 @@ import CertReminderSignup from '../../components/CertReminderSignup'
 
 export const metadata = {
   title: 'Unemployment Benefits in Pennsylvania — 2026 Guide',
-  description: 'Complete guide to unemployment benefits in Pennsylvania. Eligibility requirements, weekly benefit amounts up to $572/week, how to apply, and how to appeal a denial.',
+  description: 'Complete guide to unemployment benefits in Pennsylvania. Eligibility requirements, weekly benefit amounts up to $605/week, how to apply, and how to appeal a denial.',
   alternates: {
     canonical: 'https://www.benefitspath.org/unemployment-benefits-pennsylvania',
     languages: { 'en-US': 'https://www.benefitspath.org/unemployment-benefits-pennsylvania', 'es-US': 'https://www.benefitspath.org/es/desempleo/pennsylvania', 'x-default': 'https://www.benefitspath.org/unemployment-benefits-pennsylvania' },
@@ -11,9 +11,9 @@ export const metadata = {
 }
 
 export default function Page() {
-  const stats = [['$572', 'Max Weekly Benefit'], ['26 wks', 'Max Duration'], ['21 days', 'Appeal Deadline']]
+  const stats = [['$605', 'Max Weekly Benefit'], ['26 wks', 'Max Duration'], ['21 days', 'Appeal Deadline']]
   const faqs = [
-    { q: 'How much will I receive in unemployment benefits in Pennsylvania?', a: 'In Pennsylvania, the maximum weekly benefit is $572 per week. Your actual amount depends on your earnings during the base period. Most claimants receive between $68–$572 per week.' },
+    { q: 'How much will I receive in unemployment benefits in Pennsylvania?', a: 'In Pennsylvania, the maximum weekly benefit is $605 per week. Your actual amount depends on your earnings during the base period. Most claimants receive between $68–$605 per week.' },
     { q: 'How long can I collect unemployment in Pennsylvania?', a: 'Pennsylvania offers up to 26 weeks of unemployment benefits during normal economic conditions. Extended benefits may be available during periods of high statewide unemployment.' },
     { q: 'What is the appeal deadline in Pennsylvania?', a: 'You have 21 calendar days from the date of your denial notice to file an appeal in Pennsylvania. Missing this deadline typically means losing your right to appeal that specific determination.' },
     { q: 'Can I work part-time and still collect benefits in Pennsylvania?', a: 'Yes, in most cases. Pennsylvania allows you to earn some income while collecting benefits. Your benefits will be reduced proportionally based on your part-time earnings. Report all earnings when you certify each week.' },
@@ -55,7 +55,7 @@ export default function Page() {
 
       <h2 className="prose-h2">Weekly Benefit Amounts in Pennsylvania</h2>
       <p className="prose-p">
-        Pennsylvania weekly benefit amounts range from <strong>$68–$572</strong> per week, with a maximum of <strong>$572 per week</strong>. Benefits are calculated based on your earnings during the base period — typically the first four of the last five completed calendar quarters.
+        Pennsylvania weekly benefit amounts range from <strong>$68–$605</strong> per week, with a maximum of <strong>$605 per week</strong>. Benefits are calculated based on your earnings during the base period — typically the first four of the last five completed calendar quarters.
       </p>
       <p className="prose-p prose-end">
         You can receive benefits for up to <strong>26 weeks</strong> in Pennsylvania. During periods of high statewide unemployment, extended benefits may be available.

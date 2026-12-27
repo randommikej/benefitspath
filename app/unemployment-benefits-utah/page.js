@@ -3,7 +3,7 @@ import CertReminderSignup from '../../components/CertReminderSignup'
 
 export const metadata = {
   title: 'Unemployment Benefits in Utah — 2026 Guide',
-  description: 'Complete guide to unemployment benefits in Utah. Eligibility requirements, weekly benefit amounts up to $649/week, how to apply, and how to appeal a denial.',
+  description: 'Complete guide to unemployment benefits in Utah. Eligibility requirements, weekly benefit amounts up to $806/week, how to apply, and how to appeal a denial.',
   alternates: {
     canonical: 'https://www.benefitspath.org/unemployment-benefits-utah',
     languages: { 'en-US': 'https://www.benefitspath.org/unemployment-benefits-utah', 'es-US': 'https://www.benefitspath.org/es/desempleo/utah', 'x-default': 'https://www.benefitspath.org/unemployment-benefits-utah' },
@@ -11,13 +11,13 @@ export const metadata = {
 }
 
 export default function Page() {
-  const stats = [['$649', 'Max Weekly Benefit'], ['26 wks', 'Max Duration'], ['30 days', 'Appeal Deadline']]
+  const stats = [['$806', 'Max Weekly Benefit'], ['26 wks', 'Max Duration'], ['15 days', 'Appeal Deadline']]
   const faqs = [
-    { q: 'How much will I receive in unemployment benefits in Utah?', a: 'In Utah, the maximum weekly benefit is $649 per week. Your actual amount depends on your earnings during the base period. Most claimants receive between $29–$649 per week.' },
+    { q: 'How much will I receive in unemployment benefits in Utah?', a: 'In Utah, the maximum weekly benefit is $806 per week. Your actual amount depends on your earnings during the base period. Most claimants receive between $29–$806 per week.' },
     { q: 'How long can I collect unemployment in Utah?', a: 'Utah offers up to 26 weeks of unemployment benefits during normal economic conditions. Extended benefits may be available during periods of high statewide unemployment.' },
-    { q: 'What is the appeal deadline in Utah?', a: 'You have 30 calendar days from the date of your denial notice to file an appeal in Utah. Missing this deadline typically means losing your right to appeal that specific determination.' },
+    { q: 'What is the appeal deadline in Utah?', a: 'You have 15 calendar days from the date of your denial notice to file an appeal in Utah. Missing this deadline typically means losing your right to appeal that specific determination.' },
     { q: 'Can I work part-time and still collect benefits in Utah?', a: 'Yes, in most cases. Utah allows you to earn some income while collecting benefits. Your benefits will be reduced proportionally based on your part-time earnings. Report all earnings when you certify each week.' },
-    { q: 'What if my employer contests my Utah unemployment claim?', a: 'Your employer has the right to contest your claim. If they do, your case will be reviewed and you may need to provide additional information. If denied after a contest, you have 30 days to appeal.' },
+    { q: 'What if my employer contests my Utah unemployment claim?', a: 'Your employer has the right to contest your claim. If they do, your case will be reviewed and you may need to provide additional information. If denied after a contest, you have 15 days to appeal.' },
   ]
 
   return (
@@ -48,14 +48,14 @@ export default function Page() {
         To qualify for unemployment benefits in Utah, you generally must meet these requirements:
       </p>
       <ul className="prose-ul">
-        {['You must have earned wages in at least two quarters with total wages of at least 1.5 times your highest quarter. Utah has a generous 30-day appeal window', 'You must be unemployed through no fault of your own (layoff, reduction in force, or similar)', 'You must be actively seeking full-time work and available to accept suitable employment', 'You must certify weekly that you are still unemployed and actively job searching'].map(r => (
+        {['You must have earned wages in at least two quarters with total wages of at least 1.5 times your highest quarter. Utah has a generous 15-day appeal window', 'You must be unemployed through no fault of your own (layoff, reduction in force, or similar)', 'You must be actively seeking full-time work and available to accept suitable employment', 'You must certify weekly that you are still unemployed and actively job searching'].map(r => (
           <li key={r} className="prose-li">{r}</li>
         ))}
       </ul>
 
       <h2 className="prose-h2">Weekly Benefit Amounts in Utah</h2>
       <p className="prose-p">
-        Utah weekly benefit amounts range from <strong>$29–$649</strong> per week, with a maximum of <strong>$649 per week</strong>. Benefits are calculated based on your earnings during the base period — typically the first four of the last five completed calendar quarters.
+        Utah weekly benefit amounts range from <strong>$29–$806</strong> per week, with a maximum of <strong>$806 per week</strong>. Benefits are calculated based on your earnings during the base period — typically the first four of the last five completed calendar quarters.
       </p>
       <p className="prose-p prose-end">
         You can receive benefits for up to <strong>26 weeks</strong> in Utah. During periods of high statewide unemployment, extended benefits may be available.
@@ -74,10 +74,10 @@ export default function Page() {
 
       <h2 className="prose-h2">How to Appeal a Denial in Utah</h2>
       <div className="sg-deadline">
-        <strong>Utah Appeal Deadline: 30 calendar days from your denial notice</strong>
+        <strong>Utah Appeal Deadline: 15 calendar days from your denial notice</strong>
       </div>
       <p className="prose-p prose-end">
-        Utah gives 30 calendar days from the date of determination to file an appeal.
+        Utah gives 15 calendar days from the date of determination to file an appeal.
       </p>
 
       <CTABlock title="Generate Your Utah Appeal Letter" description="Our free tool creates a professional appeal letter tailored to your situation and Utah unemployment law." href="/" btnText="Create My Appeal Letter" variant="green" />

@@ -3,7 +3,7 @@ import CertReminderSignup from '../../components/CertReminderSignup'
 
 export const metadata = {
   title: 'Unemployment Benefits in Idaho — 2026 Guide',
-  description: 'Complete guide to unemployment benefits in Idaho. Eligibility requirements, weekly benefit amounts up to $448/week, how to apply, and how to appeal a denial.',
+  description: 'Complete guide to unemployment benefits in Idaho. Eligibility requirements, weekly benefit amounts up to $624/week, how to apply, and how to appeal a denial.',
   alternates: {
     canonical: 'https://www.benefitspath.org/unemployment-benefits-idaho',
     languages: { 'en-US': 'https://www.benefitspath.org/unemployment-benefits-idaho', 'es-US': 'https://www.benefitspath.org/es/desempleo/idaho', 'x-default': 'https://www.benefitspath.org/unemployment-benefits-idaho' },
@@ -11,9 +11,9 @@ export const metadata = {
 }
 
 export default function Page() {
-  const stats = [['$448', 'Max Weekly Benefit'], ['20 wks', 'Max Duration'], ['14 days', 'Appeal Deadline']]
+  const stats = [['$624', 'Max Weekly Benefit'], ['20 wks', 'Max Duration'], ['14 days', 'Appeal Deadline']]
   const faqs = [
-    { q: 'How much will I receive in unemployment benefits in Idaho?', a: 'In Idaho, the maximum weekly benefit is $448 per week. Your actual amount depends on your earnings during the base period. Most claimants receive between $72–$448 per week.' },
+    { q: 'How much will I receive in unemployment benefits in Idaho?', a: 'In Idaho, the maximum weekly benefit is $624 per week. Your actual amount depends on your earnings during the base period. Most claimants receive between $72–$624 per week.' },
     { q: 'How long can I collect unemployment in Idaho?', a: 'Idaho offers up to 20 weeks of unemployment benefits during normal economic conditions. Extended benefits may be available during periods of high statewide unemployment.' },
     { q: 'What is the appeal deadline in Idaho?', a: 'You have 14 calendar days from the date of your denial notice to file an appeal in Idaho. Missing this deadline typically means losing your right to appeal that specific determination.' },
     { q: 'Can I work part-time and still collect benefits in Idaho?', a: 'Yes, in most cases. Idaho allows you to earn some income while collecting benefits. Your benefits will be reduced proportionally based on your part-time earnings. Report all earnings when you certify each week.' },
@@ -55,7 +55,7 @@ export default function Page() {
 
       <h2 className="prose-h2">Weekly Benefit Amounts in Idaho</h2>
       <p className="prose-p">
-        Idaho weekly benefit amounts range from <strong>$72–$448</strong> per week, with a maximum of <strong>$448 per week</strong>. Benefits are calculated based on your earnings during the base period — typically the first four of the last five completed calendar quarters.
+        Idaho weekly benefit amounts range from <strong>$72–$624</strong> per week, with a maximum of <strong>$624 per week</strong>. Benefits are calculated based on your earnings during the base period — typically the first four of the last five completed calendar quarters.
       </p>
       <p className="prose-p prose-end">
         You can receive benefits for up to <strong>20 weeks</strong> in Idaho. During periods of high statewide unemployment, extended benefits may be available.

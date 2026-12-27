@@ -3,7 +3,7 @@ import CertReminderSignup from '../../components/CertReminderSignup'
 
 export const metadata = {
   title: 'Unemployment Benefits in Washington — 2026 Guide',
-  description: 'Complete guide to unemployment benefits in Washington. Eligibility requirements, weekly benefit amounts up to $1079/week, how to apply, and how to appeal a denial.',
+  description: 'Complete guide to unemployment benefits in Washington. Eligibility requirements, weekly benefit amounts up to $1,208/week, how to apply, and how to appeal a denial.',
   alternates: {
     canonical: 'https://www.benefitspath.org/unemployment-benefits-washington',
     languages: { 'en-US': 'https://www.benefitspath.org/unemployment-benefits-washington', 'es-US': 'https://www.benefitspath.org/es/desempleo/washington', 'x-default': 'https://www.benefitspath.org/unemployment-benefits-washington' },
@@ -11,9 +11,9 @@ export const metadata = {
 }
 
 export default function Page() {
-  const stats = [['$1079', 'Max Weekly Benefit'], ['26 wks', 'Max Duration'], ['30 days', 'Appeal Deadline']]
+  const stats = [['$1,208', 'Max Weekly Benefit'], ['26 wks', 'Max Duration'], ['30 days', 'Appeal Deadline']]
   const faqs = [
-    { q: 'How much will I receive in unemployment benefits in Washington?', a: 'In Washington, the maximum weekly benefit is $1079 per week. Your actual amount depends on your earnings during the base period. Most claimants receive between $295–$1,079 per week.' },
+    { q: 'How much will I receive in unemployment benefits in Washington?', a: 'In Washington, the maximum weekly benefit is $1,208 per week. Your actual amount depends on your earnings during the base period. Most claimants receive between $295–$1,208 per week.' },
     { q: 'How long can I collect unemployment in Washington?', a: 'Washington offers up to 26 weeks of unemployment benefits during normal economic conditions. Extended benefits may be available during periods of high statewide unemployment.' },
     { q: 'What is the appeal deadline in Washington?', a: 'You have 30 calendar days from the date of your denial notice to file an appeal in Washington. Missing this deadline typically means losing your right to appeal that specific determination.' },
     { q: 'Can I work part-time and still collect benefits in Washington?', a: 'Yes, in most cases. Washington allows you to earn some income while collecting benefits. Your benefits will be reduced proportionally based on your part-time earnings. Report all earnings when you certify each week.' },
@@ -55,7 +55,7 @@ export default function Page() {
 
       <h2 className="prose-h2">Weekly Benefit Amounts in Washington</h2>
       <p className="prose-p">
-        Washington weekly benefit amounts range from <strong>$295–$1,079</strong> per week, with a maximum of <strong>$1079 per week</strong>. Benefits are calculated based on your earnings during the base period — typically the first four of the last five completed calendar quarters.
+        Washington weekly benefit amounts range from <strong>$295–$1,208</strong> per week, with a maximum of <strong>$1,208 per week</strong>. Benefits are calculated based on your earnings during the base period — typically the first four of the last five completed calendar quarters.
       </p>
       <p className="prose-p prose-end">
         You can receive benefits for up to <strong>26 weeks</strong> in Washington. During periods of high statewide unemployment, extended benefits may be available.

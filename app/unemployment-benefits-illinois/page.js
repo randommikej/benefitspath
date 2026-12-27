@@ -3,7 +3,7 @@ import CertReminderSignup from '../../components/CertReminderSignup'
 
 export const metadata = {
   title: 'Unemployment Benefits in Illinois — 2026 Guide',
-  description: 'Complete guide to unemployment benefits in Illinois. Eligibility requirements, weekly benefit amounts up to $742/week, how to apply, and how to appeal a denial.',
+  description: 'Complete guide to unemployment benefits in Illinois. Eligibility requirements, weekly benefit amounts up to $628/week, how to apply, and how to appeal a denial.',
   alternates: {
     canonical: 'https://www.benefitspath.org/unemployment-benefits-illinois',
     languages: { 'en-US': 'https://www.benefitspath.org/unemployment-benefits-illinois', 'es-US': 'https://www.benefitspath.org/es/desempleo/illinois', 'x-default': 'https://www.benefitspath.org/unemployment-benefits-illinois' },
@@ -11,9 +11,9 @@ export const metadata = {
 }
 
 export default function Page() {
-  const stats = [['$742', 'Max Weekly Benefit'], ['26 wks', 'Max Duration'], ['30 days', 'Appeal Deadline']]
+  const stats = [['$628', 'Max Weekly Benefit'], ['26 wks', 'Max Duration'], ['30 days', 'Appeal Deadline']]
   const faqs = [
-    { q: 'How much will I receive in unemployment benefits in Illinois?', a: 'In Illinois, the maximum weekly benefit is $742 per week. Your actual amount depends on your earnings during the base period. Most claimants receive between $51–$742 per week.' },
+    { q: 'How much will I receive in unemployment benefits in Illinois?', a: 'In Illinois, the maximum weekly benefit is $628 per week. Your actual amount depends on your earnings during the base period. Most claimants receive between $51–$628 per week.' },
     { q: 'How long can I collect unemployment in Illinois?', a: 'Illinois offers up to 26 weeks of unemployment benefits during normal economic conditions. Extended benefits may be available during periods of high statewide unemployment.' },
     { q: 'What is the appeal deadline in Illinois?', a: 'You have 30 calendar days from the date of your denial notice to file an appeal in Illinois. Missing this deadline typically means losing your right to appeal that specific determination.' },
     { q: 'Can I work part-time and still collect benefits in Illinois?', a: 'Yes, in most cases. Illinois allows you to earn some income while collecting benefits. Your benefits will be reduced proportionally based on your part-time earnings. Report all earnings when you certify each week.' },
@@ -55,7 +55,7 @@ export default function Page() {
 
       <h2 className="prose-h2">Weekly Benefit Amounts in Illinois</h2>
       <p className="prose-p">
-        Illinois weekly benefit amounts range from <strong>$51–$742</strong> per week, with a maximum of <strong>$742 per week</strong>. Benefits are calculated based on your earnings during the base period — typically the first four of the last five completed calendar quarters.
+        Illinois weekly benefit amounts range from <strong>$51–$628</strong> per week, with a maximum of <strong>$628 per week</strong>. Benefits are calculated based on your earnings during the base period — typically the first four of the last five completed calendar quarters.
       </p>
       <p className="prose-p prose-end">
         You can receive benefits for up to <strong>26 weeks</strong> in Illinois. During periods of high statewide unemployment, extended benefits may be available.
