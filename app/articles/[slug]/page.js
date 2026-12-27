@@ -3,6 +3,9 @@ import { getArticleBySlug, getAllArticles } from '../data/articles'
 import { notFound } from 'next/navigation'
 import CertReminderSignup from '../../../components/CertReminderSignup'
 import { SiteHeader, SiteFooter } from '../../../components/SiteChrome'
+import DeadlineFinder from '../../../components/DeadlineFinder'
+import { NeedPicker, QuizStarter, NextBar } from '../../../components/PathBlocks'
+import { readNext, stateInText, topicOf } from '../../../lib/nextSteps'
 
 export async function generateStaticParams() {
   return getAllArticles().map((article) => ({ slug: article.slug }))
@@ -209,6 +212,16 @@ export default function ArticlePage({ params }) {
   const body = isLead ? paras.slice(at + 1).join('\n\n') : article.content
   const toc = [...body.matchAll(/^## (.+)$/gm)].map((m) => plainText(m[1].trim()))
 
+  // The next step sits inside the guide, before its third section, where readers can still see it.
+  const topic = topicOf(article)
+  const code = stateInText(article.title)
+  const src = article.slug.slice(0, 60)
+  const starter = es ? null : topic === 'appeal' ? <DeadlineFinder key="starter" defaultState={code} source={src} /> : topic === 'collecting' ? <NeedPicker key="starter" state={code} source={src} /> : <QuizStarter key="starter" state={code} source={src} />
+  const content = renderMarkdown(body)
+  const heads = content.map((el, i) => (el.type === 'h2' ? i : -1)).filter((i) => i >= 0)
+  const cut = heads[2] ?? heads[1] ?? content.length
+  const next = readNext(article, getAllArticles())
+
   return (
     <>
 
@@ -232,8 +245,10 @@ export default function ArticlePage({ params }) {
           <div className="rs-wrap rs-art">
             <article>
               {isLead && <div className="rs-short"><h2>{ask || (es ? 'La respuesta corta' : 'The short answer')}</h2><p>{renderInline(first, 'short')}</p></div>}
-              {renderMarkdown(body)}
-              <CertReminderSignup lang={es ? 'es' : 'en'} source={`article-${article.slug}`.slice(0, 80)} />
+              {content.slice(0, cut)}
+              {starter}
+              {content.slice(cut)}
+              <div id="remind"><CertReminderSignup lang={es ? 'es' : 'en'} defaultState={code} source={`article-${article.slug}`.slice(0, 80)} /></div>
             </article>
             <aside>
               {es ? (
@@ -241,7 +256,7 @@ export default function ArticlePage({ params }) {
               ) : (
                 <>
                   <div className="rs-box"><h2>Not sure you qualify?</h2><p>Five questions, about two minutes. It&apos;s free and you don&apos;t need an account.</p><a className="rs-go" href="/#check">Check if I qualify</a></div>
-                  <div className="rs-box"><h2>Were you denied?</h2><p>Answer a few questions and we&apos;ll write the first draft of your appeal letter.</p><a className="rs-go" href="/#appeal">Write my appeal letter</a></div>
+                  <div className="rs-box"><h2>Were you denied?</h2><p>See your last day to appeal, then get a first draft of your letter.</p><Link className="rs-go" href="/appeal-deadline-calculator">Find my deadline</Link></div>
                 </>
               )}
               {toc.length > 2 && (
@@ -252,7 +267,14 @@ export default function ArticlePage({ params }) {
               )}
             </aside>
           </div>
+          <section className="rs-next" aria-labelledby="read-next"><div className="rs-wrap">
+            <h2 className="rs-h2" id="read-next">{es ? 'Siga leyendo' : 'Read this next'}</h2>
+            <div className="rs-list">
+              {next.map((a) => <Link key={a.slug} className="rs-item" href={`/articles/${a.slug}`}><h3>{a.title}</h3><p>{a.description}</p><small>{a.readTime}</small></Link>)}
+            </div>
+          </div></section>
         </main>
+        {!es && <NextBar topic={topic} state={code} source={src} />}
         <SiteFooter lang={es ? 'es' : 'en'} />
       </div>
     </>

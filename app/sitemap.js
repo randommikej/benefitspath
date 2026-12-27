@@ -17,6 +17,7 @@ const topicPages = [
   'reasons-unemployment-claims-get-denied',
   'unemployment-appeal-letter-example',
   'how-long-unemployment-benefits-take',
+  'appeal-deadline-calculator',
   'how-to-apply-for-unemployment',
   'unemployment-benefits-calculator',
 ]

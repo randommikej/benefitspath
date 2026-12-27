@@ -1,12 +1,19 @@
 import Link from 'next/link'
 import { SiteHeader, SiteFooter } from './SiteChrome'
+import { StartLink } from './PathBlocks'
+import { stateInText } from '../lib/nextSteps'
 
 export function CTABlock({ title, description, href, btnText, variant = 'green' }) {
+  // These buttons used to drop people on the homepage. Send them to the tool the button names.
+  const letter = href === '/' && /letter/i.test(btnText)
+  const target = href === '/' ? (letter ? '/#appeal' : '/#check') : href
   return (
     <aside className={`cta-block${variant === 'green' ? '' : ' cta-blue'}`}>
       <h3 className="cta-title">{title}</h3>
       <p className="cta-text">{description}</p>
-      <Link href={href} className="cta-btn">{btnText}</Link>
+      {href === '/'
+        ? <StartLink href={target} state={stateInText(title)} step={letter ? 'page_to_letter' : 'page_to_quiz'} className="cta-btn">{btnText}</StartLink>
+        : <Link href={href} className="cta-btn">{btnText}</Link>}
     </aside>
   )
 }

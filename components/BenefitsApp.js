@@ -5,6 +5,7 @@ import { STATE_DATA, STATES, computeEligibility, generateAppealLetter } from '..
 import LegalHelpDirectory from './LegalHelpDirectory'
 import CertReminderSignup from './CertReminderSignup'
 import { SiteHeader, SiteFooter } from './SiteChrome'
+import { clearQuiz, loadQuiz, saveQuiz, takeStart, track } from '../lib/start'
 
 const SHEETS_WEBHOOK_URL = process.env.NEXT_PUBLIC_SHEETS_WEBHOOK_URL || ''
 
@@ -48,6 +49,11 @@ const HASH_SCREENS = { '#check': 'state', '#appeal': 'appeal_intro', '#lawyer': 
 
 const RESULT_TITLE = { High: 'You likely qualify in', Moderate: 'You may qualify in', Lower: 'It may be harder to qualify in', Uncertain: 'It may be hard to qualify in' }
 
+const QUIZ = ['state', 'situation', 'employment', 'applied', 'email_capture']
+
+// How far along you are, by question. The step count already says it in words.
+const Progress = ({ step }) => <div className="rs-prog" aria-hidden="true">{QUIZ.map((q, i) => <i key={q} className={i < step ? 'on' : ''} />)}</div>
+
 // ─── ADSENSE SLOT ─────────────────────────────────────────────────────────────
 const ADSENSE_ID = 'ca-pub-7064375540718559'
 
@@ -90,14 +96,38 @@ export default function BenefitsApp({ latest = [] }) {
     ? computeEligibility(answers) : null
 
 
-  const go = (s) => { setPrevScreen(screen); setScreen(s); window.scrollTo(0, 0) }
+  const [saved, setSaved] = useState(null)
+
+  const go = (s) => {
+    setPrevScreen(screen); setScreen(s); window.scrollTo(0, 0)
+    const n = QUIZ.indexOf(s)
+    if (n >= 0) track('quiz_step', { step: n + 1 })
+    else if (['result', 'appeal_intro', 'appeal_letter', 'lawyer'].includes(s)) track('tool_view', { screen: s })
+  }
+  const resume = () => { setAnswers(a => ({ ...a, ...saved.answers })); track('path_click', { step: 'resume' }); go(saved.screen) }
+  const forget = () => { clearQuiz(); setSaved(null) }
+
+  // Remember the quiz choices on this device so a visitor can come back to them.
+  useEffect(() => { setSaved(loadQuiz()) }, [])
+  useEffect(() => {
+    if (answers.state && answers.endReason && (screen === 'result' || QUIZ.includes(screen))) saveQuiz(screen === 'email_capture' ? 'result' : screen, answers)
+    if (screen === 'home') setSaved(loadQuiz())
+  }, [screen, answers.state, answers.endReason, answers.employmentLength, answers.applicationStatus])
   const pickState = (e) => { const state = e.target.value; setAnswers(a => ({ ...a, state })) }
 
   useEffect(() => {
     const open = () => {
       const s = HASH_SCREENS[window.location.hash]
       if (!s) return
-      setPrevScreen('home'); setScreen(s); window.scrollTo(0, 0)
+      const start = takeStart()
+      if (start) {
+        setAnswers(a => ({ ...a, ...(start.state ? { state: start.state } : {}), ...(start.endReason ? { endReason: start.endReason } : {}) }))
+        if (start.denialDate) setAData(d => ({ ...d, denialDate: start.denialDate }))
+      }
+      // Skip whatever was already answered on the page they came from.
+      const to = s === 'state' && start?.state ? (start.endReason ? 'employment' : 'situation') : s === 'appeal_intro' && start?.state && start.denialDate ? 'appeal_form' : s
+      setPrevScreen('home'); setScreen(to); window.scrollTo(0, 0)
+      track(QUIZ.includes(to) ? 'quiz_step' : 'tool_view', QUIZ.includes(to) ? { step: QUIZ.indexOf(to) + 1, from: 'page' } : { screen: to, from: 'page' })
       window.history.replaceState(null, '', window.location.pathname)
     }
     open()
@@ -194,6 +224,12 @@ export default function BenefitsApp({ latest = [] }) {
                 <p className="rs-lede">See if you qualify for unemployment, file in the right place, and fight a denial. Free in every state.</p>
               </div>
               <div className="rs-panel">
+                {saved && (
+                  <div className="rs-resume">
+                    <p><b>Welcome back.</b> {saved.screen === 'result' ? `Your ${STATE_DATA[saved.answers.state]?.name} result is saved on this device.` : `You were on question ${QUIZ.indexOf(saved.screen) + 1} of 5.`}</p>
+                    <div><button type="button" onClick={resume}>{saved.screen === 'result' ? 'See my result' : 'Keep going'}</button><button type="button" onClick={forget}>Forget it</button></div>
+                  </div>
+                )}
                 <label htmlFor="home-state">Which state did you work in?</label>
                 <select id="home-state" className="rs-select" value={answers.state || ''} onChange={pickState}>
                   <option value="">Choose your state</option>
@@ -235,7 +271,9 @@ export default function BenefitsApp({ latest = [] }) {
             <h2 className="rs-h2">Start with the basics</h2>
             <div className="state-index" style={{ columns: '2 320px' }}>
               {[
+                ['/appeal-deadline-calculator', 'Find your appeal deadline'],
                 ['/how-to-apply-for-unemployment', 'How to apply for unemployment'],
+                ['/unemployment-benefits-calculator', 'How much unemployment pays in every state'],
                 ['/reasons-unemployment-claims-get-denied', 'Why unemployment claims get denied'],
                 ['/how-to-appeal-unemployment-denial', 'How to appeal an unemployment denial'],
                 ['/unemployment-appeal-letter-example', 'Unemployment appeal letter example'],
@@ -251,7 +289,7 @@ export default function BenefitsApp({ latest = [] }) {
       {screen === 'state' && (
         <div className="scr">
           <button className="bkbtn" onClick={() => go('home')}><ArrL /> Back</button>
-          <div className="qlbl">Step 1 of 5</div>
+          <div className="qlbl">Question 1 of 5<Progress step={1} /></div>
           <h2 className="qtitle">What state did you work in?</h2>
           <p className="qsub">We'll find the right benefits rules and links for your state.</p>
           <div className="swrap">
@@ -269,7 +307,7 @@ export default function BenefitsApp({ latest = [] }) {
             </div>
           )}
           <div className="bnav">
-            <button className="btn bp" disabled={!answers.state} onClick={() => go('situation')} style={{ opacity: answers.state ? 1 : .4 }}>Continue <Arr s={18} /></button>
+            <button className="btn bp" disabled={!answers.state} onClick={() => go(answers.endReason ? 'employment' : 'situation')} style={{ opacity: answers.state ? 1 : .4 }}>Continue <Arr s={18} /></button>
           </div>
         </div>
       )}
@@ -278,7 +316,7 @@ export default function BenefitsApp({ latest = [] }) {
       {screen === 'situation' && (
         <div className="scr">
           <button className="bkbtn" onClick={() => go('state')}><ArrL /> Back</button>
-          <div className="qlbl">Step 2 of 5</div>
+          <div className="qlbl">Question 2 of 5<Progress step={2} /></div>
           <h2 className="qtitle">How did your job end?</h2>
           <p className="qsub">This is the most important factor in your eligibility.</p>
           <div className="opts">
@@ -308,7 +346,7 @@ export default function BenefitsApp({ latest = [] }) {
       {screen === 'employment' && (
         <div className="scr">
           <button className="bkbtn" onClick={() => go('situation')}><ArrL /> Back</button>
-          <div className="qlbl">Step 3 of 5</div>
+          <div className="qlbl">Question 3 of 5<Progress step={3} /></div>
           <h2 className="qtitle">How long were you at this job?</h2>
           <p className="qsub">Most states require a minimum amount of work history.</p>
           <div className="opts">
@@ -328,7 +366,7 @@ export default function BenefitsApp({ latest = [] }) {
       {screen === 'applied' && (
         <div className="scr">
           <button className="bkbtn" onClick={() => go('employment')}><ArrL /> Back</button>
-          <div className="qlbl">Step 4 of 5</div>
+          <div className="qlbl">Question 4 of 5<Progress step={4} /></div>
           <h2 className="qtitle">Have you already applied?</h2>
           <p className="qsub">This helps us give you the right next steps.</p>
           <div className="opts">
@@ -348,7 +386,7 @@ export default function BenefitsApp({ latest = [] }) {
       {screen === 'email_capture' && (
         <div className="scr">
           <button className="bkbtn" onClick={() => go('applied')}><ArrL /> Back</button>
-          <div className="qlbl">Step 5 of 5</div>
+          <div className="qlbl">Question 5 of 5<Progress step={5} /></div>
           <div className="ehero">
             <div className="eemoji">📬</div>
             <h2 className="etitle">Where should we send your results?</h2>
@@ -411,19 +449,23 @@ export default function BenefitsApp({ latest = [] }) {
             <div className="sectit" style={{ fontSize: 18 }}>Your next steps</div>
             <div className="steps" style={{ marginTop: 14 }}>
               {(answers.applicationStatus === 'no' ? [
-                ['Apply online now', `Visit ${si.name}'s official portal — takes about 20 minutes.`],
-                ['Have your info ready', 'Employer name & address, employment dates, separation reason.'],
-                ['Certify weekly', 'Certify your job search each week to keep receiving benefits.'],
+                ['Get your papers ready', 'Employer name and address, employment dates, and why the job ended.', 'See the full list', () => go('forms')],
+                ['Apply online', `Use ${si.name}'s official site. File this week: most states only pay from the week you apply.`, 'Open the claims site', si.portal],
+                ['Certify every week', 'Miss a week and you may not be paid for it. We can email you on your day.', 'Set my reminder', '#remind'],
               ] : answers.applicationStatus === 'yes_denied' ? [
-                ['Generate your appeal letter', 'Use our tool below to create a professional appeal letter in minutes.'],
-                ['File before the deadline', `You have ${si.appealDays} days from denial to appeal. Don't wait.`],
-                ['Consider legal help', 'If you believe you were wrongly denied, an employment lawyer can help.'],
+                ['Find your last day to appeal', `${si.name} gives you ${si.appealDays} days from the date on your letter.`, 'Find my deadline', '/appeal-deadline-calculator'],
+                ['Write your appeal letter', 'Answer a few questions and get a first draft to edit, print or copy.', 'Write my letter', () => go('appeal_intro')],
+                ['Ask for legal help', 'Legal aid is free if you have a low income, and many employment lawyers offer a free first call.', `See help in ${si.name}`, () => go('lawyer')],
               ] : [
                 ['Check your claim status', 'Log in to your state portal to see updates or information requests.'],
                 ['Certify weekly', 'Keep certifying each week to continue receiving benefits.'],
                 ['Report any income', 'Report any part-time wages when you certify.'],
-              ]).map(([t, d], i) => (
-                <div className="step" key={i}><div className="snum">{i + 1}</div><div className="sbdy"><div className="stit">{t}</div><div className="sdsc">{d}</div></div></div>
+              ]).map(([t, d, label, to], i) => (
+                <div className="step" key={i}><div className="snum">{i + 1}</div><div className="sbdy"><div className="stit">{t}</div><div className="sdsc">{d}</div>
+                  {label && (typeof to === 'function'
+                    ? <button type="button" className="rs-act" onClick={to}>{label}</button>
+                    : <a className="rs-act" href={to} {...(to.startsWith('http') ? { target: '_blank', rel: 'noopener noreferrer' } : {})} onClick={() => track('path_click', { step: `result_${i + 1}` })}>{label}</a>)}
+                </div></div>
               ))}
             </div>
           </div>
@@ -439,7 +481,7 @@ export default function BenefitsApp({ latest = [] }) {
             <button className="btn bs" onClick={() => go('forms')}>View Required Documents</button>
             {(answers.endReason === 'fired' || answers.endReason === 'quit_good_cause') && <button className="btn bog" onClick={() => go('lawyer')}>Talk to a Lawyer</button>}
           </div>
-          {answers.applicationStatus !== 'yes_denied' && <CertReminderSignup defaultState={answers.state} source="result" />}
+          {answers.applicationStatus !== 'yes_denied' && <div id="remind"><CertReminderSignup defaultState={answers.state} source="result" /></div>}
         </div>
         </>
       )}
@@ -641,6 +683,7 @@ export default function BenefitsApp({ latest = [] }) {
           <div className="psec"><h3>What we do not do</h3><ul><li>We do not sell your personal information</li><li>We do not share your information with anyone unless you ask us to, as described below</li><li>We do not use your information for targeted advertising</li><li>We do not store your SSN digits beyond your session</li></ul></div>
           <div className="psec"><h3>When you ask to hear from an attorney</h3><p>If you fill out the &quot;Want us to connect you?&quot; form and check the consent box, we send your name, phone number and email (whichever you give us), your state and your description to employment attorneys in your state who work with BenefitsPath, so they can contact you. Those attorneys are independent and are not part of BenefitsPath. If you don&apos;t submit that form, we don&apos;t share your information with attorneys.</p></div>
           <div className="psec"><h3>Weekly reminders</h3><p>If you sign up for weekly certification reminders, we use your email, state and chosen day only to send those reminders. Every reminder has a link to stop them.</p></div>
+          <div className="psec"><h3>Saved quiz answers</h3><p>Your four quiz choices (state, how the job ended, how long you worked there and whether you applied) are saved in your own browser for 14 days so you can come back to your result. Your name, phone and email are not saved there. Choose &quot;Forget it&quot; on the homepage to clear them.</p></div>
           <div className="psec"><h3>Data storage</h3><p>Responses may be stored in a secure database accessible to the BenefitsPath team and used for running and improving the service.</p></div>
           <div className="psec"><h3>Contact</h3><p>Questions? Email <a href="mailto:support@benefitspath.org"><strong>support@benefitspath.org</strong></a></p></div>
           <div className="bnav"><button className="btn bs" onClick={() => go(prevScreen || 'home')}>← Back</button></div>
