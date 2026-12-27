@@ -49,7 +49,6 @@ export default function ForAttorneysPage() {
         <div style={{ background: '#fff', borderBottom: '1px solid #e5e0d8', padding: '20px 24px' }}>
           <div style={{ maxWidth: 800, margin: '0 auto', display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '32px 48px' }}>
             {[
-              ['10,000+', 'Monthly users'],
               ['50 states', 'Coverage'],
               ['High intent', 'Users need help now'],
               ['$250/mo', 'Flat rate'],
