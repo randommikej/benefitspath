@@ -41,7 +41,7 @@ export async function POST(request) {
     if (process.env.RESEND_API_KEY && process.env.ADMIN_EMAIL) {
       try {
         const resend = new Resend(process.env.RESEND_API_KEY)
-        await resend.emails.send({
+        const { error: sendErr } = await resend.emails.send({
           from: 'BenefitsPath <noreply@benefitspath.org>',
           to: process.env.ADMIN_EMAIL,
           subject: `New Attorney Application — ${name} (${statesArray.join(', ')})`,
@@ -49,6 +49,7 @@ export async function POST(request) {
 <p>Name: ${name}<br>Firm: ${firm || 'N/A'}<br>Email: ${email}<br>Phone: ${phone}<br>States: ${statesArray.join(', ')}<br>Specialty: ${specialty || 'N/A'}</p>
 <p style="font-size:12px;color:#999;">Activate in admin panel after payment collected.</p>`,
         })
+        if (sendErr) console.error('attorney application alert rejected', sendErr)
       } catch (emailErr) {
         console.error('Admin email error:', emailErr)
       }

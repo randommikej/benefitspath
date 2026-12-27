@@ -44,7 +44,8 @@ export async function POST(request) {
     try {
       const msg = welcomeEmail({ state, weekday, lang, token })
       const resend = new Resend(process.env.RESEND_API_KEY)
-      await resend.emails.send({ from: FROM, reply_to: REPLY_TO, to: email, subject: msg.subject, html: msg.html, headers: unsubscribeHeaders(token) })
+      const { error: sendErr } = await resend.emails.send({ from: FROM, reply_to: REPLY_TO, to: email, subject: msg.subject, html: msg.html, headers: unsubscribeHeaders(token) })
+      if (sendErr) console.error('welcome email rejected', sendErr) // Resend returns errors, it doesn't throw
     } catch (err) { console.error('welcome email', err) }
   }
 

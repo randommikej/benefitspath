@@ -59,7 +59,7 @@ export async function POST(request) {
         ['Eligibility (quiz)', eligibilityScore ? `${eligibilityScore}% — ${eligibilityLikelihood || ''}` : '—'],
       ]
       const resend = new Resend(process.env.RESEND_API_KEY)
-      await resend.emails.send({
+      const { error: sendErr } = await resend.emails.send({
         from: 'BenefitsPath <noreply@benefitspath.org>',
         to: process.env.ADMIN_EMAIL,
         subject: `New attorney request: ${String(name).slice(0, 60)} (${state || 'unknown state'})`,
@@ -71,6 +71,7 @@ export async function POST(request) {
           <p style="margin-top:16px;font-size:12px;color:#999;">Submitted ${new Date().toISOString()}</p>
         `,
       })
+      if (sendErr) console.error('attorney request alert rejected', sendErr)
     }
 
     return Response.json({ success: true })

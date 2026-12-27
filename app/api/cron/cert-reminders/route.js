@@ -47,5 +47,6 @@ export async function GET(request) {
     sent += msgs.length
   }
 
-  return Response.json({ ok: true, weekday, due: rows.length, sent, failed })
+  // A 500 makes the failed run visible in Vercel's cron log
+  return Response.json({ ok: failed === 0, weekday, due: rows.length, sent, failed }, { status: failed ? 500 : 200 })
 }

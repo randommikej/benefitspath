@@ -1,5 +1,6 @@
 import './globals.css'
 import Script from 'next/script'
+import { Analytics } from '@vercel/analytics/react'
 
 export const metadata = {
   title: { default: 'BenefitsPath — Free Unemployment Benefits Navigator', template: '%s | BenefitsPath' },
@@ -52,6 +53,7 @@ export default function RootLayout({ children }) {
       </head>
       <body>
         {children}
+        <Analytics />
         <Script
           src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7064375540718559"
           strategy="lazyOnload"
