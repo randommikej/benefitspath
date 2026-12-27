@@ -1,5 +1,6 @@
 import { supabaseAdmin, supabase } from '../../../lib/supabase'
 import { Resend } from 'resend'
+import { normalizeStates } from '../../../lib/paidListings'
 
 // POST /api/attorney-signup — public attorney listing application
 export async function POST(request) {
@@ -11,7 +12,10 @@ export async function POST(request) {
       return Response.json({ error: 'Name, email, phone, and states are required.' }, { status: 400 })
     }
 
-    const statesArray = states.split(/[s,]+/).map(s => s.trim().toUpperCase()).filter(Boolean)
+    const { codes: statesArray, unknown } = normalizeStates(states)
+    if (unknown.length) {
+      return Response.json({ error: `We couldn't match these states: ${unknown.join(', ')}. Use abbreviations like CA, TX.` }, { status: 400 })
+    }
 
     const client = supabaseAdmin || supabase
     const { data, error } = await client

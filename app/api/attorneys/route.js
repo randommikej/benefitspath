@@ -1,13 +1,18 @@
 import { supabase, supabaseAdmin } from '../../../lib/supabase'
+import { PUBLIC_LISTING_FIELDS } from '../../../lib/paidListings'
+
+export const dynamic = 'force-dynamic'
+export const fetchCache = 'force-no-store'
 
 // GET /api/attorneys — fetch active listings (optionally filtered by state)
 export async function GET(request) {
   const { searchParams } = new URL(request.url)
   const state = searchParams.get('state')
+  if (state && !/^[A-Z]{2}$/.test(state)) return Response.json({ error: 'state must be a two-letter code' }, { status: 400 })
 
   let query = supabase
     .from('attorneys')
-    .select('*')
+    .select(PUBLIC_LISTING_FIELDS)
     .eq('active', true)
     .order('featured', { ascending: false })
     .order('created_at', { ascending: false })

@@ -1,6 +1,7 @@
 import Stripe from 'stripe'
 import { supabaseAdmin } from '../../../../lib/supabase'
 import { getListingPriceId } from '../../../../lib/listingPrice'
+import { normalizeStates } from '../../../../lib/paidListings'
 
 // Looks up an active rep by their link code. Unknown or inactive codes are ignored
 // (the attorney can still sign up; the listing just isn't credited to anyone).
@@ -25,7 +26,10 @@ export async function POST(request) {
     return Response.json({ error: 'name, email, and phone are required' }, { status: 400 })
   }
 
-  const stateList = states?.length ? states : ['ALL']
+  const { codes: stateList, unknown } = normalizeStates(states)
+  if (unknown.length) {
+    return Response.json({ error: `We couldn't match these states: ${unknown.join(', ')}. Use abbreviations like CA, TX.` }, { status: 400 })
+  }
 
   try {
     const repRow = await findRep(rep)

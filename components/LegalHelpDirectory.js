@@ -1,7 +1,8 @@
 'use client'
-import { useMemo, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import { LEGAL_HELP, NATIONAL_HELP, LEGAL_HELP_CHECKED } from '../lib/legalHelp'
 import { buildContactMessage, buildSubject, mailtoHref, telHref } from '../lib/contactMessage'
+import PaidListingCard from './PaidListingCard'
 
 const STATE_OPTIONS = Object.entries(LEGAL_HELP)
   .map(([code, s]) => ({ code, name: s.stateName }))
@@ -51,11 +52,29 @@ export default function LegalHelpDirectory({ initialState = '', answers = {}, ap
   const [stateCode, setStateCode] = useState(initialState && LEGAL_HELP[initialState] ? initialState : '')
   const [details, setDetails] = useState({ name: '', phone: '', email: '', situation: '', ...initialDetails })
   const [copied, setCopied] = useState(false)
+  const [paid, setPaid] = useState([])
+
+  // Paying firms for the chosen state. Nothing is shown when there are none or the lookup fails.
+  useEffect(() => {
+    setPaid([])
+    if (!stateCode) return
+    let live = true
+    fetch(`/api/attorneys?state=${stateCode}`)
+      .then((r) => (r.ok ? r.json() : null))
+      .then((d) => { if (live && Array.isArray(d?.attorneys)) setPaid(d.attorneys) })
+      .catch(() => {})
+    return () => { live = false }
+  }, [stateCode])
 
   const s = stateCode ? LEGAL_HELP[stateCode] : null
   const subject = buildSubject(s?.stateName)
   const message = useMemo(
     () => buildContactMessage({ stateName: s?.stateName, details, answers, appeal, eligibility }),
+    [s, details, answers, appeal, eligibility]
+  )
+
+  const paidMessage = useMemo(
+    () => buildContactMessage({ stateName: s?.stateName, details, answers, appeal, eligibility, paid: true }),
     [s, details, answers, appeal, eligibility]
   )
 
@@ -129,6 +148,17 @@ export default function LegalHelpDirectory({ initialState = '', answers = {}, ap
             </section>
           )}
 
+          {paid.length > 0 && (
+            <section className="lh-section">
+              <div className="lh-h2">Attorneys advertising in {s.stateName}</div>
+              <p className="lh-muted">These firms pay BenefitsPath to appear here. We haven&apos;t reviewed their work, so compare them with the other options on this page.</p>
+              {paid.map((l) => (
+                <PaidListingCard key={l.id} listing={l} subject={subject} message={paidMessage}
+                  onContact={(method) => logContact(stateCode, `Paid listing: ${l.firm || l.name}`, method)} />
+              ))}
+            </section>
+          )}
+
           {s.attorneys.length > 0 && (
             <section className="lh-section">
               <div className="lh-h2">Employment attorneys in {s.stateName}</div>
@@ -159,8 +189,10 @@ export default function LegalHelpDirectory({ initialState = '', answers = {}, ap
       )}
 
       <p className="lh-disclaimer">
-        BenefitsPath is not a law firm and doesn&apos;t give legal advice. We don&apos;t receive payment from the organizations listed here
-        and haven&apos;t reviewed their work. Contact details were checked in {LEGAL_HELP_CHECKED} and can change. Appeal deadlines are short
+        BenefitsPath is not a law firm and doesn&apos;t give legal advice. {paid.length > 0
+          ? <>Firms marked &ldquo;Paid listing&rdquo; pay us a flat fee to appear. No one else listed here pays us, and we haven&apos;t reviewed anyone&apos;s work.</>
+          : <>We don&apos;t receive payment from the organizations listed here and haven&apos;t reviewed their work.</>}{' '}
+        Contact details were checked in {LEGAL_HELP_CHECKED} and can change. Appeal deadlines are short
         (often 10–30 days), so contact more than one place if you don&apos;t hear back quickly.
       </p>
     </div>
