@@ -17,7 +17,8 @@ export async function GET(request) {
     .order('featured', { ascending: false })
     .order('created_at', { ascending: false })
 
-  if (state) query = query.or(`states.cs.{${state}},states.cs.{ALL}`)
+  // Visitors only ever see firms with a real Stripe subscription, never placeholder rows.
+  if (state) query = query.not('stripe_subscription_id', 'is', null).or(`states.cs.{${state}},states.cs.{ALL}`)
 
   const { data, error } = await query
   if (error) return Response.json({ error: error.message }, { status: 500 })

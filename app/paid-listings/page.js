@@ -24,6 +24,7 @@ export default async function PaidListingsPage() {
     .from('attorneys')
     .select(PUBLIC_LISTING_FIELDS)
     .eq('active', true)
+    .not('stripe_subscription_id', 'is', null) // really paying, never placeholder rows
     .order('created_at', { ascending: true })
   if (error) console.error('paid listings query failed', error)
   if (error || !data?.length) notFound()
