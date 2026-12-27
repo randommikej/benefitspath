@@ -201,3 +201,12 @@ a:focus-visible, button:focus-visible, select:focus-visible, input:focus-visible
   .sg-stat-lbl { font-size: 14px; } .lh-actions { flex-direction: column; } .lh-btn { width: 100%; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+
+/* The Continue button stays in reach on question screens only; elsewhere it would cover content. */
+.bnav { position: static; } .opts + .bnav { position: sticky; bottom: 0; }
+.rs-result h1 { line-height: 1.04; letter-spacing: -.025em; }
+.rcirc { display: none; } .rmeter { margin-bottom: 14px; } .rlik { font-size: 30px; font-weight: 800; line-height: 1.15; color: var(--text) !important; } .rlsub, .rmsg { font-size: 17px; color: var(--text); }
+.scr label[style] { font-size: 16px !important; color: var(--text) !important; } .scr input[type=checkbox] { width: 22px; height: 22px; flex-shrink: 0; margin-top: 1px !important; accent-color: var(--green); }
+.plink div[style] { font-size: 17px !important; color: var(--text) !important; }
+.scr div[style*="font-size:14px"], .scr div[style*="font-size:13px"], .scr div[style*="font-size:15px"] { font-size: 17px !important; color: var(--text) !important; }
+.lh-ta, .ta { min-height: 130px; }
