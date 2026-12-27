@@ -1755,7 +1755,7 @@ California looks at hours in a similar way. The EDD's Benefit Determination Guid
 
 ### Should I stay and file for partial benefits instead?
 
-Maybe. If your hours were cut but you still have the job, many states let you collect partial unemployment benefits while you keep working. That can be a safer option than quitting, because you avoid a quit decision entirely. Our guide to [partial unemployment benefits when your hours are cut](/articles/partial-unemployment-benefits-hours-cut-2026) explains how it generally works.
+Maybe. If your hours were cut but you still have the job, many states let you collect partial unemployment benefits while you keep working. That can be a safer option than quitting, because you avoid a quit decision entirely. Our guide to [partial unemployment benefits when your hours are cut](/articles/partial-unemployment-benefits-hours-cut-2026-guide) explains how it generally works.
 
 ## Does it matter how long I wait to quit?
 
@@ -2508,157 +2508,6 @@ The hearing is usually a fresh look at the facts. Explaining honestly why you mi
 - New York State Department of Labor. Post-Filing Guide for Unemployment Insurance Claimants: https://dol.ny.gov/after-youve-applied-unemployment-frequently-asked-questions
 - The Florida Senate. Florida Statutes, section 443.151, Procedure concerning claims: https://m.flsenate.gov/Statutes/443.151
 - U.S. Department of Labor, Employment and Training Administration. ET Handbook 301, Glossary: https://oui.doleta.gov/dmstree/handbooks/301/seven.htm
-`,
-  },
-  {
-    slug: 'can-you-collect-unemployment-while-going-to-school-or-job-training-2026',
-    title: "Can You Collect Unemployment While Going to School or Job Training?",
-    description: "Going back to school after a layoff? Learn when you can keep unemployment benefits during classes, how state-approved training works, and what to report.",
-    author: 'BenefitsPath Editorial Team',
-    publishedAt: '2026-12-11',
-    updatedAt: '2026-12-11',
-    category: 'Unemployment Eligibility',
-    tags: ['unemployment while in school', 'approved training unemployment', 'California Training Benefits', 'NY Section 599', 'job training after layoff', 'WIOA dislocated worker'],
-    readTime: '9 min read',
-    content: `
-**Yes, in many cases you can collect unemployment while you go to school or job training, but it depends on whether your state approves the training.** Federal law says states cannot deny benefits just because you are in training that the state agency has approved. If your classes are not approved, you can usually still get benefits only if you stay available for work, keep looking for a job, and would accept a suitable offer.
-
-*Rules change and every state runs its own program. Always confirm the details for your claim with your state unemployment agency before you enroll or drop work hours.*
-
-## Is it legal to collect unemployment while you're in school?
-
-Yes. Unemployment is run by each state, but states must follow some federal rules. One of those rules protects people in approved training.
-
-According to federal law (26 U.S.C. section 3304(a)(8), via Cornell's Legal Information Institute, 2026), benefits "shall not be denied to an individual for any week because he is in training with the approval of the State agency." The same section says a state can't use its usual rules about being available for work, looking for work, or refusing work to deny you during approved training.
-
-So the key question is not "Am I in school?" It's "**Has my state approved this school or training?**"
-
-## What's the difference between approved and non-approved training?
-
-This is the most important thing to understand before you sign up for classes.
-
-### If your training is approved
-
-When your state approves your program, you are usually excused from some of the normal weekly rules. For example:
-
-- **California:** Approved California Training Benefits (CTB) participants "are exempt from the usual UI claim requirements to be available for work, to seek work, and to accept suitable work" while they attend, according to the California Employment Development Department's CTB fact sheet (EDD, 2024).
-- **Texas:** Texas law says a person "may not be denied benefits because the individual is in training with the approval of the commission" (Texas Labor Code section 207.022). The Texas Workforce Commission's benefits handbook (TWC, 2024) says that if you are in Commission-approved training, "TWC may exempt you from work search and other requirements."
-- **New York:** Under the state's Section 599 program, people in approved full-time training "may be waived from the work search requirement," according to the New York State Department of Labor (2026).
-
-Even when you are approved, you still have to keep filing your weekly or biweekly certifications. California's EDD (2026) is clear on this: approved students still need to keep certifying for benefits.
-
-### If your training is not approved
-
-You may still get benefits, but you have to meet all the usual rules. The California EDD (2026) says that if you are not approved for CTB, you "may still be able to receive unemployment benefits" as long as you meet all eligibility requirements, "like being available for work, seeking work, and accepting suitable work."
-
-In practice, that means your class schedule can't get in the way of taking a job. If a full-time day class means you would turn down a full-time day job, your state may decide you are not available for work for those weeks.
-
-## Does it matter if I was already taking classes before I lost my job?
-
-It can help, but it doesn't settle the question. Many people were taking night or weekend classes while working full time. If you were working and studying at the same time, that history can show you are still able to work around your schedule.
-
-The key point is the same: you need to report your classes honestly and be ready to show you can still accept work. If your state asks about school on your weekly certification, answer truthfully. Leaving it out can cause bigger problems later, including an overpayment.
-
-## Can I quit my job to go back to school and still get unemployment?
-
-Usually not. In most states, quitting to go to school is treated as a personal choice, not a work-related "good cause" for leaving.
-
-California's benefit guide for claims staff puts it this way: "A claimant's desire to attend school is commendable but not compelling." It adds that leaving your most recent job to enroll in school is generally "not a compelling reason to constitute good cause," with limited exceptions (California EDD Benefit Determination Guide, Voluntary Quit section VQ 40).
-
-If you were laid off first and then decide to go to school, that is a very different situation. The layoff is what makes you eligible; the training question comes after.
-
-## How do I get my training approved?
-
-Each state has its own process, but the steps tend to look like this:
-
-1. **Make sure you have an active claim.** Approval is tied to your unemployment claim. In California, the EDD says it can only look at your CTB eligibility if you have an active, valid claim (EDD, 2026).
-2. **Ask before you enroll, or as early as you can.** Several states reward early contact. California says people who ask about school or training before receiving their 16th week of regular benefits may also qualify for extra weeks on a training extension (EDD, 2024). New York says to apply for training approval within the first 13 weeks of your claim to get the most benefits (NYSDOL, 2026).
-3. **Tell the agency when you start.** California asks you to report your start date on your weekly certification during the week you begin school or training (EDD, 2026). The agency may then send you more forms to fill out.
-4. **Have your school confirm enrollment and progress.** California's EDD must verify your enrollment and attendance with the training provider before it decides (EDD, 2024). New York requires passing grades and proof of your grades and schedule (NYSDOL, 2026).
-5. **Talk to your local American Job Center.** Many approved programs run through the federal Workforce Innovation and Opportunity Act (WIOA). In Texas, the TWC handbook tells claimants to contact Workforce Solutions staff to find out if their training meets the criteria (TWC, 2024).
-
-## What kind of training usually gets approved?
-
-States look for training that leads to real jobs. Using California's rules as an example, self-arranged training may qualify if it (EDD, 2024):
-
-- Leads to jobs or skills that are in demand in the local labor market
-- Is full-time, typically at least 20 hours a week or 12 semester or quarter units
-- Is offered by a school accredited by the U.S. Department of Education or the California Bureau for Private Postsecondary Education
-- Can be finished in a reasonable time, generally no more than two years
-
-California also lists programs that are approved once enrollment is verified, including WIOA programs, Trade Adjustment Assistance training, programs on the state's Eligible Training Provider List, and state or federally approved apprenticeships (EDD, 2024).
-
-New York's Section 599 program has similar standards. The training must be full-time (at least 12 credit hours per semester or 12 classroom hours per week), finished within 24 months of approval, and focused on a specific career (NYSDOL, 2026).
-
-## Can I get extra weeks of benefits while I'm in training?
-
-Some states offer this, but it is limited.
-
-- **California:** A training extension can provide up to a maximum of 52 total weeks of benefit payments, reduced by all other benefits you were paid on the claim. Only one training extension is allowed per claim, and extension payments are not made during a summer break lasting more than three weeks (EDD, 2024).
-- **New York:** If you are still in approved training when your regular benefits run out, you may get up to 26 more weeks under Section 599. The program is capped at no more than $20 million of benefits per year, funding is not guaranteed, there can be a waiting list, and "no retroactive payments will be made" (NYSDOL, 2026).
-
-If you live in another state, ask your agency whether it has a training extension and when you must apply.
-
-## Will unemployment pay for my tuition?
-
-No. Unemployment benefits replace part of your lost wages; they don't cover school costs. The California EDD (2024) says it does not pay for tuition, fees, books, supplies, or transportation.
-
-There are other places to look for help with costs:
-
-- **WIOA Dislocated Worker program:** The U.S. Department of Labor (2026) says this program helps people who lost jobs through layoffs and other changes get back to work, with services offered through local American Job Centers. Some services have eligibility rules, so check with your local center. You can find one through the CareerOneStop website or by calling 1-877-US-2JOBS (DOL, 2026).
-- **Federal student aid:** If you plan to apply for college aid, ask the school's financial aid office whether your job loss can be taken into account, since your income may have dropped since the year the aid form uses.
-- **Employer or union programs:** Some employers and trade groups pay for training, and California lists employer- and union-sponsored training among the types it may approve (EDD, 2024).
-
-To see roughly how much you might get each week while you study, try the [BenefitsPath unemployment benefits calculator](/unemployment-benefits-calculator).
-
-## What if my benefits are denied because of school?
-
-A denial isn't always the end. If your state decides you were "not available for work" because of classes, or turns down your training request, read the notice carefully. It will list the reason and a deadline to appeal, which is often short.
-
-When you appeal, it helps to have:
-
-- Your class schedule, showing the hours you are free to work
-- Proof of the jobs you applied for each week
-- Any letter from your school or job center about your program
-- A short, clear statement of when you can work
-
-Our guide on [how to appeal an unemployment denial](/how-to-appeal-unemployment-denial) walks through each step. If your claim was denied and you would like professional help, you can also [find an employment attorney through BenefitsPath](/legal-help).
-
-## Frequently asked questions
-
-### Do I have to tell unemployment that I'm in school?
-
-Yes. Most states ask about school or training on the weekly certification. California asks you to report your start date during the week you begin (EDD, 2026). Keeping the agency informed also matters after you start. New York says withdrawing from your program, not showing progress, or changing the terms of your approval may make you ineligible for the 599 program, which puts you back under the work search rules (NYSDOL 599 Fast Facts, 2026).
-
-### Can I take online classes while on unemployment?
-
-Often yes, as long as you stay available for work or your program is approved. Online classes with flexible hours are usually easier to fit around a job. The same rules apply: report them and be ready to take suitable work if you are not in approved training.
-
-### Do I still need to look for work if I'm in approved training?
-
-Maybe not. Approved training can excuse you from the work search rules in states such as California, Texas, and New York. But you still need to keep certifying, and the excuse usually applies only while you're actually attending.
-
-### Does an apprenticeship count as approved training?
-
-In many states, yes. California lists state or federally approved apprenticeship training among the programs that can qualify for CTB once enrollment is verified (EDD, 2024). Check with your state agency.
-
-### What if I'm a student who worked part-time and got laid off?
-
-You may still qualify if you earned enough wages and lost the job through no fault of your own. Your state will then look at whether you are able and available for work around your class schedule.
-
-*This article is general information, not legal advice. Unemployment rules differ by state and can change, so confirm your situation with your state unemployment agency.*
-
-## Sources
-
-- Cornell Law School, Legal Information Institute. 26 U.S. Code section 3304, Approval of State laws: https://www.law.cornell.edu/uscode/text/26/3304
-- California Employment Development Department. Fact Sheet: California Training Benefits (DE 8714U, Rev. 16, 12-24): https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de8714u.pdf
-- California Employment Development Department. California Training Benefits: https://edd.ca.gov/en/unemployment/california_training_benefits/
-- California Employment Development Department. Benefit Determination Guide, Voluntary Quit VQ 40: https://edd.ca.gov/en/UIBDG/Voluntary_Quit_VQ_40
-- Texas Labor Code section 207.022: https://texas.public.law/statutes/tex._labor_code_section_207.022
-- Texas Workforce Commission. Unemployment Benefits Handbook (09/24): https://www.twc.texas.gov/sites/default/files/ui/docs/unemployment-benefits-handbook-twc.pdf
-- New York State Department of Labor. 599 Program Details: https://dol.ny.gov/599-program
-- New York State Department of Labor. Unemployment Insurance 599 Program Fast Facts (P599.1): https://dol.ny.gov/unemployment/unemployment-insurance-599-program-fast-facts-p5991
-- U.S. Department of Labor, Employment and Training Administration. WIOA Adult and Dislocated Worker Program: https://www.dol.gov/agencies/eta/workforce-investment/adult
 `,
   },
   {
@@ -5499,11 +5348,11 @@ Benefit amounts, deadlines and rules can change. Confirm details with the Tennes
   },
   {
     slug: 'unemployment-appeal-hearing-questions-what-the-judge-will-ask-2026',
-    title: 'Unemployment Appeal Hearing Questions: What the Judge Will Ask (and What to Bring)',
+    title: "Unemployment Appeal Hearing: What Happens and What the Judge Will Ask (2027 Guide)",
     description: 'The questions a hearing officer usually asks in a layoff, firing or quit case, who has to prove what, questions you can ask the employer, and a checklist of what to bring.',
     author: 'BenefitsPath Editorial Team',
     publishedAt: '2026-11-22',
-    updatedAt: '2026-11-22',
+    updatedAt: '2026-12-26',
     category: 'Unemployment Appeals',
     tags: ['unemployment appeal hearing questions', 'appeal hearing prep', 'what to bring to unemployment hearing', 'burden of proof', 'misconduct hearing', 'voluntary quit hearing', 'cross-examination'],
     readTime: '8 min read',
@@ -5512,7 +5361,18 @@ Benefit amounts, deadlines and rules can change. Confirm details with the Tennes
 
 **The judge (often called a hearing officer, referee or administrative law judge) will ask how and why your job ended, the dates you worked, and whether you were able, available and looking for work while you filed claims.** The exact questions depend on why you were denied. If you were fired, most questions go to the employer first. If you quit, you go first and you have to explain why.
 
-You do not need to write a speech. The judge leads the hearing and asks the questions. Your job is to know your own timeline cold and have your papers in front of you. If you want the bigger picture of how a hearing runs, start with our guide to [what to expect at an unemployment appeal hearing](/articles/unemployment-appeal-hearing-what-to-expect-how-to-prepare-2026).
+You do not need to write a speech. The judge leads the hearing and asks the questions. Your job is to know your own timeline cold and have your papers in front of you. If you want the bigger picture of how a hearing runs, start with our guide to [what to expect at an unemployment appeal hearing](/articles/unemployment-appeal-hearing-questions-what-the-judge-will-ask-2026).
+
+## What Happens at the Hearing, Step by Step?
+
+Most hearings are held by phone and recorded. Utah's workforce agency says most hearings about how a job ended last 30 to 60 minutes. Idaho's Department of Labor describes the usual order:
+
+1. The hearing officer confirms who is on the line and explains the process.
+2. The officer names the issues and exhibits and swears everyone in.
+3. Each side testifies and calls witnesses. The officer asks questions first, then the other side can.
+4. Each side can respond and make a final statement.
+
+If your call drops, call back right away using the instructions on your notice. Idaho says the hearing does not end because you lost your connection.
 
 ## Who Has to Prove What?
 
@@ -5609,6 +5469,15 @@ Most hearings are by phone, so "bring" means "have in front of you, and send cop
 
 Before you send anything, black out your Social Security number, bank account numbers and driver's license number. Washington asks parties to remove these from exhibits.
 
+## Deadlines for Documents and Witnesses
+
+Check your notice for your own state's rules, because they are strict. As examples:
+
+- **Documents:** Utah wants anything not already listed as an exhibit sent to the Appeals Unit and every other party at least three calendar days before the hearing.
+- **Witnesses:** You are responsible for making sure yours are available and that the agency has their phone numbers. One credible witness is usually enough for the same facts.
+- **Subpoenas:** If a witness won't cooperate or someone won't hand over a record, you can ask for an official order. Utah says to ask at least three days before. Alaska wants the witness's name, address and why they are necessary.
+- **Secondhand information:** Utah warns that hearsay is not convincing when the other side disputes it. Bring the person who saw it happen.
+
 ## Day-of Checklist
 
 - Charge your phone and find a quiet room with good signal.
@@ -5637,6 +5506,9 @@ It varies by state, but a written decision usually arrives within a few weeks. I
 
 ## Sources
 
+- Utah Department of Workforce Services, Guide to the Unemployment Insurance Appeals Process: https://jobs.utah.gov/appeals/appealspamphlet.html
+- Idaho Department of Labor, Appeals Hearing: https://www.labor.idaho.gov/unemployment-benefits/appeals-hearing/
+- Alaska Department of Labor and Workforce Development, Preparing for the Hearing: https://dol.alaska.gov/appeals/aprepar.htm
 - Washington Office of Administrative Hearings, How to Prepare for Your Unemployment Hearing: https://oah.wa.gov/sites/default/files/2025-07/ESD%20How%20to%20Prepare%20for%20a%20Hearing.pdf
 - Vermont Department of Labor, Burden of Proof Information: https://labor.vermont.gov/doc/sites/labor/files/doc_library/Burden-of-Proof-Information.pdf
 - Iowa Department of Inspections, Appeals and Licensing, unemployment hearing guide: https://das.iowa.gov/media/4789/download
@@ -8047,104 +7919,6 @@ Rules, deadlines and procedures vary by state and can change. Always confirm det
 `,
   },
   {
-    slug: 'unemployment-appeal-hearing-what-to-expect-how-to-prepare-2026',
-    title: 'Unemployment Appeal Hearing: What to Expect and How to Prepare',
-    description: 'Got a date for your unemployment appeal hearing? Here is how it runs, what to send ahead, how witnesses and subpoenas work, and how to prepare calmly.',
-    author: 'BenefitsPath Editorial Team',
-    publishedAt: '2026-11-07',
-    updatedAt: '2026-11-07',
-    category: 'Unemployment Appeals',
-    tags: ['unemployment appeal hearing', 'appeal hearing prep', 'unemployment denial', 'hearing witnesses', 'subpoena', 'administrative law judge'],
-    readTime: '7 min read',
-    content: `
-## What Happens at an Unemployment Appeal Hearing?
-
-**An unemployment appeal hearing is a short, recorded conversation, usually by phone, where a hearing officer asks questions and you explain your side under oath.** Nobody is on trial. The officer wants to know the facts about why your job ended or why you were denied. You prepare by gathering your documents, lining up any witnesses, and being ready to describe what happened in your own words.
-
-This guide uses published guidance from three state agencies. Details differ by state, so your hearing notice is always the final word. This is general information, not legal advice.
-
-## Who Runs the Hearing and How Long Does It Take?
-
-Many states use an administrative law judge, hearing officer or appeals officer. According to the Utah Department of Workforce Services (2026), the judge runs the hearing as a "fact-finding conference call," and most separation hearings last 30 to 60 minutes. The judge records the call, explains the process, questions the parties and witnesses, and accepts documents.
-
-The Idaho Department of Labor (2026) describes a similar flow. The hearing officer confirms who is on the line, explains the procedure, identifies the issues and exhibits, and swears everyone in. Each side can then testify and call witnesses. The officer asks each witness questions first, and then the parties may ask theirs. At the end, each side can respond and make a final statement.
-
-## What Should You Do as Soon as You Get the Hearing Notice?
-
-Read it carefully and start preparing right away. The Alaska Department of Labor and Workforce Development (2026) says to begin as soon as you file your appeal, and warns that "you probably will not get another chance to present evidence after the hearing."
-
-Here is a simple checklist:
-
-- **Read the appeal file.** In Alaska, a copy of the agency's file is mailed with the hearing notice. In Utah, the documents listed as exhibits are sent with the Notice of Hearing. Check what the agency already has.
-- **Note the date, time and call-in instructions.** Idaho says the hearing is held by phone using a PIN from your notice, and the notice packet is mailed at least seven days before the hearing.
-- **Write down your timeline.** Dates, names and what was said. Short notes help you remember. Alaska notes you may use notes to refresh your memory, but you cannot read your testimony at the hearing.
-- **Ask for an interpreter if you need one.** Alaska says to call its office and one will be provided. Check whether your state offers the same.
-- **Pick a quiet spot with good phone reception** and keep your phone charged.
-
-## What Documents Should You Bring or Send?
-
-Send only what is relevant. Alaska lists examples such as time cards, payroll records, warning notices, company rules and medical reports. Others that often help include termination letters, emails or texts about why you left, and your doctor's note if health was the reason.
-
-Timing matters. Utah requires documents that were not already listed as exhibits to be sent to the Appeals Unit and to every other party at least three calendar days before the hearing, and the Appeals Unit will not forward them for you. Idaho says that if you need a document not in the packet, send it to the Appeals Bureau and make sure the other parties get a copy too. Alaska says to send copies to the Appeal Tribunal before the hearing and to include your docket number on every page of correspondence.
-
-Utah also says written evidence has to be explained: who prepared it, why it matters, and how it supports your case. Be ready to say that out loud.
-
-## How Do Witnesses Work?
-
-A witness is someone who saw or heard what happened firsthand, such as a coworker who heard what a manager said. Idaho says you are responsible for preparing your witnesses and making sure they are available at the hearing time, and you should give the agency their phone numbers. The hearing officer decides whether a witness is actually needed.
-
-Alaska adds that one credible witness is enough to cover the same facts, and repetitive or irrelevant testimony is not allowed. Utah says witnesses may wait off the call until they are called to testify, so tell yours to expect that.
-
-### What if a witness will not cooperate?
-
-You can ask for a subpoena, which is an official order to appear or to produce records. Alaska says the appeals officer will issue one at your request for a necessary witness, and you must provide the witness's name, current address, and a short explanation of why they are necessary. For a document you cannot get voluntarily, you must identify the document, who holds it, and why it matters.
-
-Idaho says to ask in writing and as soon as possible, and notes that the hearing officer decides whether to issue it. Utah says to ask the judge at least three days before the hearing. If a witness refuses, contact the appeals office right away rather than waiting.
-
-## How Should You Answer Questions at the Hearing?
-
-- **Answer the question that was asked.** Keep it short and factual.
-- **Stick to what you personally saw, said or did.** Utah warns that hearsay, which is secondhand information, is not convincing when it is disputed, and a decision cannot rest solely on unsupported hearsay.
-- **Stay calm and polite**, even if the employer's account sounds unfair. You can respond when it is your turn.
-- **Say so if you do not remember.** A guess can hurt your credibility.
-- **Do not contact the hearing officer outside the hearing.** Idaho says you may not have contact with the officer outside the recorded hearing, and Alaska notes the appeals officer cannot discuss the case issues with you beforehand.
-- **Do not hang up if the call drops.** Idaho says the hearing will not end if you lose your connection, so call back using your instructions right away.
-
-## Do You Need a Lawyer?
-
-Not always. Utah says most parties represent themselves, and that you may be represented by anyone at your own expense, not only a lawyer. If your case involves a misconduct finding, a large overpayment, or complicated facts, a consultation may help. If your claim was denied, you can find an employment attorney through BenefitsPath. For the basics of the process, see our guide on [how to appeal an unemployment denial](/how-to-appeal-unemployment-denial), and if you need to draft a statement, see this [unemployment appeal letter example](/unemployment-appeal-letter-example).
-
-## What Happens After the Hearing?
-
-The officer issues a written decision. Utah says it usually arrives within 10 days of the completed hearing and will affirm, modify or reverse the decision under appeal. Timing varies by state. Utah also gives you 30 calendar days from the date of the decision to appeal to its Workforce Appeals Board, and the appeal must be in writing. Check your own decision letter for your state's deadline and keep it in a safe place, because missing a deadline can end your options.
-
-## FAQ
-
-### Is an unemployment hearing formal like a court trial?
-It is more relaxed than court, but you still testify under oath. In Utah, witnesses are subject to the state's perjury laws, so tell the truth.
-
-### Can I get a postponement if I am not ready?
-Rules differ by state, and some do not grant delays because evidence was late. Contact the appeals office as early as you can and ask what is allowed.
-
-### Will I get paid while my appeal is pending?
-It depends on your state and the issue. Keep filing your weekly claims unless your agency tells you otherwise, and ask how benefits are handled during an appeal.
-
-### What if I miss the hearing?
-Call the appeals office immediately. Many states allow you to explain why you missed it, but you may have only a short window. See our article on [missed appeal deadlines and good cause](/articles/missed-unemployment-appeal-deadline-late-appeal-good-cause-2026).
-
-### Does BenefitsPath file the appeal for me?
-No. BenefitsPath is a free information tool. You file with your state agency, and you can connect with an employment attorney through our site if you want legal help.
-
-## Sources
-
-- Utah Department of Workforce Services, Guide to the Unemployment Insurance Appeals Process: https://jobs.utah.gov/appeals/appealspamphlet.html
-- Idaho Department of Labor, Appeals Hearing: https://www.labor.idaho.gov/unemployment-benefits/appeals-hearing/
-- Alaska Department of Labor and Workforce Development, Preparing for the Hearing: https://dol.alaska.gov/appeals/aprepar.htm
-
-Rules, deadlines and procedures vary by state and can change. Always confirm details with your state unemployment agency and the instructions on your hearing notice.
-`,
-  },
-  {
     slug: 'how-to-file-unemployment-indiana-2026-guide',
     title: 'How to File for Unemployment in Indiana: 2026 Step-by-Step Guide',
     description: 'Lost your job in Indiana? Learn how to file through Uplink, the $390 weekly maximum, weekly voucher deadlines, work search rules and how to appeal a denial.',
@@ -9050,18 +8824,18 @@ Losing a job is hard enough. Let BenefitsPath help you understand your rights an
   },
   {
     slug: 'can-you-collect-unemployment-and-social-security-at-the-same-time-2026',
-    title: 'Can You Collect Unemployment and Social Security at the Same Time? (2026)',
-    description: "Yes — in 2026 you can collect unemployment and Social Security together in every state. Learn how the offset repeal works, the SSDI exception, and the tax rules.",
+    title: "Can You Collect Unemployment and Social Security at the Same Time? (2027)",
+    description: "Yes. You can collect unemployment and Social Security retirement together in every state. See the 2027 earnings limits, the SSDI exception, and the tax rules.",
     author: 'BenefitsPath Editorial Team',
     publishedAt: '2026-06-15',
-    updatedAt: '2026-06-15',
+    updatedAt: '2026-12-26',
     category: 'Benefits Eligibility',
     tags: ['unemployment and social security', 'social security offset', 'retirement benefits', 'SSDI', 'unemployment eligibility', 'older workers'],
     readTime: '9 min read',
     content: `
 ## Can You Collect Unemployment and Social Security at the Same Time?
 
-If you have lost your job later in your career, you may be wondering whether filing for unemployment will hurt the Social Security check you already receive — or whether claiming Social Security will shrink your unemployment benefits. The short answer is reassuring: in 2026, **you can collect unemployment benefits and Social Security retirement benefits at the same time in every state**, and neither one reduces the other.
+If you have lost your job later in your career, you may be wondering whether filing for unemployment will hurt the Social Security check you already receive — or whether claiming Social Security will shrink your unemployment benefits. The short answer is reassuring: in 2027, **you can collect unemployment benefits and Social Security retirement benefits at the same time in every state**, and neither one reduces the other.
 
 This used to be more complicated. For years, some states cut your weekly unemployment payment if you also drew Social Security. That practice — called the **Social Security offset** — is now gone nationwide. This guide explains how the two programs interact, what changed, and the few situations where you still need to be careful.
 
@@ -9069,7 +8843,7 @@ This used to be more complicated. For years, some states cut your weekly unemplo
 
 Back in the early 2000s, about 20 states and Washington, D.C. had laws that reduced your unemployment check — sometimes by as much as 50% of your Social Security benefit — if you collected both. The idea was that Social Security was a form of "double dipping." Workers, retiree advocates, and groups like AARP and the National Employment Law Project pushed hard against these rules for two decades.
 
-One by one, states repealed their offset laws. **Minnesota was the last state to do so, ending its offset in July 2022.** That means as of 2026, **no state reduces your unemployment benefits because you receive Social Security.** Your weekly unemployment amount is based on your past work earnings, not on what you collect from Social Security.
+One by one, states repealed their offset laws. **Minnesota was the last state to do so, ending its offset in July 2022.** That means **no state reduces your unemployment benefits because you receive Social Security.** Your weekly unemployment amount is based on your past work earnings, not on what you collect from Social Security.
 
 ## Does Unemployment Reduce Your Social Security?
 
@@ -9082,6 +8856,13 @@ In plain terms: the money you receive from your state unemployment office does n
 ### A Quick Note on the Earnings Test
 
 If you claimed Social Security early (before your full retirement age, which is 67 for people born in 1960 or later) and you go back to work part-time while also collecting unemployment, only the **wages from that part-time job** count toward the earnings test — not your unemployment benefits. Once you reach full retirement age, the earnings test disappears entirely and you can earn any amount without affecting Social Security.
+
+For 2027, the Social Security Administration set these limits on wages:
+
+- **Under full retirement age all year:** you can earn up to **$25,560** ($2,130 a month) before benefits are reduced. That is up from $24,480 in 2026.
+- **The year you reach full retirement age:** the limit is **$67,920**, and only earnings before the month you reach that age count.
+
+Social Security checks also rise 3.6% in January 2027. That raise does not lower your unemployment benefit.
 
 ## Will Social Security Reduce Your Unemployment?
 
@@ -9125,6 +8906,13 @@ Losing a job near or in retirement brings a unique set of worries, and the rules
 If your claim is denied, your benefits are unexpectedly reduced, or you are caught between an unemployment claim and a disability claim, you do not have to figure it out alone. Our **attorney directory** connects you with experienced employment lawyers who handle unemployment appeals and benefits disputes and can review the specifics of your case.
 
 You worked for these benefits. Use BenefitsPath's free eligibility checker today to confirm what you are owed, and reach out to a qualified attorney through our directory if you hit a roadblock.
+
+## Sources
+
+- Social Security Administration, 2027 Social Security changes: https://www.ssa.gov/news/en/cola/factsheets/2027.html
+- Social Security Administration, COLA information for 2027: https://www.ssa.gov/cola/
+
+Checked December 26, 2026. Rules change, so confirm the details with your state agency.
 `,
   },
   {
@@ -10326,11 +10114,11 @@ California's UI system is built to support workers in transition — but you hav
   },
   {
     slug: 'can-you-collect-unemployment-if-you-quit-your-job',
-    title: 'Can You Collect Unemployment If You Quit Your Job? (2026 Guide)',
+    title: "Can You Collect Unemployment If You Quit Your Job? (2027 Guide)",
     description: 'Thinking about quitting — or already did? Learn when you can collect unemployment after quitting, what counts as "good cause," and how to protect your benefits.',
     author: 'BenefitsPath Editorial Team',
     publishedAt: '2026-04-18',
-    updatedAt: '2026-04-18',
+    updatedAt: '2026-12-26',
     category: 'Unemployment Eligibility',
     tags: ['quit job unemployment', 'good cause quit', 'voluntary quit', 'unemployment eligibility', 'constructive discharge', 'unemployment benefits'],
     readTime: '12 min read',
@@ -10471,10 +10259,21 @@ While the concepts above apply broadly, states differ in meaningful ways. A few 
 
 - **California** recognizes a broad range of good personal cause, including domestic violence and caregiving.
 - **Texas** is stricter about personal quits, often requiring that the reason be connected to the work itself.
-- **New York** has detailed rules about reductions in pay and hours, often looking at whether the change was at least 20 percent.
+- **New York** denies benefits after a quit without good cause until you work again and earn at least 10 times your weekly benefit rate, according to the state Department of Labor.
 - **Florida** sets a high bar on good cause and frequently denies personal-reason quits at the initial stage.
 
 Before you rely on any specific rule, confirm it applies in your state — or ask an attorney.
+
+## Find the Rules for Your Exact Reason
+
+Why you left matters more than anything else. These guides go deeper on the most common reasons:
+
+- [You quit after a pay cut or hours cut](/articles/quit-job-after-pay-cut-or-hours-cut-can-you-get-unemployment-2026)
+- [You quit for your health or a family illness](/articles/quit-job-for-health-or-family-illness-unemployment-benefits-2026)
+- [You moved with a spouse or for military orders](/articles/quit-job-to-move-with-spouse-military-pcs-can-you-get-unemployment-2026)
+- [You gave notice and were let go early](/articles/gave-two-weeks-notice-employer-let-me-go-early-can-i-get-unemployment-2026)
+- [You took a buyout or early retirement](/articles/took-buyout-voluntary-separation-early-retirement-can-you-get-unemployment-2026)
+- [Your employer says you quit, but you were fired](/articles/employer-says-i-quit-but-i-was-fired-unemployment-dispute-2026)
 
 ## How BenefitsPath Can Help
 
@@ -10487,22 +10286,28 @@ Quitting is rarely a clean decision. You are weighing your income, your health, 
 **If you are thinking about quitting because of how you are being treated**, an employment attorney can also help you evaluate whether you may have a constructive discharge, discrimination, or retaliation claim — which could mean something beyond unemployment benefits.
 
 You do not have to guess at the rules. BenefitsPath is here to help you understand your options, document your case, and make a decision with your eyes open.
-    `.trim(),
+
+## Sources
+
+- New York State Department of Labor, hearing process and disqualifications: https://dol.ny.gov/hearing-process-frequently-asked-questions
+
+Checked December 26, 2026. Rules change, so confirm the details with your state agency.
+`.trim(),
   },
   {
     slug: 'how-to-file-unemployment-florida-2026-guide',
-    title: 'How to File for Unemployment in Florida: 2026 Step-by-Step Guide',
-    description: 'Lost your job in Florida? Learn how to file a CONNECT claim, what documents you need, how much you can receive, and how to avoid the mistakes that delay or deny benefits.',
+    title: "How to File for Unemployment in Florida: 2027 Step-by-Step Guide",
+    description: "Lost your job in Florida? How to file for Reemployment Assistance in Reconnect, what you can get ($32 to $275 a week), and the mistakes that stop payments.",
     author: 'BenefitsPath Editorial Team',
     publishedAt: '2026-04-20',
-    updatedAt: '2026-04-20',
+    updatedAt: '2026-12-26',
     category: 'State Guides',
     tags: ['florida unemployment', 'CONNECT', 'file for unemployment', 'unemployment benefits florida', 'state guides', 'DEO florida'],
     readTime: '12 min read',
     content: `
 ## Filing for Unemployment in Florida: What You Need to Know
 
-Florida's unemployment insurance (UI) system has a well-earned reputation for being difficult to navigate. The state's online portal — called **CONNECT** — has frustrated claimants for years with technical errors, long processing delays, and confusing procedures. The agency overseeing the system was reorganized as **Florida Commerce** (formerly the Department of Economic Opportunity, or DEO).
+Florida's unemployment insurance (UI) system has a well-earned reputation for being difficult to navigate. Florida calls the program **Reemployment Assistance**. You file online through the state's **Reconnect** system, which older guides call CONNECT. The agency that runs it is **FloridaCommerce** (formerly the Department of Economic Opportunity, or DEO).
 
 Despite those hurdles, Florida workers who lose their jobs through no fault of their own are entitled to benefits. This guide explains every step of the process — from checking eligibility to receiving payments — so you can move through the system with as few surprises as possible.
 
@@ -10515,7 +10320,7 @@ Florida's eligibility rules mirror the national framework but have some state-sp
 To qualify for Florida unemployment benefits, you generally must meet all of the following:
 
 - **You are unemployed through no fault of your own.** Layoffs, position eliminations, and significant reductions in hours typically qualify. Voluntary quits and firings for misconduct generally do not — though there are exceptions.
-- **You earned enough wages during your base period.** Florida uses the first four of the last five completed calendar quarters as its standard base period. You must have earned wages in at least two quarters, and your total base period wages must meet a minimum threshold calculated against your weekly benefit amount.
+- **You earned enough wages during your base period.** Florida uses the first four of the last five completed calendar quarters as its standard base period. You must have earned wages in at least two quarters, and your total base period wages must be at least **$3,400** and at least **1.5 times** the wages in your highest quarter.
 - **You are able and available to work.** You must be physically capable of working and ready to accept a suitable job offer.
 - **You are actively searching for work.** Florida requires documented job search activity each week you claim benefits.
 - **You are legally authorized to work in the United States.**
@@ -10552,21 +10357,21 @@ If you worked for more than one employer during your base period, gather informa
 
 ## How to File Your Florida Unemployment Claim
 
-### Option 1: File Online Through CONNECT
+### Option 1: File Online Through Reconnect
 
-CONNECT is the primary way to file. To access it, go to the Florida Commerce website and navigate to the unemployment claims section. Here is what to expect:
+Reconnect is the main way to file. Go to FloridaJobs.org and open the Reemployment Assistance section. Here is what to expect:
 
-1. Create a CONNECT account by providing your personal information and setting up a username and password. Keep this login — you will use it throughout your claim.
+1. Create your account and verify your identity. Reconnect uses multi-factor verification. Keep this login, because you will use it for the whole claim.
 2. Once logged in, select **File a New Claim** and work through each section of the application.
 3. Answer every question carefully and completely. Vague or inconsistent answers about why you left your last job are the single biggest trigger for eligibility holds.
 4. Review your application before submitting. Once submitted, you cannot easily change your answers.
 5. Save or screenshot the confirmation page and your claim number.
 
-**Be aware:** CONNECT has known technical issues. Sessions can time out unexpectedly, and the system occasionally loses progress. Work through the application in one sitting if possible, and avoid peak hours (Monday mornings and the first few days of the month tend to be worst).
+**Tip:** Work through the application in one sitting if you can, and have your last 18 months of employers, dates and pay in front of you.
 
 ### Option 2: File by Phone
 
-You can file by calling the Florida Commerce unemployment service line. This option is useful if you do not have reliable internet access or if CONNECT is experiencing a technical outage. Expect significant hold times. Have your documents in front of you before you call.
+If you can't apply online because of language, a disability or no computer access, call **1-833-FL-APPLY (1-833-352-7759)**. Expect hold times. Have your documents in front of you before you call.
 
 ## What Happens After You File
 
@@ -10574,7 +10379,7 @@ You can file by calling the Florida Commerce unemployment service line. This opt
 
 Florida processes most straightforward claims within two to three weeks. However, if there is an eligibility question — particularly if you quit or were fired — the process can stretch to four to six weeks or longer while the agency investigates.
 
-During this period, you must continue to certify for weekly benefits even if no payment has arrived yet. If you do not certify each week, you will not be paid for that week even if the underlying claim is eventually approved.
+During this period, keep requesting your benefits every two weeks even if no payment has arrived. If you skip a request, you may not be paid for those weeks even if the claim is later approved.
 
 ### Fact-Finding Interview
 
@@ -10590,22 +10395,22 @@ Read every word of this letter. The appeal deadline is printed on it, and missin
 
 ## How Much You Can Receive in Florida
 
-Florida caps weekly UI benefits at **$275 per week** — one of the lowest maximums in the country. The minimum is around **$32 per week**. Your exact amount is calculated based on wages in your base period, divided according to a state formula.
+Florida caps weekly UI benefits at **$275 per week** — one of the lowest maximums in the country. The minimum is around **$32 per week**. Your weekly amount is the wages from your highest-paid base period quarter divided by 26. For example, $5,200 in your best quarter works out to $200 a week. Your first eligible week is a **waiting week** and is not paid.
 
-The number of weeks you can collect benefits depends on the state's unemployment rate. Florida uses a sliding scale:
+The number of weeks is set once a year. Florida uses its average unemployment rate for July through September of the year before:
 
-- When the state unemployment rate is below 5 percent, maximum duration is **12 weeks**.
-- As the rate rises, duration extends, up to a maximum of **23 weeks**.
+- At **5 percent or less**, the maximum is **12 weeks**.
+- Each half point above 5 percent adds one week, up to **23 weeks** at 10.5 percent or more.
 
-As of 2026, Florida's unemployment rate is relatively low, which means most claimants are looking at 12 to 16 weeks of benefits. This is significantly shorter than the 26 weeks available in most other states.
+For claims filed in 2026 the maximum was 12 weeks, or $3,300 in total. Check FloridaCommerce for the figure that applies to a claim you file in 2027. Your own total is also capped at 25 percent of your base period wages, so some people get fewer weeks.
 
 Florida UI benefits are **taxable at the federal level**. You can elect to have 10 percent withheld when you file. Florida has no state income tax.
 
 ## Claiming Benefits Each Week
 
-Filing a claim is just the beginning. To receive payments, you must **claim your benefits** for each week you are unemployed. In Florida, this is done through CONNECT or by phone, and you must complete it **every week** — not every two weeks like some states.
+Filing a claim is just the beginning. To get paid, you must **request your benefits every two weeks** in Reconnect. Go in on your scheduled report date or within seven days of it. You answer the questions separately for each of the two weeks.
 
-Each weekly certification asks:
+Each request asks:
 
 - Were you able and available to work?
 - Did you conduct the required job search activities?
@@ -10613,11 +10418,11 @@ Each weekly certification asks:
 - Did you work or earn any money?
 - Did you attend school or training?
 
-**Report earnings honestly.** Florida compares your answers to wage data reported by employers. Unreported earnings — even from a single gig or temporary shift — can result in an overpayment notice, penalties, or fraud referral. If you earned money, report it. Florida allows you to earn up to 58 percent of your weekly benefit amount in a week before benefits are fully offset.
+**Report earnings honestly.** Florida compares your answers to wage data reported by employers. Unreported earnings — even from a single gig or temporary shift — can result in an overpayment notice, penalties, or fraud referral. If you earned money, report it. Florida ignores the first **$58** you earn in a week (eight hours at the federal minimum wage). Everything above $58 comes off your benefit dollar for dollar. For example, if your benefit is $200 and you earn $98, you lose $40 and receive $160. If you earn as much as your weekly benefit or more, you get nothing for that week.
 
 ## Florida's Work Search Requirements
 
-Florida requires claimants to complete a minimum of **five work search activities per week**. Acceptable activities include:
+Florida requires at least **five work search contacts per week**, or **three** if you live in a county of 75,000 people or fewer. Acceptable activities include:
 
 - Submitting a job application or resume
 - Attending a job interview
@@ -10631,9 +10436,9 @@ Keep a written log with the date, employer name, position, method of contact, an
 
 Florida's system leaves little room for error. These are the mistakes that most often delay or eliminate benefits:
 
-- **Not certifying every week.** Unlike most states, Florida requires weekly certifications. Missing one week means no payment for that week, with no retroactive fix.
-- **Failing to register on Employ Florida.** This is a separate step from filing on CONNECT, and it is required within your first week. Many claimants miss it and lose benefits.
-- **Logging off CONNECT mid-application.** Sessions time out quickly. If you lose progress, your saved data may be incomplete or gone.
+- **Missing a two-week request.** Go into Reconnect on your report date. If you miss the window, contact FloridaCommerce right away, because those weeks may not be paid.
+- **Failing to register on Employ Florida.** This is a separate step from filing in Reconnect, and it is required within your first week. Many claimants miss it and lose benefits.
+- **Logging off mid-application.** Sessions time out quickly. If you lose progress, your saved data may be incomplete or gone.
 - **Misreporting the separation reason.** If the employer's account conflicts with yours, Florida Commerce will investigate. Inconsistencies in your story weaken your credibility.
 - **Underreporting earnings.** Any wages, regardless of source, must be reported during the week they are earned — not the week they are paid.
 - **Missing the appeal deadline.** In Florida, you typically have **20 days** from the mailing date of a denial to file an appeal. This is shorter than many states, and the deadline is strictly enforced.
@@ -10644,17 +10449,15 @@ A denial is not the end of the road. Florida provides a formal appeals process:
 
 **First level — Appeals Referee.** After you file your written appeal (online or by mail), a hearing is scheduled before an Appeals Referee, usually by phone. You and your employer each present your case, and the referee issues a written decision. You can represent yourself or hire an employment attorney.
 
-**Second level — Unemployment Appeals Commission.** If you disagree with the Referee's decision, you can file a further appeal to the Unemployment Appeals Commission. This is a paper review, not a new hearing, so the quality of your first-level record matters enormously.
+**Second level — Reemployment Assistance Appeals Commission.** If you disagree with the Referee's decision, you can appeal to the Reemployment Assistance Appeals Commission. This is a paper review, not a new hearing, so the quality of your first-level record matters enormously.
 
-**Third level — District Court.** After exhausting administrative appeals, you can challenge a final agency decision in Florida circuit court.
+**Third level — District Court of Appeal.** After that, you can challenge the Commission's decision in a Florida District Court of Appeal.
 
 At every level, deadlines are strict — usually 20 days from the date of the decision. If you are considering an appeal, start the process immediately.
 
-## The CONNECT System: What to Know Going In
+## The Online System: What to Know Going In
 
-Florida's CONNECT system has been the subject of intense public criticism and litigation. During periods of high unemployment (including COVID-19), the system buckled, with millions of claims stuck in technical limbo for weeks.
-
-While the system has undergone updates, claimants in 2026 should still expect:
+Florida's earlier CONNECT system drew heavy criticism, especially when it buckled during COVID-19. The state now uses Reconnect. Be ready for:
 
 - **Occasional error messages** that require logging out and back in
 - **Unexplained holds** that require a follow-up call to resolve
@@ -10674,15 +10477,24 @@ Florida's unemployment system is notoriously hard to navigate — but the benefi
 **Explore our other guides** for help on calculating your benefits, handling an employer contest, and winning a UI appeal step by step.
 
 Florida's system may be difficult, but it is not impossible. With the right preparation and knowledge of the rules, you can move through it successfully. BenefitsPath is here to help.
-    `.trim(),
+
+## Sources
+
+- Florida Statutes section 443.111: https://www.flsenate.gov/Laws/Statutes/2025/443.111
+- Florida Department of Revenue, Reemployment Assistance employer guide (RT-800001): https://floridarevenue.com/Forms_library/current/guides/rt800001.pdf
+- Florida Senate, 2026 bill analysis of Reemployment Assistance (SB 216): https://www.flsenate.gov/Session/Bill/2026/216/Analyses/2026s00216.pre.cm.PDF
+- FloridaCommerce, Reemployment Assistance claimant FAQ: https://floridajobs.org/workforce-resources/reemployment-assistance/claimants/claimant-faq
+
+Checked December 26, 2026. Rules change, so confirm the details with your state agency.
+`.trim(),
   },
   {
     slug: 'severance-pay-and-unemployment-benefits-can-you-collect-both',
-    title: 'Severance Pay and Unemployment Benefits: Can You Collect Both?',
-    description: 'Got a severance package? Learn whether severance pay affects your unemployment eligibility, how states handle it differently, and how to protect your benefits.',
+    title: "Severance Pay and Unemployment Benefits: Can You Collect Both? (2027)",
+    description: "Severance can delay unemployment in Texas and New York but not in California. See how your state treats it in 2027 and what to check before you sign.",
     author: 'BenefitsPath Editorial Team',
     publishedAt: '2026-04-21',
-    updatedAt: '2026-04-21',
+    updatedAt: '2026-12-26',
     category: 'Unemployment Benefits',
     tags: ['severance pay', 'unemployment benefits', 'severance package', 'layoff', 'unemployment eligibility', 'separation pay'],
     readTime: '11 min read',
@@ -10722,15 +10534,19 @@ In many states, if you receive severance that is paid out like a salary continua
 
 For example: if you were laid off and receive eight weeks of salary continuation, several states will not begin paying you unemployment until that eight-week period has expired. You are expected to apply during that window, but your benefit start date gets pushed back.
 
-This approach is common in states like **New York**, **New Jersey**, and **Ohio**. The logic is that you are still receiving income in lieu of wages, so unemployment benefits are not yet necessary.
+**Texas** works this way for most severance. The Texas Workforce Commission says you cannot receive benefits while you are receiving certain types of severance pay or wages paid instead of notice. You must report the money, and the agency mails you a decision.
+
+**New York** compares your weekly severance to the state's maximum benefit rate. If the weekly amount is higher, you can't collect for those weeks. There is one key exception: if your first severance payment comes **more than 30 days after your last day of work**, it does not block benefits. New York treats a lump sum the same way as installments.
 
 ### States That Do Not Offset Severance Against Benefits
 
 Other states do not penalize you for receiving severance at all. In these states, you can collect your full unemployment benefits immediately, even while severance payments are ongoing.
 
-**Texas** is an example. The Texas Workforce Commission generally does not count severance as wages that delay benefits — unless the agreement specifically designates the payment as back pay for time worked. If your severance is paid as a lump sum or as a separation benefit unconnected to specific pay periods, it typically does not affect when your benefits begin.
+**California** is the clearest example. The Employment Development Department says severance pay is not wages for unemployment purposes and does not affect eligibility. Pay **in lieu of notice** is different: California does count that as wages.
 
-**California** similarly does not count standard severance as wages for unemployment purposes. The Employment Development Department focuses on whether the payment represents compensation for work performed, not a goodwill separation payment.
+### States That Only Count Large Severance
+
+**Pennsylvania** deducts severance only above a set amount: 40 percent of the state's average annual wage. For 2027 that is **$29,053.44**. If you receive $35,000, only $5,946.56 counts, and it is spread over the weeks after your job ended.
 
 ### States That Look at Whether You Signed a Release
 
@@ -10739,13 +10555,13 @@ A growing number of states have begun scrutinizing whether severance was paid as
 - If you received severance *purely as a separation benefit*, it may not affect benefits.
 - If severance was paid *specifically in exchange for releasing discrimination, retaliation, or other employment law claims*, some states may treat that payment differently — particularly if the release covers potential unemployment-related claims.
 
-**Illinois** and **Pennsylvania** are states where the specifics of the separation agreement matter more than just the dollar amount. If you are unsure how your state handles this, consulting an employment attorney is worth doing before you sign.
+**Texas** is one place where this matters, because payments made in exchange for a release of claims can be treated differently from ordinary severance. If you are unsure how your state handles this, consulting an employment attorney is worth doing before you sign.
 
 ## Lump Sum vs. Salary Continuation: Why the Format Matters
 
 Even within states that do offset severance, how the payment is structured can change the outcome:
 
-**Lump sum payments** are generally treated more favorably. Many states that defer benefits for salary continuation do not defer benefits when severance is paid all at once. The reasoning is that a lump sum is not a substitute for weekly wages — it is a one-time separation payment.
+**Lump sum payments** are treated more favorably in some states, but not in New York, which treats both the same way. Many states that defer benefits for salary continuation do not defer benefits when severance is paid all at once. The reasoning is that a lump sum is not a substitute for weekly wages — it is a one-time separation payment.
 
 **Salary continuation** is treated by many states as an extension of your employment, which delays eligibility for unemployment. When payments arrive on your normal pay schedule and are described as "continued salary," state agencies are more likely to defer your benefits.
 
@@ -10823,13 +10639,15 @@ Here is a quick look at how a few major states handle the severance and unemploy
 
 **California:** Severance generally does not delay unemployment benefits. EDD treats standard severance as a separation payment, not wages, and benefits can begin from the first eligible week.
 
-**Texas:** TWC does not typically offset severance against benefits, as long as the payment is structured as a separation package rather than back pay for a specific work period.
+**Texas:** Most severance and pay in lieu of notice delays benefits for the weeks it covers. File right away anyway and report it.
 
-**New York:** Severance paid on a salary-continuation basis can delay benefits for the period covered by the payments. Lump sum severance may not delay benefits.
+**New York:** Weekly severance above the maximum benefit rate blocks benefits, whether paid as a lump sum or in installments, unless the first payment comes more than 30 days after your last day.
 
 **Florida:** Severance paid in lieu of notice or as a continuation of salary may delay your benefit year start date.
 
-**Illinois:** Separation agreements are reviewed more carefully, especially when a release of legal claims is involved. Consult an attorney if your package includes a substantial release.
+**Pennsylvania:** Only severance above $29,053.44 is deducted for 2027.
+
+**Illinois:** Rules turn on what the payment is for. Report it and let the state agency decide.
 
 **New Jersey:** Salary-continuation severance can delay benefits. Lump sum payments are less likely to cause a deferral.
 
@@ -10844,7 +10662,17 @@ Being laid off with a severance offer is stressful — you are reading complicat
 **If you have not yet signed your separation agreement** and you want to make sure you are not giving up rights you may need later, an employment attorney can review the document and flag any provisions that could hurt you — including those that affect your unemployment eligibility.
 
 You worked for those benefits. A severance check does not mean you have to give them up.
-    `.trim(),
+
+## Sources
+
+- Texas Workforce Commission, how money from other sources affects benefits: https://www.twc.texas.gov/programs/unemployment-benefits/how-money-other-sources-can-affect-your-benefits
+- New York State Department of Labor, dismissal or severance pay: https://dol.ny.gov/unemployment/dismissalseverance-pay-and-pensions
+- Pennsylvania Department of Labor and Industry, severance deductions: https://www.pa.gov/agencies/dli/resources/for-claimants-workers/benefits-information/using-the-uc-system/claimant-faqs/severance-pension-pay-deductions-faqs
+- California EDD, severance pay (TPU 460.35): https://edd.ca.gov/en/UIBDG/Total_and_Partial_Unemployment_TPU_46035
+- California EDD, in-lieu-of-notice pay (TPU 460.37): https://edd.ca.gov/en/UIBDG/Total_and_Partial_Unemployment_TPU_46037
+
+Checked December 26, 2026. Rules change, so confirm the details with your state agency.
+`.trim(),
   },
   {
     slug: 'how-to-file-unemployment-texas-2026-guide',
@@ -11398,11 +11226,11 @@ You responded to a hard moment by filing for unemployment. You deserve a fair pr
   },
   {
     slug: 'working-part-time-while-on-unemployment-2026',
-    title: 'Working Part-Time While on Unemployment: How Earnings Affect Your Benefits in 2026',
-    description: 'Can you work part-time and still collect unemployment? Learn how partial benefits work, earnings limits by state, reporting rules, and common mistakes to avoid.',
+    title: "Working Part-Time While on Unemployment: How Earnings Affect Your Benefits in 2027",
+    description: "Can you work part-time and still collect unemployment? See how California, New York, Florida and Texas count your pay, plus the reporting rules to follow.",
     author: 'BenefitsPath Editorial Team',
     publishedAt: '2026-04-27',
-    updatedAt: '2026-04-27',
+    updatedAt: '2026-12-26',
     category: 'Unemployment Benefits',
     tags: ['part-time work', 'partial unemployment', 'earnings disregard', 'reporting wages', 'unemployment benefits', 'side income'],
     readTime: '12 min read',
@@ -11413,7 +11241,7 @@ One of the most common questions people ask after losing a job is simple: **"If 
 
 The short answer is no — not automatically. Every state allows some form of **partial unemployment**, where you can earn money from part-time or temporary work and still receive a reduced benefit. The longer answer is that the rules are surprisingly tricky, and a small mistake — like forgetting to report a single shift — can cost you weeks of benefits or trigger an overpayment notice.
 
-This guide explains how partial unemployment works in 2026, how each dollar you earn affects your check, the reporting rules every state expects you to follow, and the most common mistakes that get claimants in trouble.
+This guide explains how partial unemployment works in 2027, how each dollar you earn affects your check, the reporting rules every state expects you to follow, and the most common mistakes that get claimants in trouble.
 
 ## What Partial Unemployment Means
 
@@ -11476,15 +11304,25 @@ Because each state administers its own unemployment program, the math is differe
 
 ### Pattern 1: Flat Dollar Disregard
 
-States like **New York** and **New Jersey** historically use a system where you can earn a flat amount (or a small percentage of your benefit) before reductions begin. New York, for example, uses a "partial unemployment" formula that lets you work limited hours and still receive benefits.
+**Florida** ignores the first $58 you earn in a week, then cuts your benefit dollar for dollar. If your benefit is $200 and you earn $98, you lose $40 and receive $160.
 
-### Pattern 2: Percentage of Weekly Benefit
+### Pattern 2: Percentage of What You Earn
 
-States like **California** disregard a percentage of your weekly benefit amount — commonly 25% — before any reduction kicks in.
+**California** ignores the first $25 or 25 percent of your **earnings**, whichever is more. If you earn $200 in a week, $50 is ignored and $150 comes off your benefit.
 
-### Pattern 3: Hybrid Formulas
+### Pattern 3: Hours Worked
 
-Many states use the **greater of** a flat dollar amount or a percentage. **Texas**, for example, allows claimants to earn up to 25% of their benefit amount with no reduction, then reduces dollar-for-dollar above that.
+In New York, for example, what counts is **hours, not dollars**, as long as you work 30 hours or fewer and earn less than the state's maximum benefit rate:
+
+- **10 hours or fewer:** full weekly benefit
+- **11 to 16 hours:** 75 percent
+- **17 to 21 hours:** 50 percent
+- **22 to 30 hours:** 25 percent
+- **31 hours or more:** nothing for that week
+
+### Pattern 4: Percentage of Your Weekly Benefit
+
+Other states set the ignored amount as a share of your weekly benefit. **Texas**, for example, allows claimants to earn up to 25% of their benefit amount with no reduction, then reduces dollar-for-dollar above that.
 
 The right answer for your situation depends on your state's specific formula, your weekly benefit amount, and the hours you are picking up. Your state's unemployment agency website should publish the exact disregard and limit. If you cannot find it, call the agency or check your benefits handbook.
 
@@ -11593,7 +11431,15 @@ Working part-time while on unemployment can be a smart bridge between job loss a
 **Read our related guides** on how to appeal an unemployment denial, what to do if your employer contests your claim, and how unemployment overpayment notices work.
 
 Part-time work is allowed. Smart, careful reporting is what protects your benefits. BenefitsPath is here to help you understand the rules, stay compliant, and make every dollar you earn — and every dollar you're owed — count.
-    `.trim(),
+
+## Sources
+
+- California EDD, reporting work and wages: https://edd.ca.gov/en/Unemployment/FAQ_-_Reporting_Work_and_Wages
+- New York State Department of Labor, partial unemployment eligibility: https://dol.ny.gov/unemployment/partial-unemployment-eligibility
+- Florida Statutes section 443.111: https://www.flsenate.gov/Laws/Statutes/2025/443.111
+
+Checked December 26, 2026. Rules change, so confirm the details with your state agency.
+`.trim(),
   },
   {
     slug: 'cobra-health-insurance-after-job-loss-2026-guide',
@@ -11861,11 +11707,11 @@ Identity theft is not your fault — but cleaning it up is your responsibility. 
   },
   {
     slug: 'fired-for-misconduct-can-you-collect-unemployment-2026',
-    title: 'Fired for Misconduct: Can You Still Collect Unemployment in 2026?',
-    description: 'Fired and told you don’t qualify for unemployment? Learn how states define misconduct, what disqualifies you, and how to win an appeal in 2026.',
+    title: "Fired for Misconduct: Can You Still Collect Unemployment in 2027?",
+    description: "Fired and told you don't qualify for unemployment? See how states define misconduct, what disqualifies you, how long it lasts, and how to win an appeal.",
     author: 'BenefitsPath Editorial Team',
     publishedAt: '2026-04-30',
-    updatedAt: '2026-04-30',
+    updatedAt: '2026-12-26',
     category: 'Unemployment Eligibility',
     tags: ['fired for misconduct', 'unemployment eligibility', 'unemployment denial', 'employment law', 'unemployment appeal', 'gross misconduct'],
     readTime: '11 min read',
@@ -11948,7 +11794,7 @@ If your employer is contesting your claim, our companion guide on **what to do i
 
 Several states divide the term into two tiers, and the difference is significant.
 
-**Ordinary misconduct** typically results in a temporary disqualification — maybe a few weeks of waiting before you can collect, or a benefit reduction. **Gross misconduct** — things like serious crimes, violence, or major theft — can disqualify you from benefits for the entire benefit year and can sometimes wipe out wage credits you earned at that employer.
+**Ordinary misconduct** can mean a set number of weeks without benefits in some states. In others it lasts until you go back to work. New York, for example, denies benefits until you have worked again and earned at least 10 times your weekly benefit rate. **Gross misconduct** — things like serious crimes, violence, or major theft — can disqualify you from benefits for the entire benefit year and can sometimes wipe out wage credits you earned at that employer.
 
 If you receive a denial that mentions "gross misconduct," read it carefully. The standard is supposed to be high, and these denials are frequently overturned when the conduct is actually ordinary.
 
@@ -11992,6 +11838,15 @@ In addition to state law, federal rules disqualify benefits in certain situation
 
 **Fired and offered to resign instead.** If your employer pushed you to "resign" to avoid being fired, the agency typically still treats this as a discharge. Don't let the wording on a paper trick you out of your benefits.
 
+## Look Up the Reason You Were Given
+
+Some reasons have their own rules. These guides cover the common ones:
+
+- [Fired for attendance, absences or being late](/articles/fired-for-attendance-absences-or-being-late-can-you-get-unemployment-2026)
+- [Fired after a failed drug test](/articles/fired-for-failing-drug-test-can-you-get-unemployment-2026)
+- [Fired during probation or a new job](/articles/fired-during-probation-or-new-job-can-you-get-unemployment-2026)
+- [Questions the judge will ask at your hearing](/articles/unemployment-appeal-hearing-questions-what-the-judge-will-ask-2026)
+
 ## How BenefitsPath Can Help
 
 If you've been fired and you're not sure whether you qualify for unemployment, you don't have to guess.
@@ -12001,7 +11856,13 @@ If you've been fired and you're not sure whether you qualify for unemployment, y
 **If your employer is contesting your claim or you've received a misconduct denial**, our attorney directory connects you with employment lawyers in your state who handle unemployment appeals. Many offer free consultations and only get paid if they help you recover benefits.
 
 The legal standard for misconduct is much narrower than employers often suggest. Don't accept a denial at face value — understand the rules, gather your evidence, and exercise your right to appeal. BenefitsPath is here to help you do exactly that.
-    `.trim(),
+
+## Sources
+
+- New York State Department of Labor, hearing process and disqualifications: https://dol.ny.gov/hearing-process-frequently-asked-questions
+
+Checked December 26, 2026. Rules change, so confirm the details with your state agency.
+`.trim(),
   },
   {
     slug: 'how-to-file-unemployment-pennsylvania-2026-guide',
@@ -12763,7 +12624,7 @@ Whether your **state** taxes unemployment is a separate question, and the answer
 In 2026, several states either have no income tax at all or specifically exempt unemployment compensation from state tax. Common examples include:
 
 - **No state income tax:** Alaska, Florida, Nevada, New Hampshire (interest and dividends only), South Dakota, Tennessee, Texas, Washington, Wyoming
-- **Specifically exempt unemployment from state income tax:** California, Montana, New Jersey, Oregon, Pennsylvania, Virginia (with conditions)
+- **Specifically exempt unemployment from state income tax:** California, Montana, New Jersey, Pennsylvania, Virginia
 
 If you live in one of these states, you only have to worry about the federal piece.
 
@@ -12965,11 +12826,11 @@ New Jersey's UI system is built to support workers in transition — but you hav
   },
   {
     slug: 'partial-unemployment-benefits-hours-cut-2026-guide',
-    title: 'Partial Unemployment Benefits: What to Do If Your Hours Were Cut in 2026',
-    description: 'If your employer slashed your hours but kept you on payroll, you may qualify for partial unemployment. Learn how it works, who qualifies, and how to file in 2026.',
+    title: "Partial Unemployment Benefits: What to Do If Your Hours Were Cut in 2027",
+    description: "Hours slashed but still on payroll? You may qualify for partial unemployment. See who qualifies, how the math works in your state, and how to file in 2027.",
     author: 'BenefitsPath Editorial Team',
     publishedAt: '2026-05-12',
-    updatedAt: '2026-05-12',
+    updatedAt: '2026-12-26',
     category: 'Unemployment Benefits',
     tags: ['partial unemployment', 'reduced hours', 'hours cut', 'unemployment eligibility', 'wage loss', 'workers rights'],
     readTime: '12 min read',
@@ -12978,9 +12839,9 @@ New Jersey's UI system is built to support workers in transition — but you hav
 
 Most people think of unemployment benefits as something you collect after you lose your job entirely. But every state in the country has a second track most workers have never heard of: **partial unemployment**. It is designed for the moment your employer cuts your hours, slashes your shifts, or pushes you onto a reduced schedule that takes a serious bite out of your paycheck — without firing you outright.
 
-Hours cuts have become more common in 2026 as employers try to manage staffing through soft economic patches without taking the public-relations hit of a formal layoff. Retail, hospitality, manufacturing, and even tech support roles have seen workforces moved to four-day weeks, shortened shifts, or "on call" schedules where employees lose half their normal income. If that is happening to you, partial unemployment may be able to make up part of the difference.
+Employers often cut hours when they try to manage staffing through soft economic patches without taking the public-relations hit of a formal layoff. Retail, hospitality, manufacturing, and even tech support roles have seen workforces moved to four-day weeks, shortened shifts, or "on call" schedules where employees lose half their normal income. If that is happening to you, partial unemployment may be able to make up part of the difference.
 
-This guide explains how partial unemployment works in 2026, who qualifies, how it differs from regular unemployment, and how to file for it without making the common mistakes that get claims denied.
+This guide explains how partial unemployment works in 2027, who qualifies, how it differs from regular unemployment, and how to file for it without making the common mistakes that get claims denied.
 
 ## What Partial Unemployment Actually Is
 
@@ -12998,7 +12859,7 @@ These two scenarios sound similar but are very different in the eyes of state ag
 
 The distinction matters because the eligibility rules, the way your benefit is calculated, and even the form you file on can differ depending on which situation you are in.
 
-## Who Qualifies for Partial Unemployment in 2026
+## Who Qualifies for Partial Unemployment in 2027
 
 Each state writes its own rules, but most share the same basic requirements. To qualify for partial unemployment, you usually need to meet **all** of the following:
 
@@ -13081,6 +12942,18 @@ If you get a denial letter, **read it the day it arrives**. Every state imposes 
 
 At the appeal hearing, you will testify under oath. Bring your pay stubs, your schedule, any communications from your employer about the hours change, and a clear timeline. If your case is complex or your employer is fighting hard, this is a good moment to talk with an employment attorney who handles unemployment matters.
 
+## Your State's Formula Can Change the Answer
+
+The example above is only one method. In New York, for example, what counts is **hours, not dollars**, as long as you work 30 hours or fewer and earn less than the state's maximum benefit rate:
+
+- **10 hours or fewer:** full weekly benefit
+- **11 to 16 hours:** 75 percent
+- **17 to 21 hours:** 50 percent
+- **22 to 30 hours:** 25 percent
+- **31 hours or more:** nothing for that week
+
+California ignores the first $25 or 25 percent of your earnings, whichever is more. Our guide to [working part-time while on unemployment](/articles/working-part-time-while-on-unemployment-2026) compares more states.
+
 ## How BenefitsPath Can Help
 
 Partial unemployment is one of the most under-used parts of the unemployment system. Many workers whose hours have been cut never file because they assume "I still have a job, so I do not qualify" — but they do, and they are leaving real money on the table.
@@ -13092,24 +12965,31 @@ Partial unemployment is one of the most under-used parts of the unemployment sys
 **Explore our other guides** for more on what to do when an employer contests a claim, how to respond to an overpayment notice, and how to appeal a denial step by step.
 
 Cutting your hours is not the same as keeping your income whole. If your schedule has been chopped down, partial unemployment may be the difference between making rent and falling behind. BenefitsPath is here to help you find out where you stand and what to do next.
-    `.trim(),
+
+## Sources
+
+- New York State Department of Labor, partial unemployment eligibility: https://dol.ny.gov/unemployment/partial-unemployment-eligibility
+- California EDD, reporting work and wages: https://edd.ca.gov/en/Unemployment/FAQ_-_Reporting_Work_and_Wages
+
+Checked December 26, 2026. Rules change, so confirm the details with your state agency.
+`.trim(),
   },
   {
     slug: 'how-to-negotiate-severance-package-after-layoff-2026-guide',
-    title: 'How to Negotiate a Severance Package After a Layoff: A 2026 Guide',
-    description: "Just got laid off? Learn how to negotiate severance pay, benefits, and references — what to ask for, what to sign, and how an attorney can help in 2026.",
+    title: "How to Negotiate a Severance Package After a Layoff: A 2027 Guide",
+    description: "Just got laid off? Learn how to negotiate severance pay, health coverage and references, what not to sign, and how severance affects your unemployment.",
     author: 'BenefitsPath Editorial Team',
     publishedAt: '2026-05-14',
-    updatedAt: '2026-05-14',
+    updatedAt: '2026-12-26',
     category: 'Workers Rights',
     tags: ['severance negotiation', 'severance package', 'layoff', 'employment law', 'separation agreement', 'workers rights'],
     readTime: '13 min read',
     content: `
-## How to Negotiate a Severance Package After a Layoff in 2026
+## How to Negotiate a Severance Package After a Layoff in 2027
 
 Getting laid off is disorienting. One day you have a steady paycheck, health insurance, and a routine. The next, you are sitting across from HR holding a thick stack of papers labeled "Separation Agreement" and being told you have 21 or 45 days to sign. The natural instinct is to sign quickly and move on — but that is almost always the wrong move. A severance package is not a take-it-or-leave-it gift. It is an offer, and like most offers, it is negotiable.
 
-This 2026 guide walks through everything you need to know about negotiating a severance package after a layoff: what severance actually is, when employers are willing to negotiate, what to ask for beyond the dollar amount, the legal traps hidden in most separation agreements, and when it is worth bringing in an employment attorney. Whether you have been at the company for two years or twenty, the choices you make in the next few weeks can shape your finances and your career for years to come.
+This guide walks through everything you need to know about negotiating a severance package after a layoff: what severance actually is, when employers are willing to negotiate, what to ask for beyond the dollar amount, the legal traps hidden in most separation agreements, and when it is worth bringing in an employment attorney. Whether you have been at the company for two years or twenty, the choices you make in the next few weeks can shape your finances and your career for years to come.
 
 ## What Is Severance Pay and Are Employers Required to Offer It?
 
@@ -13125,7 +13005,7 @@ So why do employers pay it? Three reasons:
 
 That third point matters because it gives you leverage. Employers usually pay severance because **they want something from you** — a clean break, a signed release, and a quiet exit. That is a transaction, and transactions can be negotiated.
 
-## What a Typical Severance Package Looks Like in 2026
+## What a Typical Severance Package Looks Like in 2027
 
 There is no single industry standard, but most severance packages include some combination of the following:
 
@@ -13239,7 +13119,14 @@ Cash severance is wages, reported on a **W-2** and subject to standard tax withh
 
 ### Effect on Unemployment Benefits
 
-Severance can delay or reduce unemployment benefits in some states. Lump-sum payments are generally treated differently from salary continuation. Check your state's rules — and read our companion guide, "Severance Pay and Unemployment Benefits: Can You Collect Both?" — before agreeing to a payment structure.
+Severance can delay or reduce unemployment benefits in some states. The rules differ a lot, and a lump sum is not always safer:
+
+- **Texas:** you generally can't collect while you are receiving most kinds of severance.
+- **New York:** a lump sum and installments are treated the same. Weekly severance above the state's maximum benefit rate blocks benefits, unless your first payment comes more than 30 days after your last day.
+- **Pennsylvania:** only the part above 40 percent of the state's average annual wage counts. That is $29,053.44 for 2027.
+- **California:** true severance does not reduce benefits.
+
+In New York the payment date alone can change the result, so ask about timing before you sign. See [severance pay and unemployment](/articles/severance-pay-and-unemployment-benefits-can-you-collect-both) for more.
 
 ## A Step-by-Step Approach to Negotiating
 
@@ -13298,24 +13185,35 @@ Severance is one of the most important financial conversations of your career, a
 **Read our companion guides** on the WARN Act, wrongful termination, constructive discharge, COBRA after job loss, and unemployment after a layoff. Together they form a complete playbook for the weeks after a job ends.
 
 A severance package is more than a check. It is the foundation for your next chapter. Take the time it deserves — and do not be afraid to ask for more.
-    `.trim(),
+
+## Sources
+
+- Texas Workforce Commission, how money from other sources affects benefits: https://www.twc.texas.gov/programs/unemployment-benefits/how-money-other-sources-can-affect-your-benefits
+- New York State Department of Labor, dismissal or severance pay: https://dol.ny.gov/unemployment/dismissalseverance-pay-and-pensions
+- Pennsylvania Department of Labor and Industry, severance deductions: https://www.pa.gov/agencies/dli/resources/for-claimants-workers/benefits-information/using-the-uc-system/claimant-faqs/severance-pension-pay-deductions-faqs
+- California EDD, severance pay (TPU 460.35): https://edd.ca.gov/en/UIBDG/Total_and_Partial_Unemployment_TPU_46035
+
+Checked December 26, 2026. Rules change, so confirm the details with your state agency.
+`.trim(),
   },
   {
     slug: 'how-to-file-unemployment-michigan-2026-guide',
-    title: 'How to File for Unemployment in Michigan: 2026 Step-by-Step Guide',
-    description: "Lost your job in Michigan? Learn how to file a UIA claim through MiWAM, what documents you need, weekly certification rules, and how to avoid the mistakes that delay benefits.",
+    title: "How to File for Unemployment in Michigan: 2027 Step-by-Step Guide",
+    description: "Lost your job in Michigan? How to file in the new MiUI system, certify every week, meet the 3-job-search rule, and what the $614 maximum means in 2027.",
     author: 'BenefitsPath Editorial Team',
     publishedAt: '2026-05-15',
-    updatedAt: '2026-05-15',
+    updatedAt: '2026-12-26',
     category: 'State Guides',
     tags: ['michigan unemployment', 'UIA', 'MiWAM', 'file for unemployment', 'unemployment benefits michigan', 'state guides'],
     readTime: '12 min read',
     content: `
-## Filing for Unemployment in Michigan: What Workers Need to Know in 2026
+## Filing for Unemployment in Michigan: What Workers Need to Know in 2027
 
 Losing your job in Michigan — whether it is a layoff at an auto plant in Sterling Heights, a shift cut in a Grand Rapids warehouse, a downsizing in Lansing state government, or a closing restaurant in Detroit — leaves bills that do not stop. The state's unemployment insurance (UI) program is the bridge between your last paycheck and your next one. It is run by the **Michigan Unemployment Insurance Agency (UIA)**, and Michigan's system has features and pitfalls that surprise even workers who have filed before.
 
-This guide walks through every step of filing for Michigan unemployment in 2026: confirming you qualify, gathering documents, opening your **MiWAM** account, certifying every two weeks, and what to do if your claim is delayed, denied, or contested by your employer. It is written for real workers facing real bills.
+**Three big things changed.** Michigan replaced MiWAM with a new system called **MiUI** on November 9, 2026. You now certify and get paid **every week**. And the maximum weekly benefit rises to **$614** for claims filed on or after January 1, 2027.
+
+This guide walks through every step: confirming you qualify, gathering documents, filing in **MiUI**, certifying every week, and what to do if your claim is delayed, denied, or contested by your employer. It is written for real workers facing real bills.
 
 ## Before You File: Do You Qualify?
 
@@ -13348,7 +13246,7 @@ Personal reasons — moving for a partner's job, going back to school, family co
 
 ## What Documents and Information to Gather
 
-Having everything ready before you log in to MiWAM keeps your claim moving. UIA will ask for:
+Having everything ready before you log in to MiUI keeps your claim moving. UIA will ask for:
 
 - Your Social Security number
 - A valid Michigan driver's license, state ID, or other government photo ID
@@ -13363,37 +13261,31 @@ If you served in the military in the last 18 months, also pull your **DD-214 (Me
 
 ## How to File Your Michigan Unemployment Claim
 
-UIA's online system, **MiWAM (Michigan Web Account Manager)**, is the fastest way to apply. Phone filing is available, but it is slower and usually requires a callback appointment.
+You file online in **MiUI**. The old MiWAM site and the MARVIN phone line are permanently offline, and you can no longer file a new claim by phone.
 
-### Option 1: File Online Through MiWAM
+### File Online Through MiUI
 
-Most Michiganders file online through MiWAM. The steps look like this:
-
-1. Go to **michigan.gov/uia** and select the option to file a new claim, which routes you to **MiWAM**.
-2. Create or log in to your MiWAM account. You will be guided through identity verification — Michigan generally uses a third-party identity provider plus UIA's own checks.
+1. Go to **michigan.gov/uia** and click **Login to MiUI**.
+2. Sign in with your State of Michigan **MiLogin** username and password, or create an account. If you had a MiWAM claim, your information was moved over.
 3. Verify your identity carefully. Most claim delays in Michigan trace back to a stalled identity step or a name and address mismatch. Use a current, undamaged ID and make sure the photos you upload are sharp, glare-free, and show all four corners.
 4. Complete the new claim application and answer every question carefully — rushed answers about reason-for-separation, pay rate, or last day worked often trigger eligibility holds.
 5. Review and submit. Save your confirmation number and screenshot the final page.
 
-MiWAM is available 24 hours a day for most functions. Filing late evening or early morning often avoids midday slowdowns.
+### Get Help by Phone or in Person
 
-### Option 2: File by Phone
-
-You can also file by calling the UIA's customer service line. Wait times can be long, and you may be scheduled for a callback. If you choose phone filing, have all the documents listed above in front of you before the call.
-
-### Option 3: In-Person Help
-
-UIA has reopened **regional offices and Local Offices** across the state for in-person help, generally by appointment. This is a strong option if your situation is complicated, you do not have reliable internet, or you have struggled with identity verification online.
+Call UIA Customer Service at **1-866-500-0017**, walk into one of UIA's 12 local offices (Monday through Friday, 8 a.m. to 4:30 p.m.), or book an appointment at Michigan.gov/UIA. Michigan Works! staff can also help with MiUI. This is a strong option if your situation is complicated, you do not have reliable internet, or you have struggled with identity verification online.
 
 ### Effective Date of Your Claim
 
-Your Michigan claim usually starts on the **Sunday of the week you file**, not the day you actually lost your job. Michigan still applies an **unpaid waiting week** at the start of most claims — meaning the first eligible week pays nothing, even though you must still certify for it. **File as soon as you are out of work**; waiting to file does not push the clock back.
+Your Michigan claim usually starts on the **Sunday of the week you file**, not the day you actually lost your job. UIA says to file by **Friday of the week after your last day of work** for the claim to be on time.
 
-## After You File: Biweekly Certification (MARVIN and MiWAM)
+If you lose your job right at the end of December, ask UIA how your claim will be dated. The $614 maximum applies only to claims filed on or after January 1, 2027.
 
-A new claim is not the same as a paid claim. To keep getting paid, you have to **certify every two weeks**. Michigan calls this the biweekly certification process, and historically it has been handled through both the **MARVIN** phone system and **MiWAM** online. Most workers now certify online inside MiWAM; the phone option is still available for those who prefer it.
+## After You File: Certify Every Week
 
-Certifying confirms, for each week in the two-week period:
+A new claim is not the same as a paid claim. To keep getting paid, you have to **certify every week** in MiUI. This changed in November 2026. Before that, it was every two weeks.
+
+Certifying confirms, for each week:
 
 - You were able and available to work
 - You looked for work and kept records of your search
@@ -13401,11 +13293,11 @@ Certifying confirms, for each week in the two-week period:
 - You report any earnings (gross, before taxes) for the week the work was done — **not** the week you were paid
 - You report any vacation pay, holiday pay, severance, or pension you received
 
-You will receive instructions on your assigned certification day inside MiWAM. **Missing a certification can stop your payments** and may require a phone call to UIA to restart them.
+**Missing a certification can stop your payments.** If you get a notice saying you certified late around the November 2026 switch, answer it. UIA said it would review those cases one by one.
 
 ### Work Search Requirements
 
-Michigan generally requires most claimants to make at least **one work-search activity per week**, with details documented for each week, plus completion of **state-required reemployment activities** (such as registering on **Pure Michigan Talent Connect**). Many workers are also referred to a **Reemployment Services and Eligibility Assessment (RESEA)** appointment — attending is mandatory if you are scheduled.
+Since July 19, 2026, Michigan requires at least **three unique work searches each week**, up from one. You also need to complete **state-required reemployment activities** (such as registering on **Pure Michigan Talent Connect**). Many workers are also referred to a **Reemployment Services and Eligibility Assessment (RESEA)** appointment — attending is mandatory if you are scheduled.
 
 Keep a written log of every job-search activity: the date, employer name, position, contact method, and outcome. Save confirmation emails. UIA can audit your work search records months after your claim ends, and "I think I applied somewhere" is not a defense.
 
@@ -13415,12 +13307,12 @@ Your **weekly benefit amount (WBA)** in Michigan is based on the wages you earne
 
 Two important Michigan-specific points:
 
-- The **maximum weekly benefit amount** in Michigan was increased substantially in 2025 — Public Act 16 of 2025 raised the maximum from the long-standing $362 figure and set it on a path of further increases. **Check your monetary determination letter** for your exact WBA, and check UIA's current maximum on michigan.gov/uia before you budget.
+- The **maximum weekly benefit** is **$530** for claims filed in 2026 and **$614** for claims filed on or after January 1, 2027. State law also raises the dependent amount to **$26** each in 2027, for up to five dependents. The higher cap helps only if your best quarter paid more than about $12,900. A claim filed in 2026 stays under the 2026 limits.
 - The **maximum number of weeks** is **26 weeks** for new claims filed on or after April 2, 2025, restored from the 20-week cap that had been in place for over a decade. This is a meaningful improvement — but it is still finite, and you should treat your job search as urgent from day one.
 
 ### Tax Withholding
 
-Unemployment is **taxable income at the federal level**, and **Michigan also taxes unemployment benefits as state income**. When you set up your claim in MiWAM, choose to have **10% federal tax withheld** and **4.25% Michigan state tax withheld** if you can afford it. Otherwise, set money aside every two weeks — too many Michigan claimants are caught off guard at tax time by a bill they cannot pay.
+Unemployment is **taxable income at the federal level**, and **Michigan also taxes unemployment benefits as state income**. When you set up your claim in MiUI, choose to have **10% federal tax withheld** and **4.25% Michigan state tax withheld** if you can afford it. Otherwise, set money aside from each payment — too many Michigan claimants are caught off guard at tax time by a bill they cannot pay.
 
 ## Common Reasons Your Michigan Claim Gets Delayed or Denied
 
@@ -13428,7 +13320,7 @@ Most claim problems in Michigan fall into a few familiar buckets:
 
 - **Identity verification issues.** Mismatched names or addresses, expired IDs, and poor photo quality can pause a claim for weeks. Use a current, undamaged ID and follow on-screen instructions exactly.
 - **Reason-for-separation disputes.** If your employer reports you quit or were fired for misconduct, UIA will pause your claim and investigate. Respond to every notice — silence is treated as agreement with the employer.
-- **Missed certifications.** Skip a biweekly certification and your benefits stop. You may have to contact UIA to restart them.
+- **Missed certifications.** Skip a weekly certification and your benefits stop. You may have to contact UIA to restart them.
 - **Work search documentation.** If you cannot produce a log when asked, UIA can deny the affected weeks and recover any money already paid.
 - **Unreported earnings.** Cash work, gig income, side work, vacation pay, and severance can all affect your benefit amount. Report everything to avoid a fraud finding.
 - **Severance and separation pay.** Michigan treats severance as earnings in many cases. Continued salary or wages-in-lieu-of-notice can delay the start of your benefits, while a true lump-sum severance is sometimes treated differently. Always report it accurately.
@@ -13436,19 +13328,19 @@ Most claim problems in Michigan fall into a few familiar buckets:
 
 ## What to Do If Your Michigan Claim Is Denied
 
-A denial is not the end of the road. Michigan law gives you the right to a **protest and appeal** within strict deadlines — generally **30 calendar days** from the mail date on the determination. Missing that window can wipe out your right to challenge the decision.
+A denial is not the end of the road. Michigan law gives you the right to a **protest and appeal** within strict deadlines — generally **30 calendar days** from the mail date on the determination. UIA must **receive** it by then. A postmark is not enough. Missing that window can wipe out your right to challenge the decision.
 
 The path looks like this:
 
 1. **File a protest (redetermination request)** with UIA within 30 days. UIA will review and issue a redetermination.
 2. If you disagree with the redetermination, **appeal to the Michigan Office of Administrative Hearings and Rules (MOAHR)** for a hearing before an Administrative Law Judge (ALJ). The hearing is almost always by phone or video.
-3. If you lose at the ALJ stage, you can appeal further to the **Michigan Compensation Appellate Commission**, and then to **Circuit Court** in your county.
+3. If you lose at the ALJ stage, you can appeal further to the **Unemployment Insurance Appeals Commission**, and then to **Circuit Court** in your county.
 
 You can represent yourself, but Michigan UI hearings often turn on technical issues — what counts as misconduct connected with the work, whether your quit was for "good cause attributable to the employer," and how severance and earnings should be allocated. An employment attorney can make a real difference, especially at the ALJ hearing stage, where the factual record is built and most cases are won or lost.
 
 ## How BenefitsPath Can Help
 
-Filing for unemployment in Michigan is doable, but the stakes are high when rent, groceries, car payments, and utilities are stacking up. The combination of an unpaid waiting week, biweekly certification timing, identity verification challenges, and Michigan's history of contested overpayment cases leaves little room for error.
+Filing for unemployment in Michigan is doable, but the stakes are high when rent, groceries, car payments, and utilities are stacking up. The combination of a brand-new online system, weekly certifications, identity verification challenges, and Michigan's history of contested overpayment cases leaves little room for error.
 
 **Start with our free eligibility tool.** It walks through your situation in a few minutes and tells you whether you likely qualify for Michigan UI, how much you may receive, and what to watch for in your specific case.
 
@@ -13457,7 +13349,19 @@ Filing for unemployment in Michigan is doable, but the stakes are high when rent
 **Explore our other guides** for help understanding what to do if your employer contests your claim, how to handle an overpayment notice, how to navigate the appeals process step by step, and how severance interacts with unemployment benefits.
 
 Michigan's UI system is built to support workers in transition — but you have to know how to use it. BenefitsPath is here to help you move from confusion to a clear plan.
-    `.trim(),
+
+For more on the switch, read [what changed with MiUI, weekly payments and the $614 maximum](/articles/michigan-unemployment-changes-miui-weekly-payments-614-maximum-2027).
+
+## Sources
+
+- Michigan UIA, Unemployment Law Changes: https://www.michigan.gov/leo/bureaus-agencies/uia/law-changes
+- Michigan LEO, UIA enters new era with MiUI (November 9, 2026): https://www.michigan.gov/leo/news/2026/11/09/uia-enters-new-era-with-miui-a-modern-unemployment-system-for-workers-and-employers
+- Michigan Legislature, MCL 421.27: https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-421-27
+- Michigan UIA, claimant roadmap: https://www.michigan.gov/leo/bureaus-agencies/uia/tools/claimant-roadmap
+- Michigan UIA, protest and appeal rights: https://www.michigan.gov/leo/bureaus-agencies/uia/assets/protest-appeal-rights
+
+Checked December 26, 2026. Rules change, so confirm the details with your state agency.
+`.trim(),
   },
   {
     slug: 'how-to-file-unemployment-north-carolina-2026-guide',
@@ -13644,22 +13548,22 @@ North Carolina's UI program is built to support workers in transition — but yo
   },
   {
     slug: 'final-paycheck-laws-by-state-2026-guide',
-    title: 'Final Paycheck Laws by State: When Your Employer Must Pay You After Job Loss (2026 Guide)',
-    description: "Fired, laid off, or quit? Learn when your employer must pay your final wages in 2026, state-by-state deadlines, penalties for late paychecks, and how to recover unpaid wages.",
+    title: "Final Paycheck Laws by State: When Your Employer Must Pay You After Job Loss (2027 Guide)",
+    description: "Fired, laid off or quit? See how fast your employer must pay your final wages in your state, the penalties for late checks, and how to recover unpaid pay.",
     author: 'BenefitsPath Editorial Team',
     publishedAt: '2026-05-17',
-    updatedAt: '2026-05-17',
+    updatedAt: '2026-12-26',
     category: 'Workers Rights',
     tags: ['final paycheck laws', 'last paycheck', 'unpaid wages', 'wage theft', 'workers rights', 'employment law'],
     readTime: '13 min read',
     content: `
-## Final Paycheck Laws in 2026: When Your Employer Must Pay You After You Leave a Job
+## Final Paycheck Laws in 2027: When Your Employer Must Pay You After You Leave a Job
 
 The day you lose a job — whether you were laid off, fired, or you walked out on your own terms — your bills don't pause. Rent, groceries, the car payment, the phone bill, childcare: all of it keeps moving. The money your employer still owes you matters, and it usually needs to land in your account fast.
 
 Most workers don't realize that there are real, enforceable laws about **when** your last paycheck has to be paid. The rules vary widely from state to state, and they often depend on **how** your job ended. Some states require payment within hours of a firing. Others give the employer until the next regular payday. A few states even penalize employers who pay late — sometimes with a full day's wages for every day the check is delayed.
 
-This guide breaks down what every American worker needs to know about final paycheck laws in 2026: what counts as "final wages," how the rules differ by state, how to figure out your specific deadline, what to do if you don't get paid on time, and when it's time to file a wage claim or call an employment attorney.
+This guide breaks down what every American worker needs to know about final paycheck laws in 2027: what counts as "final wages," how the rules differ by state, how to figure out your specific deadline, what to do if you don't get paid on time, and when it's time to file a wage claim or call an employment attorney.
 
 ## What Counts as Your "Final Paycheck"
 
@@ -13703,6 +13607,10 @@ A handful of states require payment immediately or within 24 hours when an emplo
 - **Colorado:** Due **immediately** upon termination if the employer has the means to pay; otherwise within 6 hours of the start of the next business day.
 - **Massachusetts:** Due **on the day of discharge** when an employee is involuntarily terminated.
 - **Minnesota:** Due within **24 hours** of demand after an involuntary termination.
+- **Missouri:** Due **on the day of discharge** if you were fired.
+- **Utah:** Due within **24 hours** if you were fired.
+- **Connecticut and Washington, D.C.:** Due by the **next business or working day** if you were fired.
+- **Hawaii:** Due immediately, or by the next working day, if you were fired; next payday if you quit.
 - **Montana:** Due **immediately** for fired workers; within 15 days or the next payday (whichever is sooner) if you quit.
 
 If you live in one of these states and you weren't handed a check on your way out, the law is on your side fast.
@@ -13711,18 +13619,19 @@ If you live in one of these states and you weren't handed a check on your way ou
 
 Many states require the final paycheck within 72 hours, a week, or a similar short window:
 
-- **Arizona:** Within 7 working days or the next regular payday, whichever is sooner, for fired employees.
-- **Hawaii:** Immediately if discharged; next payday if you quit.
+- **Alaska:** Within 3 working days if you were fired.
+- **Arizona:** Within 7 working days or by the end of the next regular pay period, whichever is sooner, for fired employees.
 - **Illinois:** At the time of separation if possible, but no later than the next regular payday.
-- **Nevada:** Within 3 days of termination for fired employees; next payday for those who quit.
+- **Nevada:** Due immediately for fired employees, with a short grace period of about 3 days before penalties.
+- **New Hampshire and Vermont:** Within 72 hours if you were fired.
 - **New Mexico:** Within 5 days for involuntary terminations involving fixed wages; within 10 days for variable wages (commissions, piece rate).
-- **Oregon:** End of the next business day if fired; immediately if mutual separation; final paycheck due on the last day if you quit with at least 48 hours' notice.
+- **Oregon:** End of the next business day if fired; final paycheck due on the last day if you quit with at least 48 hours' notice.
 - **Texas:** Within 6 days of discharge for involuntary terminations; next regular payday for quits.
 - **Washington:** Next regular payday for all separations, but final wages cannot be held past the established payday.
 
 ### Next-Payday States (Most Common)
 
-In many states, employers can pay your final wages on the next regularly scheduled payday regardless of how the job ended. These include states like **Florida, Georgia, Alabama, Mississippi, South Carolina, North Carolina, Pennsylvania, Virginia, Tennessee, Wisconsin, Ohio, Indiana, Missouri, Iowa, Kansas, Oklahoma, Arkansas**, and many others.
+In many states, employers can pay your final wages on the next regularly scheduled payday regardless of how the job ended. These include states like **Florida, Georgia, Alabama, Mississippi, South Carolina, North Carolina, Pennsylvania, Virginia, Tennessee, Wisconsin, Ohio, Indiana, Iowa, Kansas, Oklahoma, Arkansas**, and many others.
 
 If your state follows the next-payday rule, watch the calendar. If payday is two weeks out, that is generally the latest your employer can legally pay you. They are not allowed to push past it.
 
@@ -13823,20 +13732,27 @@ A late or short final paycheck is one of the most common — and most fixable �
 
 The bottom line: the day after your job ends, you should know exactly when your final paycheck is legally due, exactly what should be on it, and exactly what to do if it isn't right. The law gives you real protection — BenefitsPath is here to help you use it.
 
-    `.trim(),
+## Sources
+
+- Careerminds, final paycheck laws by state (December 9, 2026): https://careerminds.com/blog/final-paycheck-laws-by-state
+- Nolo, final paycheck chart with state statutes: https://www.nolo.com/legal-encyclopedia/final-paycheck-employee-rights-chart-29882.html
+- Texas Workforce Commission, final pay: https://efte.twc.texas.gov/final_pay_severance_benefits.html
+
+Checked December 26, 2026. Rules change, so confirm the details with your state agency.
+`.trim(),
   },
   {
     slug: 'workplace-retaliation-legal-rights-how-to-prove-it-2026',
-    title: 'Workplace Retaliation: Your Legal Rights and How to Prove a Claim (2026 Guide)',
-    description: "Punished at work after reporting harassment, discrimination, or wage theft? Learn what counts as illegal retaliation, how to prove it, and how to fight back in 2026.",
+    title: "Workplace Retaliation: Your Legal Rights and How to Prove a Claim (2027 Guide)",
+    description: "Punished at work after reporting harassment, discrimination or wage theft? See what counts as illegal retaliation, the filing deadlines, and how to prove it.",
     author: 'BenefitsPath Editorial Team',
     publishedAt: '2026-05-19',
-    updatedAt: '2026-05-19',
+    updatedAt: '2026-12-26',
     category: 'Workers Rights',
     tags: ['workplace retaliation', 'retaliation lawsuit', 'EEOC', 'protected activity', 'whistleblower rights', 'employment law'],
     readTime: '11 min read',
     content: `
-## What Workplace Retaliation Really Looks Like in 2026
+## What Workplace Retaliation Really Looks Like
 
 You did the right thing. You reported a manager who was harassing a coworker. You asked for the overtime pay you were owed. You filed a workers' comp claim after an injury on the job. You spoke up about safety problems on the floor. And then — almost overnight — things changed. Your schedule got worse. Your manager started writing you up for things that used to be fine. The promotion you were promised quietly disappeared. Or maybe you were fired outright with a vague explanation that didn't add up.
 
@@ -13844,7 +13760,7 @@ This pattern has a name: **workplace retaliation**. And in most cases, it is **i
 
 Retaliation is one of the most common — and most under-reported — problems in American workplaces. According to data from the U.S. Equal Employment Opportunity Commission (EEOC), retaliation charges now make up more than half of all workplace discrimination complaints filed each year. That number keeps climbing because workers are learning what many employers hoped they would not: the law protects you when you speak up.
 
-This guide explains what counts as illegal retaliation in 2026, what evidence actually wins these cases, the deadlines you have to act, and what to do if you think you are being targeted right now.
+This guide explains what counts as illegal retaliation, what evidence actually wins these cases, the deadlines you have to act, and what to do if you think you are being targeted right now.
 
 ## What Counts as "Retaliation" Under the Law
 
@@ -13929,8 +13845,8 @@ It is tempting to confront a retaliating supervisor head-on. Resist. Stay profes
 
 Retaliation claims have **short clocks**. Common deadlines include:
 
-- **EEOC charges** (discrimination-based retaliation): 180 days from the adverse action — extended to **300 days** in most states that also have their own civil rights agencies.
-- **OSHA whistleblower complaints**: as short as **30 days** for some statutes, up to **180 days** for others, depending on the law involved.
+- **EEOC charges** (discrimination-based retaliation): 180 days from the adverse action — extended to **300 days** if a state or local agency enforces a law against the same kind of discrimination. The clock keeps running while you go through an internal grievance or mediation. Federal employees generally have only **45 days** to contact an EEO counselor.
+- **OSHA whistleblower complaints**: as short as **30 days** for some laws (such as the Clean Air Act and Safe Drinking Water Act) and **180 days** for others (such as Sarbanes-Oxley and the Surface Transportation Assistance Act).
 - **Wage and hour retaliation under the FLSA**: typically **2 years**, or 3 years for willful violations — but state deadlines can be shorter or longer.
 - **State whistleblower and public-policy claims**: vary widely, often **1–3 years**.
 
@@ -13956,16 +13872,23 @@ Retaliation cases are not DIY work. They turn on tight deadlines, specific legal
 [BenefitsPath](https://www.benefitspath.org) helps unemployed and mistreated workers connect with employment attorneys in their state — many of whom offer free initial consultations. If you have been fired or pushed out, our [eligibility tool](https://www.benefitspath.org/unemployment-benefits-calculator) can also help you understand whether you qualify for unemployment benefits while you figure out next steps. And if you're not sure how to file in your state, our [state-by-state guides](https://www.benefitspath.org/articles) walk you through the process step by step.
 
 Speaking up shouldn't cost you your job. When it does, the law is on your side — but only if you act in time.
-    `.trim(),
+
+## Sources
+
+- EEOC, Time Limits for Filing a Charge: https://www.eeoc.gov/node/24187
+- OSHA, whistleblower filing deadlines (OSHA 3638): https://www.osha.gov/Publications/OSHA3638.pdf
+
+Checked December 26, 2026. Rules change, so confirm the details with your state agency.
+`.trim(),
   },
 
   {
     slug: 'what-to-do-when-unemployment-benefits-run-out-2026',
-    title: 'What to Do When Your Unemployment Benefits Run Out: A 2026 Survival Guide',
-    description: "Your unemployment benefits are ending — here's what to do next. 2026 guide to extensions, SNAP, Medicaid, rental help, debt options, and finding work fast.",
+    title: "What to Do When Your Unemployment Benefits Run Out: A 2027 Survival Guide",
+    description: "Unemployment benefits ending? See whether any extension is open right now, what SNAP pays in 2027, and how to get help with rent, health coverage and bills.",
     author: 'BenefitsPath Editorial Team',
     publishedAt: '2026-05-20',
-    updatedAt: '2026-05-20',
+    updatedAt: '2026-12-26',
     category: 'Unemployment Benefits',
     tags: ['unemployment benefits running out', 'unemployment extensions', 'after unemployment runs out', 'financial assistance unemployment', 'SNAP after unemployment', 'job loss help'],
     readTime: '13 min read',
@@ -13974,7 +13897,7 @@ Speaking up shouldn't cost you your job. When it does, the law is on your side �
 
 If you are watching your last few unemployment payments arrive and you still do not have a job lined up, you are not alone — and you are not out of options. State unemployment benefits typically last about **26 weeks**, though that number ranges from as little as 12 weeks in a few states to 30 weeks in others. When those weeks are up, the deposits stop, but rent, groceries, insurance, and car payments do not.
 
-This guide walks through exactly what to do as your benefits wind down: how to confirm what you have left, whether any extensions exist in 2026, what other government and nonprofit programs can fill the gap, how to protect your credit, and how to get back into work without taking the first bad offer that lands in your inbox. It is written for people who are scared, tired, and looking at a calendar — not for policy wonks.
+This guide walks through exactly what to do as your benefits wind down: how to confirm what you have left, whether any extensions exist right now, what other government and nonprofit programs can fill the gap, how to protect your credit, and how to get back into work without taking the first bad offer that lands in your inbox. It is written for people who are scared, tired, and looking at a calendar — not for policy wonks.
 
 ## Step 1: Confirm Exactly How Many Weeks You Have Left
 
@@ -13991,11 +13914,11 @@ Most states also impose a **benefit year**, usually 52 weeks from the date you f
 
 ## Step 2: Check for Any Available Extensions
 
-After the federal pandemic-era programs (PUA, PEUC, FPUC) ended in 2021, most American workers no longer have access to additional federal unemployment weeks. But a few state and conditional federal options still exist in 2026.
+After the federal pandemic-era programs (PUA, PEUC, FPUC) ended in 2021, most American workers no longer have access to additional federal unemployment weeks. But a few state and conditional federal options still exist.
 
 ### Extended Benefits (EB)
 
-The federal-state **Extended Benefits** program adds up to **13 or 20 additional weeks** of benefits, but only when a state's unemployment rate crosses specific triggers. EB rarely activates in healthy labor markets. To check whether your state has triggered EB:
+The federal-state **Extended Benefits** program adds up to **13 or 20 additional weeks** of benefits, but only when a state's unemployment rate crosses specific triggers. EB rarely activates in healthy labor markets. **As of the week ending December 5, 2026, no state had Extended Benefits turned on**, according to the U.S. Department of Labor. That can change, so check again if your state's unemployment rate is climbing:
 
 - Visit your state UI website's "extensions" or "EB" page
 - Check the U.S. Department of Labor's weekly trigger notice (search "DOL EB trigger notice")
@@ -14005,7 +13928,7 @@ If EB is active, **you do not need to apply separately** — your state will usu
 
 ### Disaster Unemployment Assistance (DUA)
 
-If your job loss was tied to a federally declared disaster (hurricane, flood, wildfire, or similar), you may qualify for **Disaster Unemployment Assistance** for up to 26 weeks beyond your regular benefits. Apply through your state UI agency.
+If your job loss was tied to a federally declared disaster (hurricane, flood, wildfire, or similar), you may qualify for **Disaster Unemployment Assistance**. It is generally for people who cannot get regular unemployment, and it covers weeks of unemployment up to 26 weeks after the disaster was declared. It does not add 26 weeks on top of regular benefits. Apply through your state UI agency.
 
 ### State-Specific Extensions
 
@@ -14017,7 +13940,7 @@ The two programs most people miss when their unemployment ends are the two that 
 
 ### SNAP / Food Assistance
 
-In 2026, the average SNAP household receives roughly **$200–$400 per month** in food benefits. Eligibility depends on household size and income — and once your unemployment ends, your income drops, which usually opens the door. Key facts:
+From October 2026 through September 2027, the most SNAP pays in the 48 states and D.C. is **$306 a month for one person, $562 for two and $1,023 for four**. Many households get less, because the amount depends on income. Eligibility depends on household size and income — and once your unemployment ends, your income drops, which usually opens the door. Key facts:
 
 - You can apply online at your state's human services or social services website
 - Most states require an interview, but it is usually by phone
@@ -14040,7 +13963,7 @@ A roof is the most important thing to protect. The good news is that several pro
 
 ### Emergency Rental Assistance
 
-Many cities and counties still run **Emergency Rental Assistance Programs (ERAP)** funded by leftover federal and state housing dollars. These programs can cover **back rent, future rent, and utilities** if you can document a financial hardship. Search "[your county] emergency rental assistance 2026" or call **2-1-1** — the United Way's nationwide social services hotline.
+Many cities and counties still run **Emergency Rental Assistance Programs (ERAP)** funded by leftover federal and state housing dollars. These programs can cover **back rent, future rent, and utilities** if you can document a financial hardship. Search "[your county] emergency rental assistance" or call **2-1-1** — the United Way's nationwide social services hotline.
 
 ### Talk to Your Landlord Early
 
@@ -14082,7 +14005,7 @@ If you were laid off, say so. If you were fired, explain it cleanly and move on.
 
 Unemployment benefits are taxable at the federal level and in most states. When your benefits end, **download your 1099-G** from the state UI portal and save it. If federal taxes were not withheld during your claim, you may owe money in April — set aside what you can, and look into IRS payment plans early.
 
-Some states (such as California, New Jersey, Pennsylvania, Virginia, and Oregon) do **not** tax unemployment at the state level, but the federal IRS still does. If 2025 was a partial-year job loss, you may also qualify for credits like the **Earned Income Tax Credit (EITC)** that you have never received before. A free **VITA** (Volunteer Income Tax Assistance) site can do your return at no cost.
+Some states (such as California, New Jersey, Pennsylvania, Virginia, and Montana) do **not** tax unemployment at the state level, but the federal IRS still does. If you worked for only part of 2026, you may also qualify for credits like the **Earned Income Tax Credit (EITC)** that you have never received before. A free **VITA** (Volunteer Income Tax Assistance) site can do your return at no cost.
 
 ## Step 8: Think About Whether to File a New Claim
 
@@ -14101,6 +14024,10 @@ If your benefits ran out because of a denial, a delayed appeal, an overpayment n
 
 Most employment lawyers offer **free initial consultations**, and many work on contingency, meaning you pay nothing unless you recover money. The earlier they get involved, the more they can do.
 
+## If Your Benefit Year Ends in Early 2027
+
+Do not assume you are finished. Once your 52-week benefit year ends, you can file a **new claim** if you earned enough since the last one. For claims filed from January through March 2027, states generally look at wages from October 1, 2025 through September 30, 2026. If you worked at all in that window, it is worth filing.
+
 ## How BenefitsPath Can Help
 
 Running out of unemployment is one of the scariest financial moments most people will ever face. You do not have to navigate it alone.
@@ -14108,7 +14035,14 @@ Running out of unemployment is one of the scariest financial moments most people
 [BenefitsPath](https://www.benefitspath.org) helps unemployed Americans understand what they qualify for and where to turn next. Our [eligibility tool](https://www.benefitspath.org/unemployment-benefits-calculator) can confirm whether you are eligible for a new unemployment claim or extension based on your situation. Our [state-by-state guides](https://www.benefitspath.org/articles) walk you through filing or refiling in your specific state, and our [attorney directory](https://www.benefitspath.org/attorneys) connects you with employment lawyers in your state who handle denials, overpayments, appeals, and wrongful termination cases — many of whom offer free initial consultations.
 
 When the checks stop, the most important thing is to keep moving — one phone call, one application, one program at a time. The benefits system is only one safety net. There are others, and most of them are quietly waiting for you to ask.
-    `.trim(),
+
+## Sources
+
+- U.S. Department of Labor, weekly unemployment claims release (December 2026): https://www.dol.gov/ui/data.pdf
+- USDA, SNAP fiscal year 2027 cost-of-living adjustments: https://www.usda.gov/sites/default/files/guidance-documents/fna.snap-cola2027.pdf
+
+Checked December 26, 2026. Rules change, so confirm the details with your state agency.
+`.trim(),
   },
 
   {
@@ -14846,28 +14780,28 @@ If you are over 40 and the math of your layoff does not add up, do not sign anyt
 
   {
     slug: 'refusing-job-offer-while-on-unemployment-suitable-work-2026',
-    title: "Can You Turn Down a Job Offer on Unemployment? Suitable Work Rules in 2026",
-    description: "Worried about losing benefits if you say no to a job? Learn what 'suitable work' means in 2026, when you can legally refuse a job offer, and how to document your decision.",
+    title: "Can You Turn Down a Job Offer on Unemployment? Suitable Work Rules in 2027",
+    description: "Worried about losing benefits if you say no to a job? See what 'suitable work' means in 2027, when you can refuse an offer, and how to document your reason.",
     author: 'BenefitsPath Editorial Team',
     publishedAt: '2026-05-27',
-    updatedAt: '2026-05-27',
+    updatedAt: '2026-12-26',
     category: 'Unemployment Eligibility',
     tags: ['suitable work', 'refusing job offer', 'unemployment eligibility', 'job offer rules', 'workers rights', 'weekly certification'],
     readTime: '12 min read',
     content: `
-## Refusing a Job Offer While on Unemployment: What You Need to Know in 2026
+## Refusing a Job Offer While on Unemployment: What You Need to Know in 2027
 
 You filed for unemployment, you have been certifying every week, and now a job offer lands in your inbox. The pay is lower than your last job, the commute is brutal, or the role is nothing like what you trained to do. The first question almost every claimant asks is the same: **"If I say no, will I lose my unemployment?"**
 
 The short answer is: **it depends on whether the job counts as "suitable work" under your state's rules.** Federal and state unemployment law has a long-standing concept that protects claimants from being forced to take just any job — but that protection narrows the longer you are unemployed, and the line between a legitimate refusal and a disqualifying one is not always obvious.
 
-This guide walks through how the "suitable work" doctrine works in 2026, when you can safely turn down a job offer without losing benefits, when you cannot, and how to document your decision so a state auditor cannot use it against you later.
+This guide walks through how the "suitable work" doctrine works in 2027, when you can safely turn down a job offer without losing benefits, when you cannot, and how to document your decision so a state auditor cannot use it against you later.
 
 ## Why This Question Matters More Than Most Claimants Realize
 
 Unemployment insurance is not a no-strings-attached check. To collect benefits in nearly every state, you have to be **able to work, available for work, and actively seeking work** each week. Tucked inside the "available for work" requirement is another rule: if a suitable job is offered to you and you refuse it without good cause, the state can stop your benefits.
 
-In 2026, state agencies are paying closer attention to job refusals than they did during the pandemic-era waivers. Employer-reported refusals — when a hiring manager tells the state agency that a claimant turned down an offer or did not show up for an interview — are one of the most common triggers for an eligibility review. Some states even let employers submit refusals directly through the same portal they use to contest claims.
+State agencies are paying closer attention to job refusals than they did during the pandemic-era waivers. Employer-reported refusals — when a hiring manager tells the state agency that a claimant turned down an offer or did not show up for an interview — are one of the most common triggers for an eligibility review. Some states even let employers submit refusals directly through the same portal they use to contest claims.
 
 A confirmed refusal of suitable work can lead to:
 
@@ -14902,7 +14836,7 @@ Those three federal protections cannot be overridden by state law. Beyond them, 
 
 This is the part that surprises most claimants. In your first weeks of unemployment, you generally have the right to look for and accept work that matches your prior job — same occupation, similar pay, comparable hours. As your unemployment stretches on, the definition of "suitable" gradually expands to include lower-paying and less-related work.
 
-The exact timeline varies by state, but the general pattern in 2026 looks like this:
+The exact timeline varies by state, but the general pattern looks like this:
 
 ### Weeks 1–4: Customary Occupation Standard
 
@@ -14916,13 +14850,13 @@ Around the second month, many state agencies expect you to start considering rel
 
 Once you have been collecting for several months, most states expect you to accept any job that is **safe, legal, within your physical and mental ability, and pays at or above prevailing wages for similar work in your area** — even if it is well outside your prior field or below your old pay.
 
-Some states publish a specific "wage floor" that drops with the length of your claim. For example, in the first weeks you may not be required to take work paying less than 90 percent of your prior wage, with that percentage dropping to 75 percent, then 65 percent, then to the prevailing wage for the local labor market the longer you remain on benefits.
+Some states publish a specific "wage floor" that drops with the length of your claim. **New York** is a clear example. After you have received **10 full weeks of benefits**, suitable work widens to include any job you are capable of doing, as long as it pays the prevailing wage and at least **80 percent of your high-quarter base-period wages**. New York also treats one hour of travel by private transportation as a reasonable distance.
 
 The takeaway: a refusal that is clearly safe in week three may put your benefits at risk in week twenty.
 
 ## When You Can Generally Refuse a Job Offer Without Losing Benefits
 
-While every case is fact-specific, the following refusals are usually defensible across most states in 2026.
+While every case is fact-specific, the following refusals are usually defensible across most states.
 
 ### 1. The Pay Is Substantially Below Prevailing Wages
 
@@ -14950,7 +14884,7 @@ States vary on this, but most consider a one-way commute over **one hour or 50 m
 
 ## When You Cannot Safely Refuse — and What Counts as "Refusal"
 
-Refusals that are most likely to disqualify you in 2026 include:
+Refusals that are most likely to disqualify you include:
 
 - **Turning down work in your usual field at or near prevailing wages**, after you have been on benefits long enough for the suitable-work standard to broaden
 - **Refusing a recall** from your former employer, especially if you were temporarily laid off and your employer can show you were expected to return
@@ -14987,7 +14921,7 @@ If the agency rules against you and disqualifies you, you have the right to appe
 
 ## Special Situations Worth Calling Out
 
-A few common scenarios in 2026 have their own wrinkles.
+A few common scenarios have their own wrinkles.
 
 ### Remote vs. In-Person Offers
 
@@ -15012,7 +14946,14 @@ Suitable work rules are written in plain enough English that you can usually tel
 [BenefitsPath](https://www.benefitspath.org) helps unemployed Americans understand their rights, estimate the unemployment benefits they qualify for, and connect with employment attorneys who handle real cases for real workers. Our [eligibility tool](https://www.benefitspath.org/unemployment-benefits-calculator) gives you a quick estimate of your weekly benefit so you can weigh an offer against what you actually receive on unemployment. Our [articles library](https://www.benefitspath.org/articles) walks through related questions like [how to prepare for an unemployment phone interview](https://www.benefitspath.org/articles/unemployment-phone-interview-how-to-prepare-2026), [what to do if your employer contests your claim](https://www.benefitspath.org/articles/employer-contests-unemployment-claim-what-to-do), and [how to appeal an unemployment denial](https://www.benefitspath.org/articles/how-to-appeal-unemployment-denial-2026-guide). And our [attorney directory](https://www.benefitspath.org/attorneys) connects you with experienced employment lawyers who can review your situation, often through a free initial consultation.
 
 If you have been told you refused suitable work, do not assume the case is closed. The standard is fact-specific, the deadlines are short, and a calm, well-documented response — backed by the right legal help when you need it — is often enough to keep your benefits intact.
-    `.trim(),
+
+## Sources
+
+- New York State Department of Labor, work search requirements: https://dol.ny.gov/services/ui/wsr
+- New York State Department of Labor, work search FAQ (P812): https://dol.ny.gov/p812-work-search-requirement-faqs
+
+Checked December 26, 2026. Rules change, so confirm the details with your state agency.
+`.trim(),
   },
 
   {
@@ -15179,22 +15120,22 @@ If you have separated within the last 18 months and have not filed for UCX yet, 
   },
   {
     slug: 'snap-food-stamps-after-job-loss-2026-guide',
-    title: 'How to Get SNAP Food Stamps After Losing Your Job: 2026 Eligibility and Application Guide',
-    description: "Lost your job? Learn how SNAP food stamps work in 2026: who qualifies, how unemployment benefits count, expedited 7-day benefits, and how to apply.",
+    title: "How to Get SNAP Food Stamps After Losing Your Job: 2027 Eligibility and Application Guide",
+    description: "Lost your job? See the 2027 SNAP income limits and maximum benefits, the work rules that exempt people on unemployment, and how to get food help in 7 days.",
     author: 'BenefitsPath Editorial Team',
     publishedAt: '2026-05-29',
-    updatedAt: '2026-05-29',
+    updatedAt: '2026-12-26',
     category: 'Food Assistance',
     tags: ['SNAP', 'food stamps', 'food assistance after job loss', 'EBT', 'expedited SNAP', 'unemployment benefits'],
     readTime: '11 min read',
     content: `
-## SNAP Food Stamps After a Job Loss: What Unemployed Americans Need to Know in 2026
+## SNAP Food Stamps After a Job Loss: What Unemployed Americans Need to Know in 2027
 
 When a paycheck stops, the grocery bill does not. Rent and utilities tend to dominate the panic in the first weeks of unemployment, but food costs are usually the next thing that breaks the budget — and the one most people are slowest to ask for help with. The **Supplemental Nutrition Assistance Program (SNAP)**, still widely known as food stamps, is the federal safety net designed to bridge exactly this gap.
 
-SNAP is run by the U.S. Department of Agriculture (USDA) but administered by your **state** through the same kind of human services agency that handles Medicaid, TANF, and child care assistance. In 2026, every state and the District of Columbia operates a SNAP program, and benefits are loaded each month onto an **Electronic Benefits Transfer (EBT) card** that works like a debit card at grocery stores, farmers' markets, and many online retailers.
+SNAP is run by the U.S. Department of Agriculture (USDA) but administered by your **state** through the same kind of human services agency that handles Medicaid, TANF, and child care assistance. Every state and the District of Columbia operates a SNAP program, and benefits are loaded each month onto an **Electronic Benefits Transfer (EBT) card** that works like a debit card at grocery stores, farmers' markets, and many online retailers.
 
-This guide walks through how SNAP works for unemployed workers in 2026 — who qualifies, how unemployment benefits affect eligibility, what counts as income and what does not, how to apply, and how to get **expedited benefits** within seven days if your situation is urgent.
+This guide walks through how SNAP works for unemployed workers in 2027 — who qualifies, how unemployment benefits affect eligibility, what counts as income and what does not, how to apply, and how to get **expedited benefits** within seven days if your situation is urgent.
 
 ## Who Qualifies for SNAP After a Job Loss
 
@@ -15208,17 +15149,29 @@ A SNAP "household" is the people who live together and **buy and prepare food to
 
 For most households, gross monthly income must be **at or below 130% of the federal poverty level**, and net income (after allowed deductions) must be **at or below 100%**. Households that include an elderly (60+) or disabled member often skip the gross test and only have to meet the net test.
 
-The exact dollar limits change each October when USDA updates the poverty guidelines. Your state SNAP page will show the current numbers for your household size. A working rule of thumb in 2026: a household of one usually qualifies if gross income is under roughly $1,600 per month; a household of four usually qualifies if gross income is under roughly $3,400 per month. These are rules of thumb only — your state's actual limit governs.
+The exact dollar limits change each October when USDA updates the poverty guidelines. Your state SNAP page will show the current numbers for your household size. From October 1, 2026 through September 30, 2027, the gross income limit in the 48 states and D.C. is **$1,729 a month for one person** and **$3,575 for a household of four**. Some states use higher limits, and Alaska and Hawaii have their own.
+
+The most SNAP pays each month in the 48 states and D.C. is:
+
+- **1 person:** $306
+- **2 people:** $562
+- **3 people:** $808
+- **4 people:** $1,023
+- **5 people:** $1,217
+
+Most households get less than the maximum, because the amount depends on income.
 
 ### The Asset (Resource) Test
 
-Many states have **broad-based categorical eligibility**, which effectively waives the asset test for most applicants. In states that still apply it, the standard limits are around $3,000 in countable resources for most households and around $4,500 for households with a member who is elderly or disabled. **Your home and your primary vehicle do not count.** Retirement accounts (401(k), IRA), most pensions, and education savings plans usually do not count either.
+Many states have **broad-based categorical eligibility**, which effectively waives the asset test for most applicants. In states that still apply it, the standard limits are $3,000 in countable resources for most households and $4,750 for households with a member who is 60 or older or disabled. **Your home and your primary vehicle do not count.** Retirement accounts (401(k), IRA), most pensions, and education savings plans usually do not count either.
 
 ### Work Requirements and ABAWDs
 
-Adults aged 18–54 who are physically and mentally fit, are not raising a child under 18 in their home, and are not otherwise exempt fall into a category SNAP calls **ABAWDs — Able-Bodied Adults Without Dependents**. ABAWDs can only get SNAP for 3 months in any 3-year period unless they meet a work requirement — generally 80 hours per month of work, training, or qualifying volunteer activity.
+The rules got stricter under a 2025 law. Adults aged **18 to 64** who are able to work, do not have a **child under 14** in their SNAP household, and are not otherwise exempt fall into a category SNAP calls **ABAWDs — Able-Bodied Adults Without Dependents**. ABAWDs can only get SNAP for 3 months in any 3-year period unless they meet a work requirement — generally 80 hours per month of work, training, or qualifying volunteer activity.
 
-The important news for unemployed workers: **registering for unemployment, doing your weekly job search, and participating in SNAP Employment & Training programs all generally count** toward this requirement. Many states also waive ABAWD rules in counties with high unemployment. If you are unsure, apply anyway — your caseworker will tell you whether the rule applies in your county.
+**If you get unemployment benefits, or have applied for them, you are generally exempt from this time limit.** State agencies including Minnesota, Washington and D.C. list that exemption. Bring proof of your claim and tell your caseworker.
+
+The exemption can end when your unemployment does, so ask what you need to do next before your last payment. Veterans, people without housing and young adults who aged out of foster care no longer get an automatic exemption. Area waivers are also much rarer than they used to be.
 
 ## How Unemployment Benefits Affect Your SNAP Application
 
@@ -15338,7 +15291,16 @@ Unemployment insurance pays the bills while you look for the next job, but it is
 [BenefitsPath](https://www.benefitspath.org) helps unemployed Americans understand the full picture of benefits they may qualify for, not just unemployment insurance. Our [unemployment benefits calculator](https://www.benefitspath.org/unemployment-benefits-calculator) gives you a fast read on your weekly UI benefit so you can plug a realistic number into your SNAP application. Our [articles library](https://www.benefitspath.org/articles) walks through the related programs and decisions that come up in the same weeks — including [COBRA health insurance after job loss](https://www.benefitspath.org/articles/cobra-health-insurance-after-job-loss-2026-guide), [what to do when unemployment benefits run out](https://www.benefitspath.org/articles/what-to-do-when-unemployment-benefits-run-out-2026), and [how to negotiate a severance package](https://www.benefitspath.org/articles/how-to-negotiate-severance-package-after-layoff-2026-guide). And if a benefits denial — SNAP, unemployment, or otherwise — stems from an employment dispute like wrongful termination or misclassification, our [attorney directory](https://www.benefitspath.org/attorneys) connects you with experienced employment lawyers who handle these cases.
 
 If you have not yet applied for SNAP, the next step is to search **"SNAP apply [your state]"**, start the application today, and ask explicitly for **expedited processing** if your savings are close to zero. Your application date sets your benefit start date — so even a partial application filed today is worth more than a perfect application filed in two weeks.
-    `.trim(),
+
+## Sources
+
+- USDA, SNAP fiscal year 2027 cost-of-living adjustments: https://www.usda.gov/sites/default/files/guidance-documents/fna.snap-cola2027.pdf
+- USDA, changes to the SNAP time limit exceptions: https://www.fns.usda.gov/snap/obbb-abawd-exemptions-implementation
+- Minnesota DCYF, SNAP work rules: https://dcyf.mn.gov/news/snap-work-rules-time-limit-reset-jan-1-2026
+- D.C. Department of Human Services, SNAP work requirements: https://dhs.dc.gov/page/snap-work-requirements
+
+Checked December 26, 2026. Rules change, so confirm the details with your state agency.
+`.trim(),
   },
   {
     slug: 'health-insurance-marketplace-after-job-loss-aca-subsidies-2026',
@@ -15631,11 +15593,11 @@ The most important thing to do this week is **file your UCFE claim** in the stat
 
   {
     slug: '401k-after-job-loss-rollover-cash-out-leave-it-2026-guide',
-    title: '401(k) After Job Loss: Rollover, Cash Out, or Leave It? (2026 Guide)',
+    title: "401(k) After Job Loss: Rollover, Cash Out, or Leave It? (2027 Guide)",
     description: "Lost your job? Learn what to do with your old 401(k) - leave it, roll to an IRA, move to a new employer, or cash out - and how to avoid IRS penalties.",
     author: 'BenefitsPath Editorial Team',
     publishedAt: '2026-06-03',
-    updatedAt: '2026-06-03',
+    updatedAt: '2026-12-26',
     category: 'Job Loss Finance',
     tags: ['401k after job loss', 'retirement rollover', 'IRA rollover', 'early withdrawal penalty', '401k options', 'job loss finances'],
     readTime: '11 min read',
@@ -15652,7 +15614,7 @@ When you separate from an employer, the plan administrator (Fidelity, Vanguard, 
 
 ### Option 1: Leave It in the Old Plan
 
-If your **vested balance is at least $7,000**, federal law lets you keep the account exactly where it is. You stop contributing, but the money keeps growing tax-deferred. You give up nothing in investment terms, and the account stays protected by **ERISA** — federal pension law that shields it from most creditors and lawsuits.
+If your **vested balance is more than $7,000**, federal law lets you keep the account exactly where it is. You stop contributing, but the money keeps growing tax-deferred. You give up nothing in investment terms, and the account stays protected by **ERISA** — federal pension law that shields it from most creditors and lawsuits.
 
 This is often the right call when:
 
@@ -15660,11 +15622,11 @@ This is often the right call when:
 - You are between jobs and want time to think before moving the money.
 - You expect to retire between **ages 55 and 59½** — a 401(k) you separate from at age 55 or later qualifies for the **Rule of 55**, which lets you take penalty-free withdrawals years earlier than an IRA would allow.
 
-The catch: balances **under $7,000** can be **force-cashed-out** by your old employer. Balances between **$1,000 and $7,000** are typically rolled into a default IRA chosen by the plan, usually in a low-yield money market fund. Balances **under $1,000** can be mailed to you as a check — and that check is a taxable distribution unless you roll it over fast.
+The catch: balances of **$7,000 or less** can be **force-cashed-out** by your old employer. Balances between **$1,000 and $7,000** are typically rolled into a default IRA chosen by the plan, usually in a low-yield money market fund. Balances **under $1,000** can be mailed to you as a check — and that check is a taxable distribution unless you roll it over fast.
 
 ### Option 2: Roll It Into Your New Employer's 401(k)
 
-If you have already lined up a new job, most employer plans accept incoming rollovers. This keeps your retirement money in one place, preserves ERISA protections, and lets you keep using the higher **401(k) contribution limit** ($23,000+ in 2026, plus catch-up amounts for workers 50 and older) instead of the lower IRA limit.
+If you have already lined up a new job, most employer plans accept incoming rollovers. This keeps your retirement money in one place, preserves ERISA protections, and lets you keep using the higher **401(k) contribution limit** ($25,500 in 2027, plus an $8,500 catch-up for most workers 50 and older) instead of the lower IRA limit ($7,500 in 2027).
 
 Ask your new HR or benefits administrator for a **rollover packet**. You will need:
 
@@ -15687,7 +15649,7 @@ Why people choose an IRA rollover:
 The trade-offs to know about:
 
 - You **lose the Rule of 55** — IRA withdrawals before age 59½ are subject to a **10% early withdrawal penalty** unless one of a narrow set of exceptions applies.
-- You lose the slightly stronger ERISA creditor protection — IRAs are still protected in bankruptcy up to roughly $1.5 million, but state-level lawsuit protection varies.
+- You lose the slightly stronger ERISA creditor protection — IRAs are still protected in bankruptcy up to a cap of more than $1.5 million that is adjusted every few years, but state-level lawsuit protection varies.
 - You cannot take a **401(k) loan** against an IRA. (You also cannot take a loan from a former employer's 401(k) — loans require active employment.)
 
 ### Option 4: Cash It Out
@@ -15738,7 +15700,7 @@ If you are weighing a cash-out against missed rent, eviction, or medical debt, w
 
 ## Roth 401(k)s Follow Different Rules
 
-If your old plan included a **Roth 401(k)** balance, the contributions you made (after-tax) are already yours — they come out tax-free and penalty-free at any age. The **growth** on those contributions is subject to the same age-59½-and-five-year-holding rules as a Roth IRA. The cleanest move is usually to **roll a Roth 401(k) into a Roth IRA**, which preserves the tax-free treatment.
+If your old plan included a **Roth 401(k)** balance, be careful about taking cash early. Unlike a Roth IRA, a Roth 401(k) does not let you pull out only your contributions first. If you are under 59½ or have had the account less than five years, each withdrawal is treated as part contributions and part growth, and the growth part can be taxed and penalized. The cleanest move is usually to **roll a Roth 401(k) into a Roth IRA**, which preserves the tax-free treatment.
 
 Avoid one common mistake: do not roll a **Roth 401(k) into a traditional IRA**. That triggers an immediate tax bill on the Roth balance.
 
@@ -15746,7 +15708,7 @@ Avoid one common mistake: do not roll a **Roth 401(k) into a traditional IRA**. 
 
 If you took a 401(k) loan while you were employed and still owe a balance when you leave, your old plan will typically demand repayment within a short window — often as short as **60 to 90 days**, though current law lets you take until your **tax-filing deadline (including extensions) for the year you separated** to repay the loan or roll the offset amount into an IRA.
 
-If you cannot repay, the unpaid balance becomes a **deemed distribution**: it is taxable, and if you are under 59½, the 10% penalty applies. Some plans allow continued repayment after separation — read your plan's **Summary Plan Description** or call the administrator before assuming you have to repay in 60 days.
+If you cannot repay, the unpaid balance is usually treated as a distribution (a **plan loan offset**): it is taxable, and if you are under 59½, the 10% penalty applies. Some plans allow continued repayment after separation — read your plan's **Summary Plan Description** or call the administrator before assuming you have to repay in 60 days.
 
 ## How BenefitsPath Can Help
 
@@ -15755,6 +15717,12 @@ Your 401(k) is one piece of the financial puzzle that opens up the day you lose 
 [BenefitsPath](https://www.benefitspath.org) helps unemployed Americans understand every benefit and right that opens up the day a job ends. Start with our [eligibility checker](https://www.benefitspath.org/unemployment-benefits-calculator) to see what your weekly unemployment benefit looks like, then explore our [articles library](https://www.benefitspath.org/articles) for the related decisions that come up the same month — including [COBRA continuation](https://www.benefitspath.org/articles/cobra-health-insurance-after-job-loss-2026-guide), [ACA marketplace coverage](https://www.benefitspath.org/articles/health-insurance-marketplace-after-job-loss-aca-subsidies-2026), and [what to do when your unemployment runs out](https://www.benefitspath.org/articles/what-to-do-when-unemployment-benefits-run-out-2026). If your separation involved a forced cash-out, missed vesting, or a 401(k) administered improperly, our [attorney directory](https://www.benefitspath.org/attorneys) can connect you with an employment lawyer who handles ERISA and benefits cases.
 
 The most important thing this week is to **not touch the 401(k)** in panic. Open the distribution packet, mark the 60-day deadline on your calendar if a check is coming, and pick the rollover option that protects the money you have already worked years to save.
+
+## Sources
+
+- IRS, 401(k) limit increases to $25,500 for 2027: https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500
+
+Checked December 26, 2026. Rules change, so confirm the details with your state agency.
 `.trim(),
   },
 
@@ -15987,7 +15955,7 @@ If the wages listed look too low, file a **wage protest** or appeal right away. 
 
 Unemployment math is confusing by design — every state uses a slightly different formula, and the rules are written for agencies, not for the people relying on the check. BenefitsPath exists to make it understandable.
 
-Start with our [unemployment benefits calculator](https://www.benefitspath.org/unemployment-benefits-calculator) to estimate your weekly benefit amount before you even file, so you know what to expect. Then browse our [articles library](https://www.benefitspath.org/articles) for the next steps that come up, including [how long benefits take to arrive](https://www.benefitspath.org/articles/how-long-unemployment-benefits-take), [whether your benefits are taxable](https://www.benefitspath.org/articles/are-unemployment-benefits-taxable-federal-state-tax-guide-2026), and [what to do if your claim is denied](https://www.benefitspath.org/articles/how-to-appeal-unemployment-denial-2026-guide).
+Start with our [unemployment benefits calculator](https://www.benefitspath.org/unemployment-benefits-calculator) to estimate your weekly benefit amount before you even file, so you know what to expect. Then browse our [articles library](https://www.benefitspath.org/articles) for the next steps that come up, including [how long benefits take to arrive](https://www.benefitspath.org/how-long-unemployment-benefits-take), [whether your benefits are taxable](https://www.benefitspath.org/articles/are-unemployment-benefits-taxable-federal-state-tax-guide-2026), and [what to do if your claim is denied](https://www.benefitspath.org/articles/how-to-appeal-unemployment-denial-2026-guide).
 
 If your monetary determination looks wrong and the state will not fix it, our [attorney directory](https://www.benefitspath.org/attorneys) can connect you with an employment lawyer who handles unemployment wage disputes and appeals. The most valuable move you can make this week is to verify the numbers on your determination notice — a single corrected quarter can raise your weekly check for months.
 `.trim(),
@@ -15995,118 +15963,173 @@ If your monetary determination looks wrong and the state will not fix it, our [a
 
   {
     slug: 'can-you-collect-unemployment-while-in-school-or-job-training-2026',
-    title: 'Can You Collect Unemployment While in School or Job Training? (2026 Guide)',
-    description: "Going back to school after a layoff? Learn when you can keep unemployment benefits, how approved training waivers work, and when classes can disqualify you in 2026.",
+    title: "Can You Collect Unemployment While in School or Job Training? (2027 Guide)",
+    description: "Going back to school after a layoff? See when you can keep unemployment during classes, how state-approved training works, and what you have to report.",
     author: 'BenefitsPath Editorial Team',
     publishedAt: '2026-06-11',
-    updatedAt: '2026-06-11',
+    updatedAt: '2026-12-26',
     category: 'Unemployment Eligibility',
     tags: ['unemployment and school', 'approved training waiver', 'job training', 'WIOA training', 'unemployment eligibility', 'work search waiver'],
     readTime: '11 min read',
     content: `
-## Can You Collect Unemployment While Going to School or Job Training?
+**Yes, in many cases you can collect unemployment while you go to school or job training, but it depends on whether your state approves the training.** Federal law says states cannot deny benefits just because you are in training that the state agency has approved. If your classes are not approved, you can usually still get benefits only if you stay available for work, keep looking for a job, and would accept a suitable offer.
 
-Losing a job often pushes people to think about their next move in a bigger way. Maybe you want to finish a degree, earn a certification, learn a trade, or retrain for a field that is actually hiring. A fair question comes up fast: **if I go back to school or enter a training program, will I lose my unemployment check?**
+*Rules change and every state runs its own program. Always confirm the details for your claim with your state unemployment agency before you enroll or drop work hours.*
 
-The short answer is that it depends on the type of program, how many hours it takes, and your state's rules. In many cases you absolutely can keep collecting benefits while training — and some states even reward you for it by waiving the usual work search requirement. In other cases, going to school can actually disqualify you. This 2026 guide explains the difference so you do not accidentally cut off your own benefits.
+## Is it legal to collect unemployment while you're in school?
 
-## The Core Rule: You Must Be "Able and Available" for Work
+Yes. Unemployment is run by each state, but states must follow some federal rules. One of those rules protects people in approved training.
 
-Every state's unemployment insurance (UI) program is built on one central idea. To collect benefits, you must be **able to work, available for work, and actively looking for work**. Unemployment insurance is designed to replace part of your income while you search for a new job — not to fund a full-time return to school.
+According to federal law (26 U.S.C. section 3304(a)(8), via Cornell's Legal Information Institute, 2026), benefits "shall not be denied to an individual for any week because he is in training with the approval of the State agency." The same section says a state can't use its usual rules about being available for work, looking for work, or refusing work to deny you during approved training.
 
-This is where school and training run into trouble. If your classes are so demanding that you could not start a suitable job right away, the state may decide you are no longer "available," and stop your payments. A worker enrolled in a full-time, daytime degree program who cannot accept a 9-to-5 job is the classic example of someone who can be denied.
+So the key question is not "Am I in school?" It's "**Has my state approved this school or training?**"
 
-But there are major exceptions, and they are written into the law on purpose. The most important one is **approved training**.
+## What's the difference between approved and non-approved training?
 
-## Approved Training: The Exception That Protects Your Benefits
+This is the most important thing to understand before you sign up for classes.
 
-Most states have a rule, sometimes called an **approved training waiver** or "Section 236" benefit, that lets you keep collecting unemployment while you attend a training program the state has signed off on. When your training is approved, two powerful things happen:
+### If your training is approved
 
-First, your work search requirement is **waived**. You no longer have to apply for a set number of jobs each week or prove you are job hunting, because the state agrees that finishing your training is the better path back to work.
+When your state approves your program, you are usually excused from some of the normal weekly rules. For example:
 
-Second, you cannot be denied just because school makes you less available for an immediate job. The state has already decided your training is worth it.
+- **California:** Approved California Training Benefits (CTB) participants "are exempt from the usual UI claim requirements to be available for work, to seek work, and to accept suitable work" while they attend, according to the California Employment Development Department's CTB fact sheet (EDD, 2024).
+- **Texas:** Texas law says a person "may not be denied benefits because the individual is in training with the approval of the commission" (Texas Labor Code section 207.022). The Texas Workforce Commission's benefits handbook (TWC, 2024) says that if you are in Commission-approved training, "TWC may exempt you from work search and other requirements."
+- **New York:** Under the state's Section 599 program, people in approved full-time training "may be waived from the work search requirement," according to the New York State Department of Labor (2026).
 
-### How to Get Your Training Approved
+Even when you are approved, you still have to keep filing your weekly or biweekly certifications. California's EDD (2026) is clear on this: approved students still need to keep certifying for benefits.
 
-You usually have to apply for approval — it is not automatic, and you should not assume your program qualifies. Contact your state workforce agency or your local **American Job Center** (also called a One-Stop Career Center) as soon as you start your claim. Many states require you to request approval **before** the training begins, so timing matters.
+### If your training is not approved
 
-States generally approve training when it meets conditions like these:
+You may still get benefits, but you have to meet all the usual rules. The California EDD (2026) says that if you are not approved for CTB, you "may still be able to receive unemployment benefits" as long as you meet all eligibility requirements, "like being available for work, seeking work, and accepting suitable work."
 
-- The skills you have are **outdated or in low demand**, so finding work in your old field is unlikely.
-- The training teaches skills that are **in demand** in your local labor market.
-- The program is a **reasonable length** and you can realistically finish it.
-- You are **making satisfactory progress** and attending regularly.
+In practice, that means your class schedule can't get in the way of taking a job. If a full-time day class means you would turn down a full-time day job, your state may decide you are not available for work for those weeks.
 
-Programs funded under the federal **Workforce Innovation and Opportunity Act (WIOA)** are a common route, and many community college and vocational certificate programs qualify. If you were laid off because of foreign trade or offshoring, you may also qualify for **Trade Adjustment Assistance (TAA)**, which pairs training with extended benefits.
+## Does it matter if I was already taking classes before I lost my job?
 
-## Part-Time School While Job Hunting
+It can help, but it doesn't settle the question. Many people were taking night or weekend classes while working full time. If you were working and studying at the same time, that history can show you are still able to work around your schedule.
 
-What if you are not in a formal approved program, but just want to take a class or two while you look for work? This is often fine — as long as your schooling does not get in the way of accepting a job.
+The key point is the same: you need to report your classes honestly and be ready to show you can still accept work. If your state asks about school on your weekly certification, answer truthfully. Leaving it out can cause bigger problems later, including an overpayment.
 
-The key test is availability. If your classes are in the evening or online and you remain ready to start full-time work tomorrow, most states will keep paying you. You still have to meet all the normal rules: certify each week, report any income, and complete your required job searches.
+## Can I quit my job to go back to school and still get unemployment?
 
-Be honest on your weekly certification. Many states ask directly whether you are attending school or training and whether anything limits your availability for work. Answering "no" to hide your classes can be treated as fraud, which leads to penalties, repayment, and disqualification. Answering honestly, on the other hand, often triggers a short review that you can pass easily if your schedule really is flexible.
+Usually not. In most states, quitting to go to school is treated as a personal choice, not a work-related "good cause" for leaving.
 
-## When School Can Disqualify You
+California's benefit guide for claims staff puts it this way: "A claimant's desire to attend school is commendable but not compelling." It adds that leaving your most recent job to enroll in school is generally "not a compelling reason to constitute good cause," with limited exceptions (California EDD Benefit Determination Guide, Voluntary Quit section VQ 40).
 
-Going back to school becomes a problem mainly in these situations:
+If you were laid off first and then decide to go to school, that is a very different situation. The layoff is what makes you eligible; the training question comes after.
 
-A **full-time daytime program** that you have not gotten approved can sink your claim, because the state assumes you could not accept normal working hours. If you are enrolled full time and have not requested a training waiver, expect questions.
+## How do I get my training approved?
 
-**Refusing suitable work** because it conflicts with class is another trap. If an employer offers you a reasonable job and you turn it down to keep your school schedule, the state can deny benefits for refusing suitable work — unless your training is already approved.
+Each state has its own process, but the steps tend to look like this:
 
-**Quitting a job to go to school** generally counts as leaving work voluntarily without good cause, which usually disqualifies you. Unemployment is for people who lost work through no fault of their own, not for people who chose school over a paycheck.
+1. **Make sure you have an active claim.** Approval is tied to your unemployment claim. In California, the EDD says it can only look at your CTB eligibility if you have an active, valid claim (EDD, 2026).
+2. **Ask before you enroll, or as early as you can.** Several states reward early contact. California says people who ask about school or training before receiving their 16th week of regular benefits may also qualify for extra weeks on a training extension (EDD, 2024). New York says to apply for training approval within the first 13 weeks of your claim to get the most benefits (NYSDOL, 2026).
+3. **Tell the agency when you start.** California asks you to report your start date on your weekly certification during the week you begin school or training (EDD, 2026). The agency may then send you more forms to fill out.
+4. **Have your school confirm enrollment and progress.** California's EDD must verify your enrollment and attendance with the training provider before it decides (EDD, 2024). New York requires passing grades and proof of your grades and schedule (NYSDOL, 2026).
+5. **Talk to your local American Job Center.** Many approved programs run through the federal Workforce Innovation and Opportunity Act (WIOA). In Texas, the TWC handbook tells claimants to contact Workforce Solutions staff to find out if their training meets the criteria (TWC, 2024).
 
-## State-by-State Differences You Should Know
+## What kind of training usually gets approved?
 
-Because each state runs its own UI program, the details vary widely. Some states are generous with training waivers and even offer extra weeks of benefits for workers in approved long-term training. Others apply the availability rule strictly and rarely approve full-time school.
+States look for training that leads to real jobs. Using California's rules as an example, self-arranged training may qualify if it (EDD, 2024):
 
-A few examples of how rules can differ:
+- Leads to jobs or skills that are in demand in the local labor market
+- Is full-time, typically at least 20 hours a week or 12 semester or quarter units
+- Is offered by a school accredited by the U.S. Department of Education or the California Bureau for Private Postsecondary Education
+- Can be finished in a reasonable time, generally no more than two years
 
-- **Waiver deadlines.** Some states require you to apply for training approval within a set number of weeks of opening your claim.
-- **Extended benefits.** Certain states add weeks of payments specifically for people completing approved training, so your check does not run out mid-program.
-- **Online and self-paced courses.** A handful of states treat fully online programs differently from in-person ones when judging your availability.
+California also lists programs that are approved once enrollment is verified, including WIOA programs, Trade Adjustment Assistance training, programs on the state's Eligible Training Provider List, and state or federally approved apprenticeships (EDD, 2024).
 
-Because of this variation, the single most valuable step you can take is to call your state agency or visit a local American Job Center and ask specifically about **approved training waivers** before you enroll.
+New York's Section 599 program has similar standards. The training must be full-time (at least 12 credit hours per semester or 12 classroom hours per week), finished within 24 months of approval, and focused on a specific career (NYSDOL, 2026).
 
-## A Simple Action Plan
+## Can I get extra weeks of benefits while I'm in training?
 
-If you want to train or study while collecting unemployment, follow these steps to protect your benefits:
+Some states offer this, but it is limited.
 
-1. **File and certify normally.** Keep your claim active and keep meeting work search rules until your training is approved.
-2. **Contact your state agency early.** Ask about approved training or a work search waiver *before* classes start.
-3. **Choose an in-demand program.** Training tied to jobs that are actually hiring in your area is far more likely to be approved.
-4. **Get the approval in writing.** Keep documentation showing your training was approved and your work search requirement waived.
-5. **Stay honest every week.** Report your school status truthfully on each certification to avoid fraud findings.
-6. **Keep attending and progressing.** Approval can be revoked if you stop attending or fall behind.
+- **California:** A training extension can provide up to a maximum of 52 total weeks of benefit payments, reduced by all other benefits you were paid on the claim. Only one training extension is allowed per claim, and extension payments are not made during a summer break lasting more than three weeks (EDD, 2024).
+- **New York:** If you are still in approved training when your regular benefits run out, you may get up to 26 more weeks under Section 599. The program is capped at no more than $20 million of benefits per year, funding is not guaranteed, there can be a waiting list, and "no retroactive payments will be made" (NYSDOL, 2026).
 
-## How BenefitsPath Can Help
+If you live in another state, ask your agency whether it has a training extension and when you must apply.
 
-Deciding whether to go back to school after a layoff is stressful enough without worrying that one wrong move will cut off your only income. The rules around school, training, and availability are some of the most misunderstood in the entire unemployment system — and they change from state to state.
+## Will unemployment pay for my tuition?
 
-Start by using our [unemployment benefits calculator](https://www.benefitspath.org/unemployment-benefits-calculator) to see what your weekly benefit and total amount would be, so you know how much support you are working with before you commit to a program. Then explore our [articles library](https://www.benefitspath.org/articles) for closely related topics, including [unemployment work search requirements](https://www.benefitspath.org/articles/unemployment-work-search-requirements-2026), [what to do when your benefits run out](https://www.benefitspath.org/articles/what-to-do-when-unemployment-benefits-run-out-2026), and [how to appeal an unemployment denial](https://www.benefitspath.org/articles/how-to-appeal-unemployment-denial-2026-guide) if your claim is wrongly stopped over school.
+No. Unemployment benefits replace part of your lost wages; they don't cover school costs. The California EDD (2024) says it does not pay for tuition, fees, books, supplies, or transportation.
 
-If your state denies your benefits because of training or availability and you believe the decision is wrong, our [attorney directory](https://www.benefitspath.org/attorneys) can connect you with an employment lawyer who handles unemployment appeals in your state. The smartest move you can make this week is simple: contact your state workforce agency and ask whether your program qualifies for an **approved training waiver** before you enroll — that one phone call can mean the difference between keeping your check and losing it.
+There are other places to look for help with costs:
+
+- **WIOA Dislocated Worker program:** The U.S. Department of Labor (2026) says this program helps people who lost jobs through layoffs and other changes get back to work, with services offered through local American Job Centers. Some services have eligibility rules, so check with your local center. You can find one through the CareerOneStop website or by calling 1-877-US-2JOBS (DOL, 2026).
+- **Federal student aid:** If you plan to apply for college aid, ask the school's financial aid office whether your job loss can be taken into account, since your income may have dropped since the year the aid form uses.
+- **Employer or union programs:** Some employers and trade groups pay for training, and California lists employer- and union-sponsored training among the types it may approve (EDD, 2024).
+
+To see roughly how much you might get each week while you study, try the [BenefitsPath unemployment benefits calculator](/unemployment-benefits-calculator).
+
+## What if my benefits are denied because of school?
+
+A denial isn't always the end. If your state decides you were "not available for work" because of classes, or turns down your training request, read the notice carefully. It will list the reason and a deadline to appeal, which is often short.
+
+When you appeal, it helps to have:
+
+- Your class schedule, showing the hours you are free to work
+- Proof of the jobs you applied for each week
+- Any letter from your school or job center about your program
+- A short, clear statement of when you can work
+
+Our guide on [how to appeal an unemployment denial](/how-to-appeal-unemployment-denial) walks through each step. If your claim was denied and you would like professional help, you can also [find an employment attorney through BenefitsPath](/legal-help).
+
+## Frequently asked questions
+
+### Do I have to tell unemployment that I'm in school?
+
+Yes. Most states ask about school or training on the weekly certification. California asks you to report your start date during the week you begin (EDD, 2026). Keeping the agency informed also matters after you start. New York says withdrawing from your program, not showing progress, or changing the terms of your approval may make you ineligible for the 599 program, which puts you back under the work search rules (NYSDOL 599 Fast Facts, 2026).
+
+### Can I take online classes while on unemployment?
+
+Often yes, as long as you stay available for work or your program is approved. Online classes with flexible hours are usually easier to fit around a job. The same rules apply: report them and be ready to take suitable work if you are not in approved training.
+
+### Do I still need to look for work if I'm in approved training?
+
+Maybe not. Approved training can excuse you from the work search rules in states such as California, Texas, and New York. But you still need to keep certifying, and the excuse usually applies only while you're actually attending.
+
+### Does an apprenticeship count as approved training?
+
+In many states, yes. California lists state or federally approved apprenticeship training among the programs that can qualify for CTB once enrollment is verified (EDD, 2024). Check with your state agency.
+
+### What if I'm a student who worked part-time and got laid off?
+
+You may still qualify if you earned enough wages and lost the job through no fault of your own. Your state will then look at whether you are able and available for work around your class schedule.
+
+*This article is general information, not legal advice. Unemployment rules differ by state and can change, so confirm your situation with your state unemployment agency.*
+
+## Sources
+
+- Cornell Law School, Legal Information Institute. 26 U.S. Code section 3304, Approval of State laws: https://www.law.cornell.edu/uscode/text/26/3304
+- California Employment Development Department. Fact Sheet: California Training Benefits (DE 8714U, Rev. 16, 12-24): https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de8714u.pdf
+- California Employment Development Department. California Training Benefits: https://edd.ca.gov/en/unemployment/california_training_benefits/
+- California Employment Development Department. Benefit Determination Guide, Voluntary Quit VQ 40: https://edd.ca.gov/en/UIBDG/Voluntary_Quit_VQ_40
+- Texas Labor Code section 207.022: https://texas.public.law/statutes/tex._labor_code_section_207.022
+- Texas Workforce Commission. Unemployment Benefits Handbook (09/24): https://www.twc.texas.gov/sites/default/files/ui/docs/unemployment-benefits-handbook-twc.pdf
+- New York State Department of Labor. 599 Program Details: https://dol.ny.gov/599-program
+- New York State Department of Labor. Unemployment Insurance 599 Program Fast Facts (P599.1): https://dol.ny.gov/unemployment/unemployment-insurance-599-program-fast-facts-p5991
+- U.S. Department of Labor, Employment and Training Administration. WIOA Adult and Dislocated Worker Program: https://www.dol.gov/agencies/eta/workforce-investment/adult
 `.trim(),
   },
   {
     slug: 'filing-unemployment-different-state-interstate-combined-wage-claims-2026',
-    title: 'Filing for Unemployment in a Different State: Interstate and Combined Wage Claims (2026 Guide)',
-    description: "Worked in one state and moved to another, or earned wages in several states? Learn how interstate and combined wage claims work, which state pays, and how to file in 2026.",
+    title: "Filing for Unemployment in a Different State: Interstate and Combined Wage Claims (2027 Guide)",
+    description: "Worked in one state and live in another, or earned wages in several? See which state pays you, how to file, and which states raise their weekly maximum in 2027.",
     author: 'BenefitsPath Editorial Team',
     publishedAt: '2026-06-12',
-    updatedAt: '2026-06-12',
+    updatedAt: '2026-12-26',
     category: 'Multi-State Claims',
     tags: ['interstate unemployment claim', 'combined wage claim', 'moving while on unemployment', 'multi-state wages', 'unemployment eligibility', 'out of state benefits'],
     readTime: '11 min read',
     content: `
-## Filing for Unemployment Across State Lines in 2026
+## Filing for Unemployment Across State Lines in 2027
 
 The American workforce moves around more than ever. People take remote jobs for companies headquartered three states away, follow work across regional borders, get laid off and then relocate to live with family, or split a single year between two or three employers in different states. When a job ends, all of that movement creates one confusing question: **which state do I file my unemployment claim with — and what happens to the wages I earned somewhere else?**
 
 The good news is that the unemployment insurance system was built to handle exactly these situations. You do not lose the wages you earned in another state, and you do not have to travel back to where you used to work to collect benefits. Two federal mechanisms — the **interstate claim** and the **Combined Wage Claim (CWC)** — exist to make sure workers with multi-state histories still get the benefits they earned.
 
-This guide explains how both work in 2026, which state ends up paying you, and the practical steps to file without losing weeks of benefits to a paperwork mix-up.
+This guide explains how both work in 2027, which state ends up paying you, and the practical steps to file without losing weeks of benefits to a paperwork mix-up.
 
 ## First, Understand How States "Own" Your Wages
 
@@ -16191,6 +16214,20 @@ If part of your base period includes federal civilian work or military service, 
 - **You earned wages in two or more states during your base period:** File a **Combined Wage Claim** through one paying state, and that state will gather your other-state wages.
 - **You both moved and worked in multiple states:** You may file a combined wage claim and choose a paying state, then certify from wherever you now live. This is the most complex case and the one most worth getting guidance on.
 
+## What Changes for Claims Filed in January 2027
+
+If you can choose your paying state, two things about the new year matter.
+
+**Some states pay more on new claims.** These increases apply to claims filed in 2027, not to claims already open:
+
+- **Michigan:** the weekly maximum rises from $530 to $614 on January 1, 2027.
+- **New Jersey:** the weekly maximum rises from $905 to $937 on January 1, 2027.
+- **Alaska:** the weekly maximum rises from $370 to $470 for claims filed on or after January 3, 2027.
+
+A higher maximum only helps if your past wages were high enough to reach the old one.
+
+**The base period moves.** For a claim filed between January and March 2027, the standard base period is generally October 1, 2025 through September 30, 2026. A state where you worked only in late 2025 may now count, and one where you worked only in summer 2025 may not.
+
 ## How BenefitsPath Can Help
 
 Multi-state unemployment claims are one of the most confusing corners of the entire system, and a single wrong choice — filing in the wrong state, filing two claims, or picking a paying state that pays less — can cost you hundreds of dollars a week. You do not have to figure it out alone.
@@ -16198,6 +16235,14 @@ Multi-state unemployment claims are one of the most confusing corners of the ent
 Start with our [unemployment benefits calculator](https://www.benefitspath.org/unemployment-benefits-calculator) to estimate what your weekly benefit and total payout would look like under different states' rules — that comparison alone can tell you which paying state to choose. Then browse our [articles library](https://www.benefitspath.org/articles) for closely related guides, including [how unemployment benefits are calculated](https://www.benefitspath.org/articles/how-unemployment-benefits-are-calculated-base-period-weekly-amount-2026), [what to do when your benefits run out](https://www.benefitspath.org/articles/what-to-do-when-unemployment-benefits-run-out-2026), and [how to appeal an unemployment denial](https://www.benefitspath.org/articles/how-to-appeal-unemployment-denial-2026-guide) if a state wrongly rejects your wages.
 
 If a state denies your claim, leaves wages out of your calculation, or you are unsure which state should be paying you, our [attorney directory](https://www.benefitspath.org/attorneys) can connect you with an employment lawyer who handles unemployment cases in your state. The single smartest move you can make this week is to gather your pay records from every state you worked in and file one claim — interstate or combined — as soon as possible, so the clock starts and your wages are counted while you sort out the details.
+
+## Sources
+
+- Michigan UIA, Unemployment Law Changes: https://www.michigan.gov/leo/bureaus-agencies/uia/law-changes
+- New Jersey Department of Labor, rate information: https://www.nj.gov/labor/ea/employer-services/rate-info/index.shtml
+- Alaska Department of Labor, Unemployment Insurance: https://labor.alaska.gov/unemployment/
+
+Checked December 26, 2026. Rules change, so confirm the details with your state agency.
 `.trim(),
   },
   {
@@ -16503,11 +16548,11 @@ You have rights, and you have options. Use BenefitsPath's free eligibility check
   },
   {
     slug: 'how-to-reopen-or-reactivate-unemployment-claim-2026-guide',
-    title: 'How to Reopen or Reactivate Your Unemployment Claim (2026 Guide)',
-    description: "Stopped getting unemployment payments? Learn how to reopen or reactivate an existing claim in 2026, when to file new instead, payment timing, and how to appeal a denial.",
+    title: "How to Reopen or Reactivate Your Unemployment Claim (2027 Guide)",
+    description: "Unemployment payments stopped? Learn when to reopen your claim, when to file a new one in 2027, how long payment takes, and how to appeal a denial.",
     author: 'BenefitsPath Editorial Team',
     publishedAt: '2026-06-20',
-    updatedAt: '2026-06-20',
+    updatedAt: '2026-12-26',
     category: 'Unemployment Benefits',
     tags: ['reopen unemployment claim', 'reactivate unemployment claim', 'unemployment benefit year', 'stopped unemployment payments', 'file additional claim', 'unemployment certification'],
     readTime: '8 min read',
@@ -16583,7 +16628,7 @@ If your reopened claim has been pending longer than the timeframe your state lis
 
 Two things can block a reopen:
 
-1. **You used your full maximum benefit amount.** Once you have drawn every dollar available in the benefit year, reopening will not produce more payments. You may qualify for an **extension** only when special extended-benefit programs are active in your state, which generally happens during periods of high unemployment.
+1. **You used your full maximum benefit amount.** Once you have drawn every dollar available in the benefit year, reopening will not produce more payments. You may qualify for an **extension** only when special extended-benefit programs are active in your state, which generally happens during periods of high unemployment. As of the week ending December 5, 2026, the U.S. Department of Labor reported that no state had Extended Benefits turned on.
 2. **Your benefit year has expired.** If more than 52 weeks have passed since you first filed, you cannot reopen — you must **file a new claim.** A new claim looks at your more recent work history, so you will need enough qualifying wages in the new base period to establish eligibility.
 
 If you are unsure which situation applies to you, our free eligibility checker can help you sort it out in a couple of minutes.
@@ -16602,6 +16647,12 @@ If that happens, remember that **a denial is not the end.** You have the right t
 - **Use one account only.** Never create a second login. Recover your original account instead.
 - **Save your confirmation numbers.** Screenshot or write down every confirmation in case a payment is questioned later.
 
+## Reopen Now or File New in January 2027?
+
+You usually don't get to choose. If your benefit year is still open, the state will normally reopen that claim at the same weekly amount, even if the state's maximum goes up in January. The 2027 increases in states such as Michigan ($614), New Jersey ($937) and Alaska ($470) apply to **new** claims.
+
+If your benefit year ends in January, February or March 2027, file a new claim once it does. States generally use wages from October 1, 2025 through September 30, 2026 for claims filed in those months. Work you did after your first claim can count.
+
 ## How BenefitsPath Can Help
 
 Reopening a claim should be simple, but state systems are confusing and a single wrong answer can stall your payments for weeks. BenefitsPath helps you take the next step with confidence.
@@ -16609,6 +16660,15 @@ Reopening a claim should be simple, but state systems are confusing and a single
 Use our free **eligibility checker** to find out whether you should reopen your existing claim or file a new one, and what to expect for payment timing in your state. If your reopened claim is denied because of how a job ended, our **attorney directory** can connect you with an experienced employment lawyer in your area who can review your determination letter and help you prepare a strong appeal before the deadline passes.
 
 You worked for these benefits. If your claim went quiet, do not assume you are out of options — in most cases, your benefit year is still open and a few minutes of work can get your payments moving again.
+
+## Sources
+
+- U.S. Department of Labor, weekly unemployment claims release (December 2026): https://www.dol.gov/ui/data.pdf
+- Michigan UIA, Unemployment Law Changes: https://www.michigan.gov/leo/bureaus-agencies/uia/law-changes
+- New Jersey Department of Labor, rate information: https://www.nj.gov/labor/ea/employer-services/rate-info/index.shtml
+- Alaska Department of Labor, Unemployment Insurance: https://labor.alaska.gov/unemployment/
+
+Checked December 26, 2026. Rules change, so confirm the details with your state agency.
 `,
   },
   {
@@ -16819,11 +16879,11 @@ A work stoppage is stressful enough without fighting the unemployment system bli
   },
   {
     slug: 'can-seasonal-workers-collect-unemployment-off-season-2026',
-    title: 'Can Seasonal Workers Collect Unemployment in the Off-Season? (2026 Guide)',
-    description: "Laid off when the season ends? Seasonal workers can often collect unemployment in the off-season. Learn the rules, common pitfalls, and how to qualify in 2026.",
+    title: "Can Seasonal Workers Collect Unemployment in the Off-Season? (2027 Guide)",
+    description: "Laid off when the season ended? See which wages count if you file in early 2027, the state seasonal rules that trip people up, and how to qualify.",
     author: 'BenefitsPath Editorial Team',
     publishedAt: '2026-06-24',
-    updatedAt: '2026-06-24',
+    updatedAt: '2026-12-26',
     category: 'Benefit Eligibility',
     tags: ['seasonal workers', 'off-season unemployment', 'unemployment eligibility', 'seasonal employment', 'temporary work', 'base period'],
     readTime: '10 min read',
@@ -16862,6 +16922,14 @@ Two things work in your favor here:
 First, your base period looks back **a full year or more**, so wages from a previous season — or from a different job earlier in the year — can count toward your total. A worker who does summer landscaping and winter snow removal, for example, often stitches together enough qualifying wages from both.
 
 Second, if you do not qualify under the standard base period, most states offer an **alternate base period** that uses more recent quarters. If your standard base period leaves you just short, ask the agency whether the alternate base period helps. It often does for seasonal and newer workers.
+
+### Which Season Counts If You File in Early 2027?
+
+For a claim filed from January through March 2027, the standard base period is generally **October 1, 2025 through September 30, 2026**. In practice:
+
+- **Summer 2026 wages count**, through the end of September.
+- **Holiday season 2025 wages count**, because they fall in October through December 2025.
+- **Holiday season 2026 wages do not count yet** under the standard base period. If you come up short without them, ask about the **alternate base period**, which uses more recent quarters.
 
 ## Watch Out for State "Seasonal Employment" Laws
 
@@ -17000,11 +17068,11 @@ A layoff can be the end of one chapter or the start of something you own. Know y
   },
   {
     slug: 'unemployment-benefits-and-pension-how-retirement-income-affects-your-claim-2026',
-    title: 'Unemployment Benefits and Your Pension: How Retirement Income Affects Your Claim (2026)',
-    description: 'Will a pension reduce your unemployment check? Learn how the pension offset rule works, when retirement income counts against benefits, and how to report it in 2026.',
+    title: "Unemployment Benefits and Your Pension: How Retirement Income Affects Your Claim (2027)",
+    description: "Will a pension reduce your unemployment check? See when the pension offset applies, which employers count for claims filed in 2027, and how to report it.",
     author: 'BenefitsPath Editorial Team',
     publishedAt: '2026-07-04',
-    updatedAt: '2026-07-04',
+    updatedAt: '2026-12-26',
     category: 'Benefits Eligibility',
     tags: ['unemployment and pension', 'pension offset', 'retirement income', 'unemployment eligibility', 'pension deduction', 'benefits eligibility'],
     readTime: '9 min read',
@@ -17088,6 +17156,12 @@ Failing to report a pension is one of the most common reasons people end up with
 State agencies make mistakes. They sometimes apply the pension offset to a pension from the *wrong* employer, count an IRA you funded yourself, or miscalculate the weekly value. If your benefit is reduced or denied because of a pension and you believe the math is wrong, you have the right to **appeal.**
 
 Appeals have short, strict deadlines — often just 10 to 30 days from the date on the notice. Read any determination carefully, note the deadline, and file your appeal in writing even if you are still gathering documents. At a hearing you can show pension statements proving who funded the plan and which employer it came from.
+
+## Which Employers Count If You File in Early 2027?
+
+The offset usually applies only to a pension from a **base-period employer**, so the dates matter. For a claim filed from January through March 2027, the standard base period is generally **October 1, 2025 through September 30, 2026**.
+
+If the employer paying your pension did not pay you wages in that window, the pension often has no effect. If you retired from that employer in late 2025, check your last pay dates before you file, and report the pension either way.
 
 ## How BenefitsPath Can Help
 
