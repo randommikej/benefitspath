@@ -16,10 +16,10 @@ export default function Page() {
         When you've lost your job, every day matters. Most people want to know exactly when their first unemployment check will arrive — and that answer depends on your state, your situation, and how quickly you act. Here's what to expect and how to speed things up.
       </p>
 
-      <div style={{ background: '#d8f3dc', borderRadius: 14, padding: 24, marginBottom: 32, border: '1px solid #b7e4c7' }}>
+      <div style={{ background: '#dcebe3', borderRadius: 14, padding: 24, marginBottom: 32, border: '1px solid #c3cec8' }}>
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 16, textAlign: 'center' }}>
           {[['1–3 days', 'To apply online'], ['2–3 weeks', 'Average to first payment'], ['1 week', 'Typical waiting period']].map(([val, lbl]) => (
-            <div key={lbl}><div style={{ fontFamily: "'Instrument Serif', serif", fontSize: 28, color: '#2d6a4f' }}>{val}</div><div style={{ fontSize: 13, color: '#5a524a', marginTop: 4 }}>{lbl}</div></div>
+            <div key={lbl}><div style={{ fontFamily: "var(--sans)", fontWeight: 800, fontSize: 28, color: '#00573d' }}>{val}</div><div style={{ fontSize: 13, color: '#33423b', marginTop: 4 }}>{lbl}</div></div>
           ))}
         </div>
       </div>
@@ -32,9 +32,9 @@ export default function Page() {
         ['Week 3–4', 'First payment', 'If approved, your first payment typically arrives 3–4 weeks after your initial application — covering the weeks since your claim date.'],
         ['Ongoing', 'Weekly certification', 'You must certify each week that you\'re actively job searching. Benefits are paid weekly or bi-weekly depending on your state.'],
       ].map(([time, title, desc]) => (
-        <div key={title} style={{ display: 'flex', gap: 16, marginBottom: 20, padding: '16px 0', borderBottom: '1px solid #e5e0d8' }}>
-          <div style={{ minWidth: 72, fontWeight: 600, fontSize: 13, color: '#2d6a4f', paddingTop: 2 }}>{time}</div>
-          <div><strong style={{ fontSize: 15, color: '#1a1714', display: 'block', marginBottom: 4 }}>{title}</strong><span style={{ fontSize: 15, color: '#5a524a', lineHeight: 1.7 }}>{desc}</span></div>
+        <div key={title} style={{ display: 'flex', gap: 16, marginBottom: 20, padding: '16px 0', borderBottom: '1px solid #c3cec8' }}>
+          <div style={{ minWidth: 72, fontWeight: 600, fontSize: 13, color: '#00573d', paddingTop: 2 }}>{time}</div>
+          <div><strong style={{ fontSize: 15, color: '#14201b', display: 'block', marginBottom: 4 }}>{title}</strong><span style={{ fontSize: 15, color: '#33423b', lineHeight: 1.7 }}>{desc}</span></div>
         </div>
       ))}
 

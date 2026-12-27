@@ -28,9 +28,9 @@ export default function Page() {
         ['📝', 'Separation details', 'The reason your employment ended and any documentation you have'],
         ['🏦', 'Banking information', 'Routing and account numbers for direct deposit (recommended over mailed checks)'],
       ].map(([ico, title, desc]) => (
-        <div key={title} style={{ display: 'flex', gap: 14, padding: '14px 0', borderBottom: '1px solid #e5e0d8' }}>
+        <div key={title} style={{ display: 'flex', gap: 14, padding: '14px 0', borderBottom: '1px solid #c3cec8' }}>
           <div style={{ fontSize: 22, flexShrink: 0 }}>{ico}</div>
-          <div><strong style={{ fontSize: 15, color: '#1a1714', display: 'block', marginBottom: 2 }}>{title}</strong><span style={{ fontSize: 14, color: '#5a524a' }}>{desc}</span></div>
+          <div><strong style={{ fontSize: 15, color: '#14201b', display: 'block', marginBottom: 2 }}>{title}</strong><span style={{ fontSize: 14, color: '#33423b' }}>{desc}</span></div>
         </div>
       ))}
 
@@ -44,8 +44,8 @@ export default function Page() {
         ['Set up your weekly certification', 'Understand when and how you need to certify each week that you\'re still unemployed and actively job searching. Missing a certification week means missing that week\'s payment.'],
       ].map(([title, desc], i) => (
         <div key={title} style={{ display: 'flex', gap: 16, marginBottom: 24 }}>
-          <div style={{ width: 36, height: 36, borderRadius: '50%', background: '#2d6a4f', color: '#fff', display: 'flex', alignItems: 'center', justifyContent: 'center', fontWeight: 700, fontSize: 14, flexShrink: 0, marginTop: 2 }}>{i + 1}</div>
-          <div><h3 style={{ fontSize: 17, fontWeight: 600, marginBottom: 6, marginTop: 0, color: '#1a1714' }}>{title}</h3><p style={{ fontSize: 15, color: '#5a524a', lineHeight: 1.7, marginBottom: 0 }}>{desc}</p></div>
+          <div style={{ width: 36, height: 36, borderRadius: '50%', background: '#00573d', color: '#fff', display: 'flex', alignItems: 'center', justifyContent: 'center', fontWeight: 700, fontSize: 14, flexShrink: 0, marginTop: 2 }}>{i + 1}</div>
+          <div><h3 style={{ fontSize: 17, fontWeight: 600, marginBottom: 6, marginTop: 0, color: '#14201b' }}>{title}</h3><p style={{ fontSize: 15, color: '#33423b', lineHeight: 1.7, marginBottom: 0 }}>{desc}</p></div>
         </div>
       ))}
 

@@ -3,7 +3,7 @@ import CertReminderSignup from '../../components/CertReminderSignup'
 
 export const metadata = {
   title: 'Unemployment Benefits in Delaware — 2026 Guide',
-  description: 'Complete guide to unemployment benefits in Delaware. Eligibility requirements, weekly benefit amounts up to $400/week, how to apply, and how to appeal a denial.',
+  description: 'Complete guide to unemployment benefits in Delaware. Eligibility requirements, weekly benefit amounts up to $450/week, how to apply, and how to appeal a denial.',
   alternates: {
     canonical: 'https://www.benefitspath.org/unemployment-benefits-delaware',
     languages: { 'en-US': 'https://www.benefitspath.org/unemployment-benefits-delaware', 'es-US': 'https://www.benefitspath.org/es/desempleo/delaware', 'x-default': 'https://www.benefitspath.org/unemployment-benefits-delaware' },
@@ -11,9 +11,9 @@ export const metadata = {
 }
 
 export default function Page() {
-  const stats = [['$400', 'Max Weekly Benefit'], ['26 wks', 'Max Duration'], ['10 days', 'Appeal Deadline']]
+  const stats = [['$450', 'Max Weekly Benefit'], ['26 wks', 'Max Duration'], ['10 days', 'Appeal Deadline']]
   const faqs = [
-    { q: 'How much will I receive in unemployment benefits in Delaware?', a: 'In Delaware, the maximum weekly benefit is $400 per week. Your actual amount depends on your earnings during the base period. Most claimants receive between $20–$400 per week.' },
+    { q: 'How much will I receive in unemployment benefits in Delaware?', a: 'In Delaware, the maximum weekly benefit is $450 per week. Your actual amount depends on your earnings during the base period. Most claimants receive between $20–$450 per week.' },
     { q: 'How long can I collect unemployment in Delaware?', a: 'Delaware offers up to 26 weeks of unemployment benefits during normal economic conditions. Extended benefits may be available during periods of high statewide unemployment.' },
     { q: 'What is the appeal deadline in Delaware?', a: 'You have 10 calendar days from the date of your denial notice to file an appeal in Delaware. Missing this deadline typically means losing your right to appeal that specific determination.' },
     { q: 'Can I work part-time and still collect benefits in Delaware?', a: 'Yes, in most cases. Delaware allows you to earn some income while collecting benefits. Your benefits will be reduced proportionally based on your part-time earnings. Report all earnings when you certify each week.' },
@@ -55,7 +55,7 @@ export default function Page() {
 
       <h2 className="prose-h2">Weekly Benefit Amounts in Delaware</h2>
       <p className="prose-p">
-        Delaware weekly benefit amounts range from <strong>$20–$400</strong> per week, with a maximum of <strong>$400 per week</strong>. Benefits are calculated based on your earnings during the base period — typically the first four of the last five completed calendar quarters.
+        Delaware weekly benefit amounts range from <strong>$20–$450</strong> per week, with a maximum of <strong>$450 per week</strong>. Benefits are calculated based on your earnings during the base period — typically the first four of the last five completed calendar quarters.
       </p>
       <p className="prose-p prose-end">
         You can receive benefits for up to <strong>26 weeks</strong> in Delaware. During periods of high statewide unemployment, extended benefits may be available.

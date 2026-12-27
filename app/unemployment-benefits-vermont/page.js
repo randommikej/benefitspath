@@ -3,7 +3,7 @@ import CertReminderSignup from '../../components/CertReminderSignup'
 
 export const metadata = {
   title: 'Unemployment Benefits in Vermont — 2026 Guide',
-  description: 'Complete guide to unemployment benefits in Vermont. Eligibility requirements, weekly benefit amounts up to $513/week, how to apply, and how to appeal a denial.',
+  description: 'Complete guide to unemployment benefits in Vermont. Eligibility requirements, weekly benefit amounts up to $751/week, how to apply, and how to appeal a denial.',
   alternates: {
     canonical: 'https://www.benefitspath.org/unemployment-benefits-vermont',
     languages: { 'en-US': 'https://www.benefitspath.org/unemployment-benefits-vermont', 'es-US': 'https://www.benefitspath.org/es/desempleo/vermont', 'x-default': 'https://www.benefitspath.org/unemployment-benefits-vermont' },
@@ -11,9 +11,9 @@ export const metadata = {
 }
 
 export default function Page() {
-  const stats = [['$513', 'Max Weekly Benefit'], ['26 wks', 'Max Duration'], ['10 days', 'Appeal Deadline']]
+  const stats = [['$751', 'Max Weekly Benefit'], ['26 wks', 'Max Duration'], ['10 days', 'Appeal Deadline']]
   const faqs = [
-    { q: 'How much will I receive in unemployment benefits in Vermont?', a: 'In Vermont, the maximum weekly benefit is $513 per week. Your actual amount depends on your earnings during the base period. Most claimants receive between $79–$513 per week.' },
+    { q: 'How much will I receive in unemployment benefits in Vermont?', a: 'In Vermont, the maximum weekly benefit is $751 per week. Your actual amount depends on your earnings during the base period. Most claimants receive between $79–$751 per week.' },
     { q: 'How long can I collect unemployment in Vermont?', a: 'Vermont offers up to 26 weeks of unemployment benefits during normal economic conditions. Extended benefits may be available during periods of high statewide unemployment.' },
     { q: 'What is the appeal deadline in Vermont?', a: 'You have 10 calendar days from the date of your denial notice to file an appeal in Vermont. Missing this deadline typically means losing your right to appeal that specific determination.' },
     { q: 'Can I work part-time and still collect benefits in Vermont?', a: 'Yes, in most cases. Vermont allows you to earn some income while collecting benefits. Your benefits will be reduced proportionally based on your part-time earnings. Report all earnings when you certify each week.' },
@@ -55,7 +55,7 @@ export default function Page() {
 
       <h2 className="prose-h2">Weekly Benefit Amounts in Vermont</h2>
       <p className="prose-p">
-        Vermont weekly benefit amounts range from <strong>$79–$513</strong> per week, with a maximum of <strong>$513 per week</strong>. Benefits are calculated based on your earnings during the base period — typically the first four of the last five completed calendar quarters.
+        Vermont weekly benefit amounts range from <strong>$79–$751</strong> per week, with a maximum of <strong>$751 per week</strong>. Benefits are calculated based on your earnings during the base period — typically the first four of the last five completed calendar quarters.
       </p>
       <p className="prose-p prose-end">
         You can receive benefits for up to <strong>26 weeks</strong> in Vermont. During periods of high statewide unemployment, extended benefits may be available.

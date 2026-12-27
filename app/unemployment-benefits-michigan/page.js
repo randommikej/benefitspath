@@ -1,9 +1,12 @@
 import { SeoLayout, CTABlock, FAQSection } from '../../components/SeoTemplate'
 import CertReminderSignup from '../../components/CertReminderSignup'
+import { MI_MAX } from '../../lib/data'
+
+export const revalidate = 3600
 
 export const metadata = {
   title: 'Unemployment Benefits in Michigan — 2026 Guide',
-  description: 'Complete guide to unemployment benefits in Michigan. Eligibility requirements, weekly benefit amounts up to $362/week, how to apply, and how to appeal a denial.',
+  description: 'Complete guide to unemployment benefits in Michigan. Eligibility requirements, weekly benefit amounts up to $530/week ($614 for claims filed from January 1, 2027), how to apply, and how to appeal a denial.',
   alternates: {
     canonical: 'https://www.benefitspath.org/unemployment-benefits-michigan',
     languages: { 'en-US': 'https://www.benefitspath.org/unemployment-benefits-michigan', 'es-US': 'https://www.benefitspath.org/es/desempleo/michigan', 'x-default': 'https://www.benefitspath.org/unemployment-benefits-michigan' },
@@ -11,10 +14,10 @@ export const metadata = {
 }
 
 export default function Page() {
-  const stats = [['$362', 'Max Weekly Benefit'], ['20 wks', 'Max Duration'], ['30 days', 'Appeal Deadline']]
+  const stats = [[`$${MI_MAX}`, 'Max Weekly Benefit'], ['26 wks', 'Max Duration'], ['30 days', 'Appeal Deadline']]
   const faqs = [
-    { q: 'How much will I receive in unemployment benefits in Michigan?', a: 'In Michigan, the maximum weekly benefit is $362 per week. Your actual amount depends on your earnings during the base period. Most claimants receive between $148–$362 per week.' },
-    { q: 'How long can I collect unemployment in Michigan?', a: 'Michigan offers up to 20 weeks of unemployment benefits during normal economic conditions. Extended benefits may be available during periods of high statewide unemployment.' },
+    { q: 'How much will I receive in unemployment benefits in Michigan?', a: 'In Michigan, the maximum weekly benefit is $530 per week for claims filed in 2026 and $614 for claims filed on or after January 1, 2027. Your actual amount depends on your earnings during the base period. ' },
+    { q: 'How long can I collect unemployment in Michigan?', a: 'Michigan offers up to 26 weeks of unemployment benefits during normal economic conditions. Extended benefits may be available during periods of high statewide unemployment.' },
     { q: 'What is the appeal deadline in Michigan?', a: 'You have 30 calendar days from the date of your denial notice to file an appeal in Michigan. Missing this deadline typically means losing your right to appeal that specific determination.' },
     { q: 'Can I work part-time and still collect benefits in Michigan?', a: 'Yes, in most cases. Michigan allows you to earn some income while collecting benefits. Your benefits will be reduced proportionally based on your part-time earnings. Report all earnings when you certify each week.' },
     { q: 'What if my employer contests my Michigan unemployment claim?', a: 'Your employer has the right to contest your claim. If they do, your case will be reviewed and you may need to provide additional information. If denied after a contest, you have 30 days to appeal.' },
@@ -48,17 +51,17 @@ export default function Page() {
         To qualify for unemployment benefits in Michigan, you generally must meet these requirements:
       </p>
       <ul className="prose-ul">
-        {['You must have earned wages in at least two quarters. Total wages must be at least 1.5 times your highest quarter wages. Michigan caps benefits at 20 weeks', 'You must be unemployed through no fault of your own (layoff, reduction in force, or similar)', 'You must be actively seeking full-time work and available to accept suitable employment', 'You must certify weekly that you are still unemployed and actively job searching'].map(r => (
+        {['You must have earned wages in at least two quarters. Total wages must be at least 1.5 times your highest quarter wages. Michigan caps benefits at 26 weeks', 'You must be unemployed through no fault of your own (layoff, reduction in force, or similar)', 'You must be actively seeking full-time work and available to accept suitable employment', 'You must certify weekly that you are still unemployed and actively job searching'].map(r => (
           <li key={r} className="prose-li">{r}</li>
         ))}
       </ul>
 
       <h2 className="prose-h2">Weekly Benefit Amounts in Michigan</h2>
       <p className="prose-p">
-        Michigan weekly benefit amounts range from <strong>$148–$362</strong> per week, with a maximum of <strong>$362 per week</strong>. Benefits are calculated based on your earnings during the base period — typically the first four of the last five completed calendar quarters.
+        Michigan weekly benefit amounts go up to <strong>$530 per week</strong> for claims filed in 2026 and <strong>$614 per week</strong> for claims filed on or after January 1, 2027. Benefits are calculated based on your earnings during the base period — typically the first four of the last five completed calendar quarters.
       </p>
       <p className="prose-p prose-end">
-        You can receive benefits for up to <strong>20 weeks</strong> in Michigan. During periods of high statewide unemployment, extended benefits may be available.
+        You can receive benefits for up to <strong>26 weeks</strong> in Michigan. During periods of high statewide unemployment, extended benefits may be available.
       </p>
 
       <h2 className="prose-h2">How to Apply for Unemployment in Michigan</h2>

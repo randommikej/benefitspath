@@ -6,6 +6,7 @@ import Link from 'next/link'
 import { STATE_DATA, STATES, computeEligibility } from '../lib/data'
 import { STATES_ES } from '../lib/statesEs'
 import CertReminderSignup from './CertReminderSignup'
+import { SiteHeader, SiteFooter } from './SiteChrome'
 
 const Arr = ({ s = 16 }) => <svg width={s} height={s} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><line x1="5" y1="12" x2="19" y2="12" /><polyline points="12 5 19 12 12 19" /></svg>
 const ArrL = () => <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><line x1="19" y1="12" x2="5" y2="12" /><polyline points="12 19 5 12 12 5" /></svg>
@@ -52,7 +53,6 @@ export default function ElegibilidadEs() {
   const si = a.state ? STATE_DATA[a.state] : null
   const nameEs = si ? (STATES_ES[si.slug]?.name || si.name) : ''
   const elig = a.state && a.endReason && a.employmentLength ? computeEligibility(a) : null
-  const steps = { home: 0, state: 1, situation: 2, employment: 3, applied: 4, result: 5 }
   const stateList = STATES.map(s => ({ ...s, name: STATES_ES[s.slug]?.name || s.name })).sort((x, y) => x.name.localeCompare(y.name, 'es'))
 
   const finish = () => {
@@ -65,13 +65,12 @@ export default function ElegibilidadEs() {
     <>
       <div className="opts">
         {list.map(o => (
-          <div key={o.v} role="button" tabIndex={0} className={`opt${a[field] === o.v ? ' sel' : ''}`}
-            onClick={() => setA(x => ({ ...x, [field]: o.v }))}
-            onKeyDown={e => (e.key === 'Enter' || e.key === ' ') && setA(x => ({ ...x, [field]: o.v }))}>
+          <button type="button" aria-pressed={a[field] === o.v} key={o.v} className={`opt${a[field] === o.v ? ' sel' : ''}`}
+            onClick={() => setA(x => ({ ...x, [field]: o.v }))}>
             <div className="oico">{o.i}</div>
             <div className="otxt"><div className="olbl">{o.l}</div>{o.d && <div className="odsc">{o.d}</div>}</div>
             <div className="ochk" />
-          </div>
+          </button>
         ))}
       </div>
       <div className="bnav">
@@ -82,41 +81,35 @@ export default function ElegibilidadEs() {
 
   return (
     <div className="app" lang="es">
-      <header className="hdr">
-        <Link href="/es" className="logo" style={{ textDecoration: 'none', color: 'inherit' }}>
-          <div className="lmark"><Shld /></div>
-          <span className="ltxt">BenefitsPath</span>
-        </Link>
-        <nav className="topnav-links">
-          <a href="/" className="topnav-link" hrefLang="en" lang="en">English</a>
-          <a href="/legal-help" className="topnav-link">Ayuda legal</a>
-          <span className="fbadge">Gratis</span>
-        </nav>
-      </header>
-      <div className="pbar"><div className="pfill" style={{ width: `${((steps[screen] || 0) / 5) * 100}%` }} /></div>
+      <SiteHeader lang="es" onHome={() => go('home')} />
 
       {screen === 'home' && (
-        <div className="scr">
-          <div style={{ padding: '12px 0 28px' }}>
-            <div className="eyebrow">Guía de beneficios</div>
-            <h1 className="htitle">¿Perdió su trabajo?<br />Le ayudamos a saber <em>qué hacer ahora.</em></h1>
-            <p className="hsub">Conteste unas preguntas rápidas y vea si probablemente califica para beneficios de desempleo en su estado, cuánto podría recibir y cuáles son sus próximos pasos. Es completamente gratis.</p>
-            <div className="hfeats">
-              {[['Vea si califica', 'Toma unos 2 minutos'], ['Enlaces oficiales de su estado', 'Directo al portal del gobierno'], ['Plazos importantes', 'Para solicitar y para apelar'], ['Recordatorios semanales', 'Para no perder un pago']].map(([l, d], i) => (
-                <div className="hfeat" key={l}><span className="hnum">{String(i + 1).padStart(2, '0')}</span><div><strong>{l}</strong><span className="hfd">{d}</span></div></div>
-              ))}
+        <main>
+          <section className="rs-hero">
+            <div className="rs-wrap rs-hero-in">
+              <div>
+                <h1>¿Perdió su trabajo? Le mostramos el camino.</h1>
+                <p className="rs-lede">Vea si califica para el desempleo en su estado, cuánto podría recibir y qué hacer ahora. Es gratis.</p>
+              </div>
+              <div className="rs-panel">
+                <label htmlFor="es-home-state">¿En qué estado trabajaba?</label>
+                <select id="es-home-state" className="rs-select" value={a.state || ''} onChange={e => { const state = e.target.value; setA(x => ({ ...x, state })) }}>
+                  <option value="">Elija su estado</option>
+                  {stateList.map(s => <option key={s.code} value={s.code}>{s.name}</option>)}
+                </select>
+                <button className="rs-go" onClick={() => go(a.state ? 'situation' : 'state')}>Ver si califico</button>
+                <p className="rs-small">Cuatro preguntas, unos dos minutos. BenefitsPath no es una agencia del gobierno.</p>
+              </div>
             </div>
-            <button className="btn bp" onClick={() => go('state')}>Verificar mis beneficios <Arr s={18} /></button>
-          </div>
-          <div className="fbanner"><Shld /><p className="fbtxt">Este servicio no cuesta nada. BenefitsPath no es una agencia del gobierno.</p></div>
-          <div style={{ marginTop: 24, paddingTop: 20, borderTop: '1px solid var(--border)' }}>
-            <div className="tlbl" style={{ marginBottom: 12 }}>Guías en español</div>
-            <Link href="/es/audiencia-de-apelacion" style={{ display: 'block', fontSize: 14, color: 'var(--green)', marginBottom: 8, textDecoration: 'none' }}>→ Audiencia de apelación de desempleo: preguntas y qué llevar</Link>
-            {[['california', 'California'], ['texas', 'Texas'], ['florida', 'Florida'], ['new-york', 'Nueva York'], ['illinois', 'Illinois'], ['arizona', 'Arizona']].map(([slug, n]) => (
-              <Link key={slug} href={`/es/desempleo/${slug}`} style={{ display: 'block', fontSize: 14, color: 'var(--green)', marginBottom: 8, textDecoration: 'none' }}>→ Desempleo en {n}</Link>
-            ))}
-          </div>
-        </div>
+          </section>
+          <section className="rs-wrap rs-sec" style={{ paddingBottom: 72 }}>
+            <h2 className="rs-h2">Guías en español</h2>
+            <div className="state-index" style={{ columns: '2 320px' }}>
+              <Link href="/es/audiencia-de-apelacion">Audiencia de apelación: preguntas y qué llevar</Link>
+              {[['california', 'California'], ['texas', 'Texas'], ['florida', 'Florida'], ['new-york', 'Nueva York'], ['illinois', 'Illinois'], ['arizona', 'Arizona']].map(([slug, n]) => <Link key={slug} href={`/es/desempleo/${slug}`}>Desempleo en {n}</Link>)}
+            </div>
+          </section>
+        </main>
       )}
 
       {screen === 'state' && (
@@ -198,7 +191,7 @@ export default function ElegibilidadEs() {
             <div className="ic" style={{ margin: 0 }}><div className="ict">Hasta</div><div className="icv">{STATES_ES[si.slug]?.weeks || si.avgWeeks} sem.</div><div className="ics">de beneficios</div></div>
           </div>
           {a.applicationStatus === 'yes_denied' && (
-            <div className="dbox"><div className="dboxt">⚠️ Se lo negaron, pero puede apelar</div><div className="dboxb">Tiene <strong>{si.appealDays} días</strong> desde la fecha de la negación para apelar. No espere.</div></div>
+            <div className="dbox"><div className="dboxt">Se lo negaron, pero puede apelar</div><div className="dboxb">Tiene <strong>{si.appealDays} días</strong> desde la fecha de la negación para apelar. No espere.</div></div>
           )}
 
           <div style={{ marginBottom: 24 }}>
@@ -227,14 +220,15 @@ export default function ElegibilidadEs() {
             <Ext />
           </a>
           <div className="bnav">
-            <Link className="btn bs" href={`/es/desempleo/${si.slug}`}>📄 Guía completa de {nameEs}</Link>
-            {a.applicationStatus === 'yes_denied' && <Link className="btn bamb" href="/es/audiencia-de-apelacion">🗂️ Guía de la audiencia de apelación</Link>}
-            {(a.endReason === 'fired' || a.endReason === 'quit_good_cause' || a.applicationStatus === 'yes_denied') && <Link className="btn bog" href={`/legal-help/${si.slug}`}>⚖️ Buscar ayuda legal (en inglés)</Link>}
+            <Link className="btn bs" href={`/es/desempleo/${si.slug}`}>Guía completa de {nameEs}</Link>
+            {a.applicationStatus === 'yes_denied' && <Link className="btn bamb" href="/es/audiencia-de-apelacion">Guía de la audiencia de apelación</Link>}
+            {(a.endReason === 'fired' || a.endReason === 'quit_good_cause' || a.applicationStatus === 'yes_denied') && <Link className="btn bog" href={`/legal-help/${si.slug}`}>Buscar ayuda legal (en inglés)</Link>}
           </div>
 
           <CertReminderSignup lang="es" defaultState={a.state} source="es-result" />
         </div>
       )}
+      <SiteFooter lang="es" />
     </div>
   )
 }

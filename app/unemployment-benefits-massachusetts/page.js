@@ -3,7 +3,7 @@ import CertReminderSignup from '../../components/CertReminderSignup'
 
 export const metadata = {
   title: 'Unemployment Benefits in Massachusetts — 2026 Guide',
-  description: 'Complete guide to unemployment benefits in Massachusetts. Eligibility requirements, weekly benefit amounts up to $1033/week, how to apply, and how to appeal a denial.',
+  description: 'Complete guide to unemployment benefits in Massachusetts. Eligibility requirements, weekly benefit amounts up to $1,105/week, how to apply, and how to appeal a denial.',
   alternates: {
     canonical: 'https://www.benefitspath.org/unemployment-benefits-massachusetts',
     languages: { 'en-US': 'https://www.benefitspath.org/unemployment-benefits-massachusetts', 'es-US': 'https://www.benefitspath.org/es/desempleo/massachusetts', 'x-default': 'https://www.benefitspath.org/unemployment-benefits-massachusetts' },
@@ -11,9 +11,9 @@ export const metadata = {
 }
 
 export default function Page() {
-  const stats = [['$1033', 'Max Weekly Benefit'], ['30 wks', 'Max Duration'], ['10 days', 'Appeal Deadline']]
+  const stats = [['$1,105', 'Max Weekly Benefit'], ['30 wks', 'Max Duration'], ['10 days', 'Appeal Deadline']]
   const faqs = [
-    { q: 'How much will I receive in unemployment benefits in Massachusetts?', a: 'In Massachusetts, the maximum weekly benefit is $1033 per week. Your actual amount depends on your earnings during the base period. Most claimants receive between $100–$1,033 per week.' },
+    { q: 'How much will I receive in unemployment benefits in Massachusetts?', a: 'In Massachusetts, the maximum weekly benefit is $1,105 per week. Your actual amount depends on your earnings during the base period. Most claimants receive between $100–$1,105 per week.' },
     { q: 'How long can I collect unemployment in Massachusetts?', a: 'Massachusetts offers up to 30 weeks of unemployment benefits during normal economic conditions. Extended benefits may be available during periods of high statewide unemployment.' },
     { q: 'What is the appeal deadline in Massachusetts?', a: 'You have 10 calendar days from the date of your denial notice to file an appeal in Massachusetts. Missing this deadline typically means losing your right to appeal that specific determination.' },
     { q: 'Can I work part-time and still collect benefits in Massachusetts?', a: 'Yes, in most cases. Massachusetts allows you to earn some income while collecting benefits. Your benefits will be reduced proportionally based on your part-time earnings. Report all earnings when you certify each week.' },
@@ -55,7 +55,7 @@ export default function Page() {
 
       <h2 className="prose-h2">Weekly Benefit Amounts in Massachusetts</h2>
       <p className="prose-p">
-        Massachusetts weekly benefit amounts range from <strong>$100–$1,033</strong> per week, with a maximum of <strong>$1033 per week</strong>. Benefits are calculated based on your earnings during the base period — typically the first four of the last five completed calendar quarters.
+        Massachusetts weekly benefit amounts range from <strong>$100–$1,105</strong> per week, with a maximum of <strong>$1,105 per week</strong>. Benefits are calculated based on your earnings during the base period — typically the first four of the last five completed calendar quarters.
       </p>
       <p className="prose-p prose-end">
         You can receive benefits for up to <strong>30 weeks</strong> in Massachusetts. During periods of high statewide unemployment, extended benefits may be available.

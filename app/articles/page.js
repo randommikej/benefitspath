@@ -1,9 +1,10 @@
 import Link from 'next/link'
 import { getAllArticles } from './data/articles'
+import { SiteHeader, SiteFooter } from '../../components/SiteChrome'
 
 export const metadata = {
-  title: 'Unemployment Benefits Articles & Guides | BenefitsPath',
-  description: 'Expert guides on unemployment benefits, appeals, eligibility, and employment law. Free resources to help you understand your rights and navigate the system.',
+  title: 'Unemployment Benefits Articles & Guides',
+  description: 'Guides on unemployment benefits, appeals, eligibility, and employment law. Free resources to help you understand your rights and navigate the system.',
   openGraph: {
     title: 'Unemployment Benefits Articles & Guides | BenefitsPath',
     description: 'Expert guides on unemployment benefits, appeals, eligibility, and employment law.',
@@ -17,107 +18,25 @@ export default function ArticlesPage() {
 
   return (
     <>
-      <link rel="preconnect" href="https://fonts.googleapis.com" />
-      <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-      <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet" />
-      <div style={{ fontFamily: "'DM Sans', system-ui, sans-serif", background: '#f7f5f0', minHeight: '100vh', color: '#1a1714' }}>
-
-        {/* Nav */}
-        <nav className="topnav">
-          <Link href="/" className="topnav-logo">
-            <div className="topnav-mark">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" strokeWidth="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-            </div>
-            <span className="topnav-word">BenefitsPath</span>
-          </Link>
-          <div className="topnav-links">
-            <Link href="/articles" className="topnav-link topnav-opt is-on">Articles</Link>
-            <Link href="/legal-help" className="topnav-link">Find a Lawyer</Link>
-            <Link href="/" className="topnav-cta">Check Eligibility →</Link>
-          </div>
-        </nav>
-
-        {/* Hero */}
-        <div style={{ background: '#2d6a4f', color: '#fff', padding: '48px 24px 56px', textAlign: 'center' }}>
-          <div style={{ maxWidth: 640, margin: '0 auto' }}>
-            <h1 style={{ fontFamily: "'Instrument Serif', serif", fontSize: 'clamp(32px, 5vw, 48px)', lineHeight: 1.2, marginBottom: 16, fontWeight: 400 }}>
-              Guides & Resources
-            </h1>
-            <p style={{ fontSize: 17, lineHeight: 1.7, opacity: 0.9, maxWidth: 480, margin: '0 auto' }}>
-              Expert articles on unemployment benefits, appeals, eligibility, and your employment rights.
-            </p>
+      <SiteHeader />
+      <main>
+        <section className="rs-art-head"><div className="rs-wrap">
+          <h1>Guides to unemployment benefits</h1>
+          <p style={{ fontSize: 20, maxWidth: '34em' }}>Eligibility, appeals, state rules and your rights at work, with links to the official sources.</p>
+        </div></section>
+        <div className="rs-wrap" style={{ paddingTop: 48, paddingBottom: 72 }}>
+          <div className="rs-list">
+            {articles.map((a) => (
+              <Link key={a.slug} href={`/articles/${a.slug}`} className="rs-item">
+                <h2>{a.title}</h2>
+                <p>{a.description}</p>
+                <small>{a.readTime}</small>
+              </Link>
+            ))}
           </div>
         </div>
-
-        {/* Articles Grid */}
-        <div style={{ maxWidth: 880, margin: '0 auto', padding: '48px 24px' }}>
-          {articles.length === 0 ? (
-            <p style={{ textAlign: 'center', color: '#5a524a', fontSize: 16 }}>New articles coming soon.</p>
-          ) : (
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(340px, 1fr))', gap: 24 }}>
-              {articles.map((article) => (
-                <Link
-                  key={article.slug}
-                  href={`/articles/${article.slug}`}
-                  style={{ textDecoration: 'none', color: 'inherit' }}
-                >
-                  <article style={{
-                    background: '#fff',
-                    borderRadius: 16,
-                    padding: 28,
-                    border: '1px solid #e5e0d8',
-                    transition: 'box-shadow 0.2s, border-color 0.2s',
-                    height: '100%',
-                    display: 'flex',
-                    flexDirection: 'column',
-                  }}>
-                    <div style={{ display: 'flex', alignItems: 'center', gap: 10, marginBottom: 14 }}>
-                      <span style={{
-                        background: '#d8f3dc',
-                        color: '#2d6a4f',
-                        fontSize: 12,
-                        fontWeight: 600,
-                        padding: '3px 10px',
-                        borderRadius: 8,
-                        textTransform: 'uppercase',
-                        letterSpacing: '0.03em',
-                      }}>
-                        {article.category}
-                      </span>
-                      <span style={{ fontSize: 13, color: '#8a8078' }}>{article.readTime}</span>
-                    </div>
-                    <h2 style={{ fontFamily: "'Instrument Serif', serif", fontSize: 22, lineHeight: 1.3, marginBottom: 10, fontWeight: 400 }}>
-                      {article.title}
-                    </h2>
-                    <p style={{ fontSize: 15, color: '#5a524a', lineHeight: 1.6, flex: 1 }}>
-                      {article.description}
-                    </p>
-                    <div style={{ marginTop: 16, fontSize: 13, color: '#8a8078' }}>
-                      {new Date(article.publishedAt).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}
-                    </div>
-                  </article>
-                </Link>
-              ))}
-            </div>
-          )}
-        </div>
-
-        {/* CTA */}
-        <div style={{ background: '#fff', borderTop: '1px solid #e5e0d8', padding: '48px 24px', textAlign: 'center' }}>
-          <h2 style={{ fontFamily: "'Instrument Serif', serif", fontSize: 28, marginBottom: 10 }}>Need legal help with your claim?</h2>
-          <p style={{ color: '#5a524a', marginBottom: 24, fontSize: 15, maxWidth: 480, margin: '0 auto 24px' }}>
-            Connect with an experienced employment attorney in your state through our free directory.
-          </p>
-          <Link href="/" style={{ display: 'inline-block', background: '#2d6a4f', color: '#fff', padding: '14px 32px', borderRadius: 12, fontWeight: 700, fontSize: 15, textDecoration: 'none' }}>
-            Check Your Eligibility →
-          </Link>
-        </div>
-
-        {/* Footer */}
-        <div style={{ background: '#1a1714', padding: '24px', textAlign: 'center' }}>
-          <p style={{ color: '#5a524a', fontSize: 13 }}>© 2025 BenefitsPath. <Link href="/" style={{ color: '#5a524a' }}>Back to homepage</Link></p>
-        </div>
-      </div>
+      </main>
+      <SiteFooter />
     </>
   )
 }

@@ -1,4 +1,9 @@
 import { SeoLayout, CTABlock, FAQSection } from '../../components/SeoTemplate'
+import { STATE_DATA } from '../../lib/data'
+
+const TABLE = Object.values(STATE_DATA)
+  .sort((a, b) => b.weeklyMax - a.weeklyMax)
+  .map((d) => [d.name, `$${d.weeklyMax.toLocaleString('en-US')}${d.weeklyMaxDep ? ` (up to $${d.weeklyMaxDep.toLocaleString('en-US')} with dependents)` : ''}`, `${d.avgWeeks} weeks`, `/unemployment-benefits-${d.slug}`])
 
 export const metadata = {
   title: 'Unemployment Benefits Calculator — Estimate Your Weekly Pay',
@@ -27,50 +32,37 @@ export default function Page() {
       </p>
 
       <h2 className="prose-h2">Example Calculation</h2>
-      <div style={{ background: '#fff', border: '1px solid #e5e0d8', borderRadius: 14, padding: 24, marginBottom: 32 }}>
-        <p style={{ fontSize: 15, color: '#5a524a', marginBottom: 12 }}>Say you earned $60,000/year ($1,154/week average). In a state that pays 50% of your average weekly wage:</p>
+      <div style={{ background: '#fff', border: '1px solid #c3cec8', borderRadius: 14, padding: 24, marginBottom: 32 }}>
+        <p style={{ fontSize: 15, color: '#33423b', marginBottom: 12 }}>Say you earned $60,000/year ($1,154/week average). In a state that pays 50% of your average weekly wage:</p>
         <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 12 }}>
           {[['Average weekly wage', '$1,154'], ['State formula', '× 50%'], ['Calculated WBA', '$577'], ['State cap (if lower)', 'Applies here']].map(([l, v]) => (
-            <div key={l} style={{ background: '#f7f5f0', borderRadius: 8, padding: 14 }}>
-              <div style={{ fontSize: 12, color: '#8a8078', marginBottom: 4 }}>{l}</div>
-              <div style={{ fontSize: 18, fontWeight: 600, color: '#2d6a4f' }}>{v}</div>
+            <div key={l} style={{ background: '#ffffff', borderRadius: 8, padding: 14 }}>
+              <div style={{ fontSize: 12, color: '#4f6057', marginBottom: 4 }}>{l}</div>
+              <div style={{ fontSize: 18, fontWeight: 600, color: '#00573d' }}>{v}</div>
             </div>
           ))}
         </div>
-        <p style={{ fontSize: 14, color: '#8a8078', marginTop: 12, marginBottom: 0 }}>If your state's maximum weekly benefit is $500, your actual WBA would be $500, not $577.</p>
+        <p style={{ fontSize: 14, color: '#4f6057', marginTop: 12, marginBottom: 0 }}>If your state's maximum weekly benefit is $500, your actual WBA would be $500, not $577.</p>
       </div>
 
       <h2 className="prose-h2">Weekly Benefit Maximums by State</h2>
-      <p style={{ fontSize: 15, color: '#5a524a', marginBottom: 16 }}>Weekly benefit maximums vary widely across states. Here are some examples:</p>
+      <p style={{ fontSize: 15, color: '#33423b', marginBottom: 16 }}>Weekly benefit maximums vary widely across states. These are the July 2026 figures published by the US Department of Labor. Your own amount depends on what you earned.</p>
       <div style={{ overflowX: 'auto', marginBottom: 32 }}>
         <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: 15 }}>
           <thead>
-            <tr style={{ background: '#f0ede6' }}>
+            <tr style={{ background: '#e6eee9' }}>
               {['State', 'Max Weekly Benefit', 'Max Duration', 'State Portal'].map(h => (
-                <th key={h} style={{ padding: '10px 14px', textAlign: 'left', fontWeight: 600, fontSize: 13, color: '#5a524a', borderBottom: '2px solid #e5e0d8' }}>{h}</th>
+                <th key={h} style={{ padding: '10px 14px', textAlign: 'left', fontWeight: 600, fontSize: 13, color: '#33423b', borderBottom: '2px solid #c3cec8' }}>{h}</th>
               ))}
             </tr>
           </thead>
           <tbody>
-            {[
-              ['Washington', '$1,079', '26 weeks', '/unemployment-benefits-washington'],
-              ['Massachusetts', '$1,033', '30 weeks', '/unemployment-benefits-massachusetts'],
-              ['Minnesota', '$857', '26 weeks', '/unemployment-benefits-minnesota'],
-              ['New Jersey', '$830', '26 weeks', '/unemployment-benefits-new-jersey'],
-              ['Oregon', '$783', '26 weeks', '/unemployment-benefits-oregon'],
-              ['Colorado', '$781', '26 weeks', '/unemployment-benefits-colorado'],
-              ['Connecticut', '$760', '26 weeks', '/unemployment-benefits-connecticut'],
-              ['Illinois', '$742', '26 weeks', '/unemployment-benefits-illinois'],
-              ['Texas', '$563', '26 weeks', '/unemployment-benefits-texas'],
-              ['California', '$450', '26 weeks', '/unemployment-benefits-california'],
-              ['Florida', '$275', '12 weeks', '/unemployment-benefits-florida'],
-              ['Mississippi', '$235', '13 weeks', '/unemployment-benefits-mississippi'],
-            ].map(([state, wba, dur, href]) => (
-              <tr key={state} style={{ borderBottom: '1px solid #e5e0d8' }}>
+            {TABLE.map(([state, wba, dur, href]) => (
+              <tr key={state} style={{ borderBottom: '1px solid #c3cec8' }}>
                 <td style={{ padding: '10px 14px', fontWeight: 500 }}>{state}</td>
-                <td style={{ padding: '10px 14px', color: '#2d6a4f', fontWeight: 600 }}>{wba}</td>
-                <td style={{ padding: '10px 14px', color: '#5a524a' }}>{dur}</td>
-                <td style={{ padding: '10px 14px' }}><a href={href} style={{ color: '#1e40af', fontSize: 13 }}>Details →</a></td>
+                <td style={{ padding: '10px 14px', color: '#00573d', fontWeight: 600 }}>{wba}</td>
+                <td style={{ padding: '10px 14px', color: '#33423b' }}>{dur}</td>
+                <td style={{ padding: '10px 14px' }}><a href={href} style={{ color: '#00573d', fontSize: 13 }}>Details →</a></td>
               </tr>
             ))}
           </tbody>

@@ -3,7 +3,7 @@ import CertReminderSignup from '../../components/CertReminderSignup'
 
 export const metadata = {
   title: 'Unemployment Benefits in Virginia — 2026 Guide',
-  description: 'Complete guide to unemployment benefits in Virginia. Eligibility requirements, weekly benefit amounts up to $378/week, how to apply, and how to appeal a denial.',
+  description: 'Complete guide to unemployment benefits in Virginia. Eligibility requirements, weekly benefit amounts up to $478/week, how to apply, and how to appeal a denial.',
   alternates: {
     canonical: 'https://www.benefitspath.org/unemployment-benefits-virginia',
     languages: { 'en-US': 'https://www.benefitspath.org/unemployment-benefits-virginia', 'es-US': 'https://www.benefitspath.org/es/desempleo/virginia', 'x-default': 'https://www.benefitspath.org/unemployment-benefits-virginia' },
@@ -11,9 +11,9 @@ export const metadata = {
 }
 
 export default function Page() {
-  const stats = [['$378', 'Max Weekly Benefit'], ['26 wks', 'Max Duration'], ['30 days', 'Appeal Deadline']]
+  const stats = [['$478', 'Max Weekly Benefit'], ['26 wks', 'Max Duration'], ['30 days', 'Appeal Deadline']]
   const faqs = [
-    { q: 'How much will I receive in unemployment benefits in Virginia?', a: 'In Virginia, the maximum weekly benefit is $378 per week. Your actual amount depends on your earnings during the base period. Most claimants receive between $60–$378 per week.' },
+    { q: 'How much will I receive in unemployment benefits in Virginia?', a: 'In Virginia, the maximum weekly benefit is $478 per week. Your actual amount depends on your earnings during the base period. Most claimants receive between $60–$478 per week.' },
     { q: 'How long can I collect unemployment in Virginia?', a: 'Virginia offers up to 26 weeks of unemployment benefits during normal economic conditions. Extended benefits may be available during periods of high statewide unemployment.' },
     { q: 'What is the appeal deadline in Virginia?', a: 'You have 30 calendar days from the date of your denial notice to file an appeal in Virginia. Missing this deadline typically means losing your right to appeal that specific determination.' },
     { q: 'Can I work part-time and still collect benefits in Virginia?', a: 'Yes, in most cases. Virginia allows you to earn some income while collecting benefits. Your benefits will be reduced proportionally based on your part-time earnings. Report all earnings when you certify each week.' },
@@ -55,7 +55,7 @@ export default function Page() {
 
       <h2 className="prose-h2">Weekly Benefit Amounts in Virginia</h2>
       <p className="prose-p">
-        Virginia weekly benefit amounts range from <strong>$60–$378</strong> per week, with a maximum of <strong>$378 per week</strong>. Benefits are calculated based on your earnings during the base period — typically the first four of the last five completed calendar quarters.
+        Virginia weekly benefit amounts range from <strong>$60–$478</strong> per week, with a maximum of <strong>$478 per week</strong>. Benefits are calculated based on your earnings during the base period — typically the first four of the last five completed calendar quarters.
       </p>
       <p className="prose-p prose-end">
         You can receive benefits for up to <strong>26 weeks</strong> in Virginia. During periods of high statewide unemployment, extended benefits may be available.

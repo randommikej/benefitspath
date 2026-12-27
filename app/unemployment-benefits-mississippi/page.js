@@ -11,13 +11,13 @@ export const metadata = {
 }
 
 export default function Page() {
-  const stats = [['$235', 'Max Weekly Benefit'], ['13 wks', 'Max Duration'], ['30 days', 'Appeal Deadline']]
+  const stats = [['$235', 'Max Weekly Benefit'], ['26 wks', 'Max Duration'], ['14 days', 'Appeal Deadline']]
   const faqs = [
     { q: 'How much will I receive in unemployment benefits in Mississippi?', a: 'In Mississippi, the maximum weekly benefit is $235 per week. Your actual amount depends on your earnings during the base period. Most claimants receive between $30–$235 per week.' },
-    { q: 'How long can I collect unemployment in Mississippi?', a: 'Mississippi offers up to 13 weeks of unemployment benefits during normal economic conditions. Extended benefits may be available during periods of high statewide unemployment.' },
-    { q: 'What is the appeal deadline in Mississippi?', a: 'You have 30 calendar days from the date of your denial notice to file an appeal in Mississippi. Missing this deadline typically means losing your right to appeal that specific determination.' },
+    { q: 'How long can I collect unemployment in Mississippi?', a: 'Mississippi offers up to 26 weeks of unemployment benefits during normal economic conditions. Extended benefits may be available during periods of high statewide unemployment.' },
+    { q: 'What is the appeal deadline in Mississippi?', a: 'You have 14 calendar days from the date of your denial notice to file an appeal in Mississippi. Missing this deadline typically means losing your right to appeal that specific determination.' },
     { q: 'Can I work part-time and still collect benefits in Mississippi?', a: 'Yes, in most cases. Mississippi allows you to earn some income while collecting benefits. Your benefits will be reduced proportionally based on your part-time earnings. Report all earnings when you certify each week.' },
-    { q: 'What if my employer contests my Mississippi unemployment claim?', a: 'Your employer has the right to contest your claim. If they do, your case will be reviewed and you may need to provide additional information. If denied after a contest, you have 30 days to appeal.' },
+    { q: 'What if my employer contests my Mississippi unemployment claim?', a: 'Your employer has the right to contest your claim. If they do, your case will be reviewed and you may need to provide additional information. If denied after a contest, you have 14 days to appeal.' },
   ]
 
   return (
@@ -48,7 +48,7 @@ export default function Page() {
         To qualify for unemployment benefits in Mississippi, you generally must meet these requirements:
       </p>
       <ul className="prose-ul">
-        {['You must have earned wages in at least two quarters. Mississippi has the lowest maximum weekly benefit and limits benefits to 13 weeks', 'You must be unemployed through no fault of your own (layoff, reduction in force, or similar)', 'You must be actively seeking full-time work and available to accept suitable employment', 'You must certify weekly that you are still unemployed and actively job searching'].map(r => (
+        {['You must have earned wages in at least two quarters. Mississippi has the lowest maximum weekly benefit and limits benefits to 26 weeks', 'You must be unemployed through no fault of your own (layoff, reduction in force, or similar)', 'You must be actively seeking full-time work and available to accept suitable employment', 'You must certify weekly that you are still unemployed and actively job searching'].map(r => (
           <li key={r} className="prose-li">{r}</li>
         ))}
       </ul>
@@ -58,7 +58,7 @@ export default function Page() {
         Mississippi weekly benefit amounts range from <strong>$30–$235</strong> per week, with a maximum of <strong>$235 per week</strong>. Benefits are calculated based on your earnings during the base period — typically the first four of the last five completed calendar quarters.
       </p>
       <p className="prose-p prose-end">
-        You can receive benefits for up to <strong>13 weeks</strong> in Mississippi. During periods of high statewide unemployment, extended benefits may be available.
+        You can receive benefits for up to <strong>26 weeks</strong> in Mississippi. During periods of high statewide unemployment, extended benefits may be available.
       </p>
 
       <h2 className="prose-h2">How to Apply for Unemployment in Mississippi</h2>
@@ -74,10 +74,10 @@ export default function Page() {
 
       <h2 className="prose-h2">How to Appeal a Denial in Mississippi</h2>
       <div className="sg-deadline">
-        <strong>Mississippi Appeal Deadline: 30 calendar days from your denial notice</strong>
+        <strong>Mississippi Appeal Deadline: 14 calendar days from your denial notice</strong>
       </div>
       <p className="prose-p prose-end">
-        Mississippi allows 30 calendar days to appeal through the MDES appeals system.
+        Mississippi allows 14 calendar days to appeal through the MDES appeals system.
       </p>
 
       <CTABlock title="Generate Your Mississippi Appeal Letter" description="Our free tool creates a professional appeal letter tailored to your situation and Mississippi unemployment law." href="/" btnText="Create My Appeal Letter" variant="green" />

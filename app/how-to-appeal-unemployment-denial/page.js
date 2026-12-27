@@ -53,10 +53,10 @@ export default function Page() {
         ['6', 'Prepare for your hearing', 'Most appeals result in a phone or in-person hearing. You\'ll have the chance to present your case. Be organized, professional, and stick to the facts.'],
       ].map(([num, title, desc]) => (
         <div key={num} style={{ display: 'flex', gap: 16, marginBottom: 24 }}>
-          <div style={{ width: 36, height: 36, borderRadius: '50%', background: '#2d6a4f', color: '#fff', display: 'flex', alignItems: 'center', justifyContent: 'center', fontWeight: 700, fontSize: 14, flexShrink: 0, marginTop: 2 }}>{num}</div>
+          <div style={{ width: 36, height: 36, borderRadius: '50%', background: '#00573d', color: '#fff', display: 'flex', alignItems: 'center', justifyContent: 'center', fontWeight: 700, fontSize: 14, flexShrink: 0, marginTop: 2 }}>{num}</div>
           <div>
-            <h3 style={{ fontSize: 17, fontWeight: 600, marginBottom: 6, marginTop: 0, color: '#1a1714' }}>{title}</h3>
-            <p style={{ fontSize: 15, color: '#5a524a', lineHeight: 1.7, marginBottom: 0 }}>{desc}</p>
+            <h3 style={{ fontSize: 17, fontWeight: 600, marginBottom: 6, marginTop: 0, color: '#14201b' }}>{title}</h3>
+            <p style={{ fontSize: 15, color: '#33423b', lineHeight: 1.7, marginBottom: 0 }}>{desc}</p>
           </div>
         </div>
       ))}

@@ -3,7 +3,7 @@ import CertReminderSignup from '../../components/CertReminderSignup'
 
 export const metadata = {
   title: 'Unemployment Benefits in Ohio — 2026 Guide',
-  description: 'Complete guide to unemployment benefits in Ohio. Eligibility requirements, weekly benefit amounts up to $647/week, how to apply, and how to appeal a denial.',
+  description: 'Complete guide to unemployment benefits in Ohio. Eligibility requirements, weekly benefit amounts up to $624/week, how to apply, and how to appeal a denial.',
   alternates: {
     canonical: 'https://www.benefitspath.org/unemployment-benefits-ohio',
     languages: { 'en-US': 'https://www.benefitspath.org/unemployment-benefits-ohio', 'es-US': 'https://www.benefitspath.org/es/desempleo/ohio', 'x-default': 'https://www.benefitspath.org/unemployment-benefits-ohio' },
@@ -11,9 +11,9 @@ export const metadata = {
 }
 
 export default function Page() {
-  const stats = [['$647', 'Max Weekly Benefit'], ['26 wks', 'Max Duration'], ['21 days', 'Appeal Deadline']]
+  const stats = [['$624', 'Max Weekly Benefit'], ['26 wks', 'Max Duration'], ['21 days', 'Appeal Deadline']]
   const faqs = [
-    { q: 'How much will I receive in unemployment benefits in Ohio?', a: 'In Ohio, the maximum weekly benefit is $647 per week. Your actual amount depends on your earnings during the base period. Most claimants receive between $115–$647 per week.' },
+    { q: 'How much will I receive in unemployment benefits in Ohio?', a: 'In Ohio, the maximum weekly benefit is $624 per week. Your actual amount depends on your earnings during the base period. Most claimants receive between $115–$624 per week.' },
     { q: 'How long can I collect unemployment in Ohio?', a: 'Ohio offers up to 26 weeks of unemployment benefits during normal economic conditions. Extended benefits may be available during periods of high statewide unemployment.' },
     { q: 'What is the appeal deadline in Ohio?', a: 'You have 21 calendar days from the date of your denial notice to file an appeal in Ohio. Missing this deadline typically means losing your right to appeal that specific determination.' },
     { q: 'Can I work part-time and still collect benefits in Ohio?', a: 'Yes, in most cases. Ohio allows you to earn some income while collecting benefits. Your benefits will be reduced proportionally based on your part-time earnings. Report all earnings when you certify each week.' },
@@ -55,7 +55,7 @@ export default function Page() {
 
       <h2 className="prose-h2">Weekly Benefit Amounts in Ohio</h2>
       <p className="prose-p">
-        Ohio weekly benefit amounts range from <strong>$115–$647</strong> per week, with a maximum of <strong>$647 per week</strong>. Benefits are calculated based on your earnings during the base period — typically the first four of the last five completed calendar quarters.
+        Ohio weekly benefit amounts range from <strong>$115–$624</strong> per week, with a maximum of <strong>$624 per week</strong>. Benefits are calculated based on your earnings during the base period — typically the first four of the last five completed calendar quarters.
       </p>
       <p className="prose-p prose-end">
         You can receive benefits for up to <strong>26 weeks</strong> in Ohio. During periods of high statewide unemployment, extended benefits may be available.

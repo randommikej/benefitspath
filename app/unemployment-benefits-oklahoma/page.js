@@ -3,7 +3,7 @@ import CertReminderSignup from '../../components/CertReminderSignup'
 
 export const metadata = {
   title: 'Unemployment Benefits in Oklahoma — 2026 Guide',
-  description: 'Complete guide to unemployment benefits in Oklahoma. Eligibility requirements, weekly benefit amounts up to $539/week, how to apply, and how to appeal a denial.',
+  description: 'Complete guide to unemployment benefits in Oklahoma. Eligibility requirements, weekly benefit amounts up to $649/week, how to apply, and how to appeal a denial.',
   alternates: {
     canonical: 'https://www.benefitspath.org/unemployment-benefits-oklahoma',
     languages: { 'en-US': 'https://www.benefitspath.org/unemployment-benefits-oklahoma', 'es-US': 'https://www.benefitspath.org/es/desempleo/oklahoma', 'x-default': 'https://www.benefitspath.org/unemployment-benefits-oklahoma' },
@@ -11,10 +11,10 @@ export const metadata = {
 }
 
 export default function Page() {
-  const stats = [['$539', 'Max Weekly Benefit'], ['26 wks', 'Max Duration'], ['10 days', 'Appeal Deadline']]
+  const stats = [['$649', 'Max Weekly Benefit'], ['16 wks', 'Max Duration'], ['10 days', 'Appeal Deadline']]
   const faqs = [
-    { q: 'How much will I receive in unemployment benefits in Oklahoma?', a: 'In Oklahoma, the maximum weekly benefit is $539 per week. Your actual amount depends on your earnings during the base period. Most claimants receive between $16–$539 per week.' },
-    { q: 'How long can I collect unemployment in Oklahoma?', a: 'Oklahoma offers up to 26 weeks of unemployment benefits during normal economic conditions. Extended benefits may be available during periods of high statewide unemployment.' },
+    { q: 'How much will I receive in unemployment benefits in Oklahoma?', a: 'In Oklahoma, the maximum weekly benefit is $649 per week. Your actual amount depends on your earnings during the base period. Most claimants receive between $16–$649 per week.' },
+    { q: 'How long can I collect unemployment in Oklahoma?', a: 'Oklahoma offers up to 16 weeks of unemployment benefits during normal economic conditions. Extended benefits may be available during periods of high statewide unemployment.' },
     { q: 'What is the appeal deadline in Oklahoma?', a: 'You have 10 calendar days from the date of your denial notice to file an appeal in Oklahoma. Missing this deadline typically means losing your right to appeal that specific determination.' },
     { q: 'Can I work part-time and still collect benefits in Oklahoma?', a: 'Yes, in most cases. Oklahoma allows you to earn some income while collecting benefits. Your benefits will be reduced proportionally based on your part-time earnings. Report all earnings when you certify each week.' },
     { q: 'What if my employer contests my Oklahoma unemployment claim?', a: 'Your employer has the right to contest your claim. If they do, your case will be reviewed and you may need to provide additional information. If denied after a contest, you have 10 days to appeal.' },
@@ -55,10 +55,10 @@ export default function Page() {
 
       <h2 className="prose-h2">Weekly Benefit Amounts in Oklahoma</h2>
       <p className="prose-p">
-        Oklahoma weekly benefit amounts range from <strong>$16–$539</strong> per week, with a maximum of <strong>$539 per week</strong>. Benefits are calculated based on your earnings during the base period — typically the first four of the last five completed calendar quarters.
+        Oklahoma weekly benefit amounts range from <strong>$16–$649</strong> per week, with a maximum of <strong>$649 per week</strong>. Benefits are calculated based on your earnings during the base period — typically the first four of the last five completed calendar quarters.
       </p>
       <p className="prose-p prose-end">
-        You can receive benefits for up to <strong>26 weeks</strong> in Oklahoma. During periods of high statewide unemployment, extended benefits may be available.
+        You can receive benefits for up to <strong>16 weeks</strong> in Oklahoma. During periods of high statewide unemployment, extended benefits may be available.
       </p>
 
       <h2 className="prose-h2">How to Apply for Unemployment in Oklahoma</h2>

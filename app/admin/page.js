@@ -91,7 +91,7 @@ export default function AdminPage() {
     else setMsg(`❌ Error: ${data.error}`)
   }
 
-  const S = { page: { maxWidth: 700, margin: '0 auto', padding: '40px 24px', fontFamily: 'system-ui, sans-serif' }, h1: { fontSize: 28, marginBottom: 8 }, label: { display: 'block', fontSize: 13, fontWeight: 600, marginBottom: 4, color: '#5a524a' }, input: { width: '100%', padding: '10px 14px', border: '1.5px solid #e5e0d8', borderRadius: 8, fontFamily: 'inherit', fontSize: 15, marginBottom: 14, boxSizing: 'border-box' }, btn: { padding: '12px 24px', background: '#2d6a4f', color: '#fff', border: 'none', borderRadius: 10, fontSize: 15, fontWeight: 600, cursor: 'pointer' }, card: { background: '#fff', border: '1px solid #e5e0d8', borderRadius: 12, padding: 16, marginBottom: 12 } }
+  const S = { page: { maxWidth: 700, margin: '0 auto', padding: '40px 24px', fontFamily: 'system-ui, sans-serif' }, h1: { fontSize: 28, marginBottom: 8 }, label: { display: 'block', fontSize: 13, fontWeight: 600, marginBottom: 4, color: '#33423b' }, input: { width: '100%', padding: '10px 14px', border: '1.5px solid #c3cec8', borderRadius: 8, fontFamily: 'inherit', fontSize: 15, marginBottom: 14, boxSizing: 'border-box' }, btn: { padding: '12px 24px', background: '#00573d', color: '#fff', border: 'none', borderRadius: 10, fontSize: 15, fontWeight: 600, cursor: 'pointer' }, card: { background: '#fff', border: '1px solid #c3cec8', borderRadius: 12, padding: 16, marginBottom: 12 } }
 
   if (!authed) return (
     <div style={S.page}>
@@ -106,12 +106,12 @@ export default function AdminPage() {
   return (
     <div style={S.page}>
       <h1 style={S.h1}>BenefitsPath Admin</h1>
-      <p style={{ color: '#5a524a', marginBottom: 32 }}>Add and manage paid attorney listings that appear on BenefitsPath.</p>
+      <p style={{ color: '#33423b', marginBottom: 32 }}>Add and manage paid attorney listings that appear on BenefitsPath.</p>
 
 
       <h2 style={{ fontSize: 20, marginBottom: 6 }}>Sales Reps ({reps.length})</h2>
-      <p style={{ color: '#5a524a', fontSize: 14, marginBottom: 16 }}>Each rep gets a unique link. Attorneys who sign up through it earn that rep $100 for every paid month. "Unpaid" is what you owe them right now.</p>
-      <div style={{ background: '#f7f5f0', borderRadius: 12, padding: 24, marginBottom: 16 }}>
+      <p style={{ color: '#33423b', fontSize: 14, marginBottom: 16 }}>Each rep gets a unique link. Attorneys who sign up through it earn that rep $100 for every paid month. "Unpaid" is what you owe them right now.</p>
+      <div style={{ background: '#ffffff', borderRadius: 12, padding: 24, marginBottom: 16 }}>
         {[['name', 'Rep Name *', 'text', 'e.g. Jordan Lee'], ['email', 'Email', 'email', 'jordan@email.com'], ['phone', 'Phone', 'tel', '702-555-0100']].map(([k, l, t, p]) => (
           <div key={k}><label style={S.label}>{l}</label><input style={S.input} type={t} placeholder={p} value={repForm[k]} onChange={e => setRepForm(f => ({ ...f, [k]: e.target.value }))} /></div>
         ))}
@@ -123,25 +123,25 @@ export default function AdminPage() {
           <div style={{ display: 'flex', justifyContent: 'space-between', gap: 12, flexWrap: 'wrap' }}>
             <div style={{ minWidth: 0 }}>
               <strong style={{ fontSize: 16 }}>{r.name}</strong>{!r.active && <span style={{ fontSize: 12, color: '#991b1b', marginLeft: 8 }}>Link off</span>}
-              <div style={{ fontSize: 12, color: '#8a8078', marginTop: 4 }}>{[r.email, r.phone].filter(Boolean).join(' · ')}</div>
-              <div style={{ fontSize: 12, color: '#2d6a4f', marginTop: 4, wordBreak: 'break-all', cursor: 'pointer' }} onClick={() => copy(r.link)} title="Click to copy">{r.link}</div>
+              <div style={{ fontSize: 12, color: '#4f6057', marginTop: 4 }}>{[r.email, r.phone].filter(Boolean).join(' · ')}</div>
+              <div style={{ fontSize: 12, color: '#00573d', marginTop: 4, wordBreak: 'break-all', cursor: 'pointer' }} onClick={() => copy(r.link)} title="Click to copy">{r.link}</div>
             </div>
             <div style={{ textAlign: 'right', fontSize: 13 }}>
               <div><strong>{r.active_listings}</strong> active listings</div>
-              <div style={{ color: r.unpaid_cents ? '#92400e' : '#5a524a' }}>Unpaid: <strong>{usd(r.unpaid_cents)}</strong></div>
-              <div style={{ color: '#8a8078' }}>Paid to date: {usd(r.paid_cents)}</div>
+              <div style={{ color: r.unpaid_cents ? '#92400e' : '#33423b' }}>Unpaid: <strong>{usd(r.unpaid_cents)}</strong></div>
+              <div style={{ color: '#4f6057' }}>Paid to date: {usd(r.paid_cents)}</div>
             </div>
           </div>
           <div style={{ display: 'flex', gap: 8, marginTop: 12 }}>
             <button style={{ ...S.btn, padding: '8px 14px', fontSize: 13, opacity: r.unpaid_cents ? 1 : 0.4 }} disabled={!r.unpaid_cents} onClick={() => recordPayout(r)}>Record payout</button>
-            <button style={{ ...S.btn, padding: '8px 14px', fontSize: 13, background: '#fff', color: '#5a524a', border: '1px solid #e5e0d8' }} onClick={() => toggleRep(r)}>{r.active ? 'Turn link off' : 'Turn link on'}</button>
+            <button style={{ ...S.btn, padding: '8px 14px', fontSize: 13, background: '#fff', color: '#33423b', border: '1px solid #c3cec8' }} onClick={() => toggleRep(r)}>{r.active ? 'Turn link off' : 'Turn link on'}</button>
           </div>
         </div>
       ))}
       <div style={{ height: 32 }} />
 
       <h2 style={{ fontSize: 20, marginBottom: 16 }}>Add New Attorney</h2>
-      <div style={{ background: '#f7f5f0', borderRadius: 12, padding: 24, marginBottom: 32 }}>
+      <div style={{ background: '#ffffff', borderRadius: 12, padding: 24, marginBottom: 32 }}>
         {[['name', 'Full Name *', 'text', 'e.g. Sarah Mitchell'], ['firm', 'Law Firm Name', 'text', 'e.g. Mitchell Employment Law'], ['phone', 'Phone Number', 'tel', '1-800-555-0100'], ['email', 'Email', 'email', 'attorney@firm.com'], ['website', 'Website URL', 'url', 'https://firm.com'], ['tags', 'Practice Areas (comma-separated)', 'text', 'UI Appeals, Wrongful Termination'], ['states', 'States (comma-separated or ALL)', 'text', 'CA, TX or ALL']].map(([k, l, t, p]) => (
           <div key={k}><label style={S.label}>{l}</label><input style={S.input} type={t} placeholder={p} value={form[k]} onChange={e => setForm(f => ({ ...f, [k]: e.target.value }))} /></div>
         ))}
@@ -160,17 +160,17 @@ export default function AdminPage() {
       </div>
 
       <h2 style={{ fontSize: 20, marginBottom: 16 }}>Current Listings ({attorneys.length})</h2>
-      {attorneys.length === 0 ? <p style={{ color: '#8a8078' }}>No listings yet.</p> : attorneys.map(a => (
+      {attorneys.length === 0 ? <p style={{ color: '#4f6057' }}>No listings yet.</p> : attorneys.map(a => (
         <div key={a.id} style={S.card}>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start' }}>
             <div>
               <strong style={{ fontSize: 16 }}>{a.name}</strong>
-              {a.featured && <span style={{ background: '#d8f3dc', color: '#2d6a4f', fontSize: 11, padding: '2px 8px', borderRadius: 20, marginLeft: 8, fontWeight: 700 }}>FEATURED</span>}
-              <div style={{ fontSize: 13, color: '#5a524a', marginTop: 4 }}>{a.firm}</div>
-              <div style={{ fontSize: 12, color: '#8a8078', marginTop: 4 }}>{a.phone} · {a.email}</div>
-              <div style={{ fontSize: 12, color: '#8a8078' }}>States: {(a.states || []).join(', ')} · Tier: {a.paid_tier}{a.rep_id ? ` · Rep: ${repName(a.rep_id) || a.rep_id}` : ''}</div>
+              {a.featured && <span style={{ background: '#dcebe3', color: '#00573d', fontSize: 11, padding: '2px 8px', borderRadius: 20, marginLeft: 8, fontWeight: 700 }}>FEATURED</span>}
+              <div style={{ fontSize: 13, color: '#33423b', marginTop: 4 }}>{a.firm}</div>
+              <div style={{ fontSize: 12, color: '#4f6057', marginTop: 4 }}>{a.phone} · {a.email}</div>
+              <div style={{ fontSize: 12, color: '#4f6057' }}>States: {(a.states || []).join(', ')} · Tier: {a.paid_tier}{a.rep_id ? ` · Rep: ${repName(a.rep_id) || a.rep_id}` : ''}</div>
             </div>
-            <span style={{ background: a.active ? '#d8f3dc' : '#fee2e2', color: a.active ? '#2d6a4f' : '#991b1b', fontSize: 12, padding: '3px 10px', borderRadius: 20, fontWeight: 600 }}>{a.active ? 'Active' : 'Inactive'}</span>
+            <span style={{ background: a.active ? '#dcebe3' : '#fee2e2', color: a.active ? '#00573d' : '#991b1b', fontSize: 12, padding: '3px 10px', borderRadius: 20, fontWeight: 600 }}>{a.active ? 'Active' : 'Inactive'}</span>
           </div>
         </div>
       ))}

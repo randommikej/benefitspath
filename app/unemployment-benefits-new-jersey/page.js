@@ -3,7 +3,7 @@ import CertReminderSignup from '../../components/CertReminderSignup'
 
 export const metadata = {
   title: 'Unemployment Benefits in New Jersey — 2026 Guide',
-  description: 'Complete guide to unemployment benefits in New Jersey. Eligibility requirements, weekly benefit amounts up to $830/week, how to apply, and how to appeal a denial.',
+  description: 'Complete guide to unemployment benefits in New Jersey. Eligibility requirements, weekly benefit amounts up to $905/week, how to apply, and how to appeal a denial.',
   alternates: {
     canonical: 'https://www.benefitspath.org/unemployment-benefits-new-jersey',
     languages: { 'en-US': 'https://www.benefitspath.org/unemployment-benefits-new-jersey', 'es-US': 'https://www.benefitspath.org/es/desempleo/new-jersey', 'x-default': 'https://www.benefitspath.org/unemployment-benefits-new-jersey' },
@@ -11,9 +11,9 @@ export const metadata = {
 }
 
 export default function Page() {
-  const stats = [['$830', 'Max Weekly Benefit'], ['26 wks', 'Max Duration'], ['21 days', 'Appeal Deadline']]
+  const stats = [['$905', 'Max Weekly Benefit'], ['26 wks', 'Max Duration'], ['21 days', 'Appeal Deadline']]
   const faqs = [
-    { q: 'How much will I receive in unemployment benefits in New Jersey?', a: 'In New Jersey, the maximum weekly benefit is $830 per week. Your actual amount depends on your earnings during the base period. Most claimants receive between $108–$830 per week.' },
+    { q: 'How much will I receive in unemployment benefits in New Jersey?', a: 'In New Jersey, the maximum weekly benefit is $905 per week. Your actual amount depends on your earnings during the base period. Most claimants receive between $108–$905 per week.' },
     { q: 'How long can I collect unemployment in New Jersey?', a: 'New Jersey offers up to 26 weeks of unemployment benefits during normal economic conditions. Extended benefits may be available during periods of high statewide unemployment.' },
     { q: 'What is the appeal deadline in New Jersey?', a: 'You have 21 calendar days from the date of your denial notice to file an appeal in New Jersey. Missing this deadline typically means losing your right to appeal that specific determination.' },
     { q: 'Can I work part-time and still collect benefits in New Jersey?', a: 'Yes, in most cases. New Jersey allows you to earn some income while collecting benefits. Your benefits will be reduced proportionally based on your part-time earnings. Report all earnings when you certify each week.' },
@@ -55,7 +55,7 @@ export default function Page() {
 
       <h2 className="prose-h2">Weekly Benefit Amounts in New Jersey</h2>
       <p className="prose-p">
-        New Jersey weekly benefit amounts range from <strong>$108–$830</strong> per week, with a maximum of <strong>$830 per week</strong>. Benefits are calculated based on your earnings during the base period — typically the first four of the last five completed calendar quarters.
+        New Jersey weekly benefit amounts range from <strong>$108–$905</strong> per week, with a maximum of <strong>$905 per week</strong>. Benefits are calculated based on your earnings during the base period — typically the first four of the last five completed calendar quarters.
       </p>
       <p className="prose-p prose-end">
         You can receive benefits for up to <strong>26 weeks</strong> in New Jersey. During periods of high statewide unemployment, extended benefits may be available.

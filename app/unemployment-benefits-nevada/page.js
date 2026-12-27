@@ -3,7 +3,7 @@ import CertReminderSignup from '../../components/CertReminderSignup'
 
 export const metadata = {
   title: 'Unemployment Benefits in Nevada — 2026 Guide',
-  description: 'Complete guide to unemployment benefits in Nevada. Eligibility requirements, weekly benefit amounts up to $469/week, how to apply, and how to appeal a denial.',
+  description: 'Complete guide to unemployment benefits in Nevada. Eligibility requirements, weekly benefit amounts up to $657/week, how to apply, and how to appeal a denial.',
   alternates: {
     canonical: 'https://www.benefitspath.org/unemployment-benefits-nevada',
     languages: { 'en-US': 'https://www.benefitspath.org/unemployment-benefits-nevada', 'es-US': 'https://www.benefitspath.org/es/desempleo/nevada', 'x-default': 'https://www.benefitspath.org/unemployment-benefits-nevada' },
@@ -11,9 +11,9 @@ export const metadata = {
 }
 
 export default function Page() {
-  const stats = [['$469', 'Max Weekly Benefit'], ['26 wks', 'Max Duration'], ['11 days', 'Appeal Deadline']]
+  const stats = [['$657', 'Max Weekly Benefit'], ['26 wks', 'Max Duration'], ['11 days', 'Appeal Deadline']]
   const faqs = [
-    { q: 'How much will I receive in unemployment benefits in Nevada?', a: 'In Nevada, the maximum weekly benefit is $469 per week. Your actual amount depends on your earnings during the base period. Most claimants receive between $16–$469 per week.' },
+    { q: 'How much will I receive in unemployment benefits in Nevada?', a: 'In Nevada, the maximum weekly benefit is $657 per week. Your actual amount depends on your earnings during the base period. Most claimants receive between $16–$657 per week.' },
     { q: 'How long can I collect unemployment in Nevada?', a: 'Nevada offers up to 26 weeks of unemployment benefits during normal economic conditions. Extended benefits may be available during periods of high statewide unemployment.' },
     { q: 'What is the appeal deadline in Nevada?', a: 'You have 11 calendar days from the date of your denial notice to file an appeal in Nevada. Missing this deadline typically means losing your right to appeal that specific determination.' },
     { q: 'Can I work part-time and still collect benefits in Nevada?', a: 'Yes, in most cases. Nevada allows you to earn some income while collecting benefits. Your benefits will be reduced proportionally based on your part-time earnings. Report all earnings when you certify each week.' },
@@ -55,7 +55,7 @@ export default function Page() {
 
       <h2 className="prose-h2">Weekly Benefit Amounts in Nevada</h2>
       <p className="prose-p">
-        Nevada weekly benefit amounts range from <strong>$16–$469</strong> per week, with a maximum of <strong>$469 per week</strong>. Benefits are calculated based on your earnings during the base period — typically the first four of the last five completed calendar quarters.
+        Nevada weekly benefit amounts range from <strong>$16–$657</strong> per week, with a maximum of <strong>$657 per week</strong>. Benefits are calculated based on your earnings during the base period — typically the first four of the last five completed calendar quarters.
       </p>
       <p className="prose-p prose-end">
         You can receive benefits for up to <strong>26 weeks</strong> in Nevada. During periods of high statewide unemployment, extended benefits may be available.
