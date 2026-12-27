@@ -16996,91 +16996,185 @@ When the season ends, you should not have to face the unemployment system alone.
   },
   {
     slug: 'self-employment-assistance-program-start-business-on-unemployment-2026',
-    title: 'Self-Employment Assistance: Start a Business While on Unemployment (2026)',
-    description: "The Self-Employment Assistance (SEA) program lets you collect unemployment while building your own business. Learn which states offer it and how to qualify in 2026.",
+    title: 'Self-Employment Assistance: Start a Business While on Unemployment (2027 Guide)',
+    description: "Some states pay unemployment while you start a business, with no job search. See which states offer Self-Employment Assistance and how to apply in 2027.",
     author: 'BenefitsPath Editorial Team',
     publishedAt: '2026-06-25',
-    updatedAt: '2026-06-25',
+    updatedAt: '2026-12-27',
     category: 'Unemployment Benefits',
     tags: ['self-employment assistance', 'SEA program', 'start a business', 'unemployment benefits', 'entrepreneurship', 'work search waiver'],
     readTime: '9 min read',
     content: `
-## Can You Start a Business While Collecting Unemployment?
+## Can you start a business while collecting unemployment?
 
-Normally, unemployment benefits come with a catch: you have to be looking for a job, ready to take one, and not spending your days building something of your own. For many people who lost a job and want to turn it into a fresh start, that rule is a roadblock. You cannot pour your energy into launching a business and keep certifying that you are searching for traditional work.
+Yes, in a few states. A program called **Self-Employment Assistance (SEA)** pays you your normal weekly unemployment amount while you work full time on starting a business, and you don't have to search for a job. You must be approved first, and most states don't offer it.
 
-The **Self-Employment Assistance (SEA) program** was created to solve exactly this problem. It lets certain unemployed workers collect their weekly benefits while they build a business instead of job hunting. This guide explains how the program works, who qualifies, which states offer it in 2026, and how to take advantage of it.
+If your state doesn't have the program, regular unemployment rules apply. That usually means you must keep looking for work and report any business income.
 
-## What Is the Self-Employment Assistance Program?
+This guide covers which states offer SEA, what each one asks for, and what to do if yours isn't on the list. It is general information. Programs change, so confirm the details with your state unemployment agency before you rely on them.
 
-SEA is a federally authorized but **state-run** program. Under it, a state can pay you a weekly **self-employment allowance** in place of your regular unemployment check. The dollar amount is the same as the unemployment benefit you would have received — SEA does not pay extra, and it does not pay less. The difference is what you are allowed to do with your time.
+## How does Self-Employment Assistance work?
 
-Instead of proving you are searching for a job each week, SEA participants spend their time on **full-time self-employment activities**: writing a business plan, registering the business, finding customers, building a product, and completing required entrepreneurial training. The work-search requirement is waived, which is the heart of the program.
+SEA is a federal option that each state can choose to run. Under federal law (26 U.S.C. 3306(t)), the payment is:
 
-In plain terms: SEA pays you to build your own job rather than find someone else's.
+- **The same amount as your regular unemployment.** It replaces your regular check. It isn't extra money.
+- **Paid from the same claim.** It doesn't add weeks. When your regular benefits are used up, SEA ends too.
+- **Free of the usual job search rules.** You don't have to look for work or accept a job offer while you're in the program.
 
-## How SEA Is Different From Regular Unemployment
+In return, you must work full time on starting the business and take part in approved training, business counseling and technical help.
 
-The benefit amount and the maximum number of weeks you can collect are the **same** as regular unemployment. What changes are the rules you live under while collecting:
+SEA does not give you start-up money. New York's labor department says this directly, and it also doesn't pay for books or tuition.
 
-- **No work-search requirement.** You do not have to apply for jobs or log applications. Your "search" is your business-building.
-- **Full-time focus on your business.** You are expected to devote substantial time to getting the business off the ground.
-- **Required training.** Most states require you to attend entrepreneurial workshops or counseling, often through a local small-business development center.
-- **Self-employment income does not reduce your allowance** the way wages from a part-time job normally cut your unemployment check. Earnings from the new venture generally do not lower your weekly SEA payment, which is a major advantage over regular benefits.
+## Which states offer Self-Employment Assistance?
 
-That last point is important. Under standard unemployment, money you earn typically reduces your check dollar-for-dollar above a small threshold. Under SEA, the early income from your startup usually does not.
+The list is short, and official sources don't fully agree on it. A January 2026 summary from the House Ways and Means Committee names eight states: **Delaware, Mississippi, New Hampshire, New Jersey, New York, Oregon, Pennsylvania and Rhode Island.** But in an April 2026 House debate, a lawmaker said only five states offer it.
 
-## Which States Offer SEA in 2026?
+One reason for the gap may be that some programs exist on paper but are barely used. The Congressional Research Service found that Delaware, New Jersey, Pennsylvania and Rhode Island had **no participants at all in 2022**. New York and Oregon had nearly all of the 1,404 people in the program that year.
 
-SEA is **voluntary for states**, so it is not available everywhere. The states that have operated active SEA programs in recent years include **Delaware, Mississippi, New Hampshire, New Jersey, New York, Oregon, Pennsylvania, and Rhode Island.** Washington State runs a closely related program called the **Self-Employment Assistance Program (SEAP)**.
+So if you live in one of those four states, ask whether the program is taking applications now. Don't make plans based on the list alone.
 
-Because participation is optional and programs open and close based on state funding and policy, the list can change from year to year. The only reliable way to know whether your state offers SEA right now is to **ask the agency directly when you file your unemployment claim.** Tell the representative you are interested in self-employment and ask whether an SEA or self-employment program is currently operating. If it is, they can point you to the application and the enrollment deadline.
+Two more states to know about:
 
-If your state does not offer SEA, you are not necessarily out of luck. Some states have separate entrepreneurship or workforce-training programs that offer similar flexibility, and small-business development centers across the country provide free counseling regardless of your benefit status.
+- **Washington** runs its own version, called SEAP, with different rules on business income. See below.
+- **Vermont** adopted rules for a new program in 2026. State law limits it to 35 people at a time. We could not find a public application page, so call the Vermont Department of Labor to ask if it has opened.
 
-## Who Qualifies for SEA?
+## What are the rules in each state?
 
-Eligibility is more selective than regular unemployment. To enroll, you generally must:
+### New York
 
-### Already Qualify for Regular Unemployment
+New York's program is called SEAP. According to the state labor department, you must:
 
-You must first be eligible for standard unemployment insurance under your state's rules. SEA is an alternative way to receive benefits you already qualify for — it is not a separate pot of money for people who would otherwise be denied.
+- Be at least 18
+- Have at least 13 weeks of unemployment benefits left
+- Have an invitation letter, or a "profile score" that shows you are likely to use up your benefits
+- Have a clear business idea, for a business located in New York
+- Never have been in SEAP before, and never have owned a similar business
 
-### Be Identified as Likely to Exhaust Benefits
+You also need at least 20 hours of business training and two meetings with a business counselor. **Wait for your written approval before you start the business.** You can call the Special Programs Unit at 518-485-1597.
 
-States use a statistical "profiling" system to flag claimants who are at high risk of running out of benefits before finding a new job. SEA is typically targeted at these workers, on the theory that self-employment may be their fastest route back to income. When you file, the state may tell you that you have been identified as eligible, or you may need to ask to be screened.
+New York's law for this program is set to expire on December 7, 2027. Lawmakers have extended it several times before, most recently in 2025.
 
-### Enroll Early
+### Oregon
 
-Most states require you to apply for SEA within the **first few weeks** of your unemployment claim. There is usually a firm deadline — for example, within 60 days of filing. Miss it and you may lose the chance to participate for that claim, so move quickly if self-employment is your goal.
+Oregon's program is for "dislocated workers." That means you are unlikely to go back to your old occupation and likely to use all your benefits while looking for work.
 
-### Commit to Building the Business Full Time
+1. File a regular unemployment claim.
+2. Call the UI Special Programs Center at 503-947-1800 or 800-436-6191 to see if you may be eligible.
+3. Fill out the application and Business Feasibility Worksheet, which the state sends through Frances Online.
+4. If accepted, turn in your business plan, state business ID number and federal employer ID number **within 45 days**.
 
-You have to genuinely intend to become self-employed and be willing to work at it full time. Casual side projects or hobbies do not qualify. You will also need to complete the required training and may have to show progress, such as a business plan or business registration.
+You don't need a finished business plan to apply. Oregon also holds a weekly online webinar about the program. For the basics of filing, see our [Oregon unemployment guide](/articles/how-to-file-unemployment-oregon-2026-guide).
 
-## The Steps to Get Into an SEA Program
+### Washington
 
-1. **File your regular unemployment claim first.** SEA is layered on top of an approved claim, so start there and report the reason for your job loss accurately.
-2. **Ask about SEA immediately.** At the time you file, ask whether your state runs a Self-Employment Assistance program and how to apply. Do not wait — deadlines are short.
-3. **Complete the application and any orientation.** You will likely sign an agreement laying out the program rules and your obligations.
-4. **Attend the required training.** Many states partner with Small Business Development Centers or SCORE for free workshops on business planning, marketing, and finance.
-5. **Build your business and certify weekly.** You will still certify each week, but instead of reporting job-search activities, you confirm you are working on your self-employment plan.
+Washington's SEAP works more like a training program. You need a high enough profile score (above 30.6 for people applying in 2026) or approval for the state's Commissioner-Approved Training. You must also enroll full time with a training provider on the state's approved list.
 
-## What to Watch Out For
+Three things to watch:
 
-SEA is a powerful option, but it is not risk-free. A few things to keep in mind:
+- **Business income counts.** You must report net earnings from self-employment, and all the hours you work in the business, on your weekly claim.
+- **Hours matter.** If you work 40 or more hours in self-employment in a week, you won't be paid for that week.
+- **The job search break ends with the training.** After that, you must look for work again to keep getting benefits.
 
-If you **stop working full time on the business**, drop out of training, or take a regular job, you typically come off SEA and revert to standard unemployment rules — including the work-search requirement. Your benefits also still end when your regular claim runs out; SEA does not extend the number of weeks you can collect. And starting a business is hard: the allowance gives you a runway, but it is a finite one, so a realistic plan and tight spending matter.
+Applications usually take 3 to 5 weeks. The SEAP unit is at 877-600-7701. Ask what score applies if you are filing in 2027.
 
-It is also worth remembering that **SEA allowances are taxable income**, just like regular unemployment benefits. Set aside money for taxes so a startup with thin early profits does not leave you with a surprise bill.
+### New Hampshire
 
-## How BenefitsPath Can Help
+New Hampshire calls its program **Pathway to Work**. The state rules we reviewed ask for a profile score of .50 or higher, at least 18 weeks of benefits left, and an application **within 60 days** of first filing for unemployment. The version we read listed an expiration date in February 2026, so confirm the current rules with New Hampshire Employment Security.
 
-The Self-Employment Assistance program is one of the most underused benefits in the unemployment system, largely because most people never learn it exists until their claim is nearly over. If you have dreamed of working for yourself, losing a job may be the moment that makes it possible — but only if you act fast and file the right way.
+### Mississippi
 
-BenefitsPath helps you make sense of your options. Use our free **eligibility checker** to confirm you qualify for unemployment in the first place and understand your weekly benefit amount, which is also what your SEA allowance would be. And if you hit a snag — a denied claim, a missed deadline, or a dispute over why your job ended — our **attorney directory** can connect you with an experienced employment lawyer in your state who can protect the benefits that make programs like SEA possible.
+Mississippi restarted its program in July 2022, according to the Congressional Research Service. State law says business income doesn't reduce the payment while you are setting up the business. Contact the Mississippi Department of Employment Security to ask how to apply.
 
-A layoff can be the end of one chapter or the start of something you own. Know your rights, ask about Self-Employment Assistance the day you file, and give your new business the strongest possible start.
+## Who qualifies for the program?
+
+Rules differ, but federal law sets the basics. You must:
+
+- **Qualify for regular unemployment.** SEA is another way to receive benefits you already have. If you aren't sure you qualify, start with our [free eligibility check](/).
+- **Be likely to run out of benefits before finding work.** States figure this out with a scoring system called worker profiling. It looks at things like your industry and where you live.
+- **Take part in approved activities**, such as business training and counseling.
+- **Work full time on starting the business.** A side project or hobby won't count.
+
+Space can be limited. Federal law caps the program at 5% of the people receiving regular unemployment in a state.
+
+## Does money from the business reduce your payment?
+
+In most SEA programs, no. Federal law says the usual rules about income don't apply to money you earn from the new business. New York and Oregon both say you keep your full weekly payment. New York still wants you to report what you earn.
+
+Washington is different, as explained above. And wages from **another employer** can still reduce your payment. If you take a part-time job on the side, read [how part-time work affects unemployment](/articles/working-part-time-while-on-unemployment-2026).
+
+## How do you apply?
+
+1. **File your regular unemployment claim first.** SEA is built on top of it.
+2. **Ask about the program right away.** You need enough weeks left to get in: 13 in New York and 18 under the New Hampshire rules we reviewed.
+3. **Keep looking for work while you wait.** New York says you must keep up your job search until you are approved. See our guide to [work search requirements](/articles/unemployment-work-search-requirements-2026).
+4. **Get free help with your plan.** Small Business Development Centers and SCORE mentors can help with planning. New York and Oregon both send people to these centers.
+5. **Don't open for business until you have approval in writing.** Starting early can put your benefits at risk.
+6. **Certify every week.** You still file, but you answer questions about your business work.
+
+## What if your state doesn't have the program?
+
+You can still plan a business, but be careful about how you do it.
+
+- **Ask your state agency before you start.** Find out how it treats self-employment and what you must report.
+- **Keep meeting the job search rules** and stay available for work.
+- **Report your work and income honestly every week.** Leaving it out can lead to an overpayment or a fraud finding, even if the business lost money.
+- **Use free counseling now.** You don't have to be on unemployment to meet with a SCORE mentor or a Small Business Development Center.
+
+If your business idea is app-based or freelance work, see [how gig work affects unemployment](/articles/do-gig-workers-qualify-for-unemployment-benefits).
+
+## Could the program open up to more people?
+
+Possibly, but not soon. The House passed a bill called the NO BOSS Act (H.R. 6431) on April 27, 2026. It would let people join even if they aren't likely to run out of benefits. It would also raise the cap from 5% to 10%.
+
+As of December 27, 2026, the official record showed the bill still in the Senate Finance Committee. It is not law. Even if it passed, the changes would start two years later, though states could update their own laws sooner.
+
+## What about taxes?
+
+The IRS says you generally must include unemployment compensation in your income. You can ask to have federal tax withheld with Form W-4V.
+
+Your business income is separate. The IRS says you must file a tax return if your net earnings from self-employment are $400 or more. You may also need to pay estimated tax during the year if you expect to owe $1,000 or more. If nothing was withheld from your 2026 benefits, see [what to do before January 15, 2027](/articles/no-taxes-withheld-from-unemployment-january-15-estimated-payment-2027).
+
+## Frequently Asked Questions
+
+### Can I join if I already own the business?
+
+In New York, no. The program is for people who have never owned a similar business, and it can't be used to expand one you already have. Other states set their own rules, so ask before you apply.
+
+### Does the program give me extra weeks of unemployment?
+
+No. You receive the same total benefits you would have had. In New York, for example, joining in week four of your claim leaves you with 22 weeks. If you are close to the end, see [what to do when benefits run out](/articles/what-to-do-when-unemployment-benefits-run-out-2026).
+
+### What happens if I stop working on the business?
+
+Tell your state agency right away. Under state rules, you can lose payment for weeks when you don't work full time on the business. You may be able to go back to regular unemployment if you have benefits left and start looking for work again.
+
+### What if my unemployment claim was denied?
+
+You can't join SEA without a valid unemployment claim, so deal with the denial first and watch the appeal deadline on your notice. Our guide explains [how to appeal an unemployment denial](/how-to-appeal-unemployment-denial). You can also find an employment attorney through BenefitsPath if you want help.
+
+## Sources
+
+- Federal law, 26 U.S.C. 3306(t): https://www.law.cornell.edu/uscode/text/26/3306
+- Congressional Research Service, The Self-Employment Assistance Program (2023): https://www.everycrsreport.com/reports/R41253.html
+- House Ways and Means Committee, H.R. 6431 summary (January 2026): https://waysandmeans.house.gov/wp-content/uploads/2026/01/HR-6431-One-Pager.pdf
+- Congressional Record, House debate (April 27, 2026): https://www.govinfo.gov/content/pkg/CREC-2026-04-27/pdf/CREC-2026-04-27-pt1-PgH3114.pdf
+- H.R. 6431 as passed by the House: https://www.govinfo.gov/content/pkg/BILLS-119hr6431eh/html/BILLS-119hr6431eh.htm
+- H.R. 6431 status record: https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr6431.xml
+- New York State Department of Labor, SEAP: https://dol.ny.gov/SEAP
+- New York State Department of Labor, applying for SEAP: https://dol.ny.gov/applying-seap
+- New York State Department of Labor, SEAP eligibility questions: https://dol.ny.gov/seap-eligibility-and-acceptance-frequently-asked-questions
+- New York State Department of Labor, SEAP finance and benefits questions: https://dol.ny.gov/seap-finance-and-benefits-frequently-asked-questions
+- New York Labor Law 591-a: https://www.nysenate.gov/legislation/laws/LAB/591-A
+- Oregon Employment Department, Self-Employment Assistance: https://unemployment.oregon.gov/self-employment
+- Washington Employment Security Department, SEAP: https://esd.wa.gov/jobs-and-training/job-training-support/self-employment-assistance-program-seap
+- New Hampshire rules, Emp 411.03: https://www.law.cornell.edu/regulations/new-hampshire/N-H-Admin-Code-SS-Emp-411.03
+- Mississippi Code 71-5-545: https://www.legalfix.com/statutes/state-codes/mississippi/title-71/chapter-5/section-5-545
+- Vermont law, 21 V.S.A. 1340a: https://legislature.vermont.gov/statutes/section/21/017/01340a
+- Vermont Secretary of State, rule 25P049: https://secure.vermont.gov/SOS/rules/display.php?r=1043
+- SBA, free and low-cost business help: https://www.sba.gov/counseling/local-assistance/resource-partners/
+- IRS Topic 418, Unemployment compensation: https://www.irs.gov/taxtopics/tc418
+- IRS, Self-Employed Individuals Tax Center: https://www.irs.gov/businesses/small-businesses-self-employed/self-employed-individuals-tax-center
+- IRS, Estimated taxes: https://www.irs.gov/businesses/small-businesses-self-employed/estimated-taxes
 `,
   },
   {
