@@ -3,7 +3,7 @@ import CertReminderSignup from '../../components/CertReminderSignup'
 
 export const metadata = {
   title: 'Unemployment Benefits in Minnesota — 2026 Guide',
-  description: 'Complete guide to unemployment benefits in Minnesota. Eligibility requirements, weekly benefit amounts up to $948/week, how to apply, and how to appeal a denial.',
+  description: 'Complete guide to unemployment benefits in Minnesota. Eligibility requirements, weekly benefit amounts up to $983/week, how to apply, and how to appeal a denial.',
   alternates: {
     canonical: 'https://www.benefitspath.org/unemployment-benefits-minnesota',
     languages: { 'en-US': 'https://www.benefitspath.org/unemployment-benefits-minnesota', 'es-US': 'https://www.benefitspath.org/es/desempleo/minnesota', 'x-default': 'https://www.benefitspath.org/unemployment-benefits-minnesota' },
@@ -11,9 +11,9 @@ export const metadata = {
 }
 
 export default function Page() {
-  const stats = [['$948', 'Max Weekly Benefit'], ['26 wks', 'Max Duration'], ['20 days', 'Appeal Deadline']]
+  const stats = [['$983', 'Max Weekly Benefit'], ['26 wks', 'Max Duration'], ['20 days', 'Appeal Deadline']]
   const faqs = [
-    { q: 'How much will I receive in unemployment benefits in Minnesota?', a: 'In Minnesota, the maximum weekly benefit is $948 per week. Your actual amount depends on your earnings during the base period. Most claimants receive between $100–$948 per week.' },
+    { q: 'How much will I receive in unemployment benefits in Minnesota?', a: 'In Minnesota, the maximum weekly benefit is $983 per week. Your actual amount depends on your earnings during the base period. Most claimants receive between $100–$983 per week.' },
     { q: 'How long can I collect unemployment in Minnesota?', a: 'Minnesota offers up to 26 weeks of unemployment benefits during normal economic conditions. Extended benefits may be available during periods of high statewide unemployment.' },
     { q: 'What is the appeal deadline in Minnesota?', a: 'You have 20 calendar days from the date of your denial notice to file an appeal in Minnesota. Missing this deadline typically means losing your right to appeal that specific determination.' },
     { q: 'Can I work part-time and still collect benefits in Minnesota?', a: 'Yes, in most cases. Minnesota allows you to earn some income while collecting benefits. Your benefits will be reduced proportionally based on your part-time earnings. Report all earnings when you certify each week.' },
@@ -55,7 +55,7 @@ export default function Page() {
 
       <h2 className="prose-h2">Weekly Benefit Amounts in Minnesota</h2>
       <p className="prose-p">
-        Minnesota weekly benefit amounts range from <strong>$100–$948</strong> per week, with a maximum of <strong>$948 per week</strong>. Benefits are calculated based on your earnings during the base period — typically the first four of the last five completed calendar quarters.
+        Minnesota weekly benefit amounts range from <strong>$100–$983</strong> per week, with a maximum of <strong>$983 per week</strong>. Benefits are calculated based on your earnings during the base period — typically the first four of the last five completed calendar quarters.
       </p>
       <p className="prose-p prose-end">
         You can receive benefits for up to <strong>26 weeks</strong> in Minnesota. During periods of high statewide unemployment, extended benefits may be available.
