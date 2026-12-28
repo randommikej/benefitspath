@@ -1405,17 +1405,6 @@
   },
   "attorneys": [
    {
-    "name": null,
-    "firm": "Ellis Law Firm of North Louisiana",
-    "city": "Ruston",
-    "phone": "(318) 513-3175",
-    "email": "info@ellislawla.com",
-    "website": "https://www.ellislawla.com",
-    "practiceNote": "Dedicated unemployment page: helps challenge denied unemployment benefits, files appeals with the Louisiana Workforce Commission, represents clients at appeal hearings; serves Ruston, Monroe, West Monroe and North Louisiana. (Attorney name not clearly stated on page.)",
-    "unemploymentSpecific": true,
-    "source": "https://www.ellislawla.com/unemployment-claims"
-   },
-   {
     "name": "J. Arthur \"Art\" Smith, III",
     "firm": "Smith Law Firm",
     "city": "Baton Rouge",
