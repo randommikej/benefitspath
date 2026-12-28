@@ -4,6 +4,187 @@
 
 export const articles = [
   {
+    slug: 'how-to-file-unemployment-alabama-2026-guide',
+    title: 'How to File for Unemployment in Alabama: 6 Steps, With Real Pay Examples (2026-2027)',
+    description: 'File for Alabama unemployment in 6 steps. See what you could get, up to $275 a week, how many weeks it lasts, and the Friday 5 p.m. deadline to know.',
+    author: 'BenefitsPath Editorial Team',
+    publishedAt: '2026-12-28',
+    updatedAt: '2026-12-28',
+    category: 'State Guides',
+    tags: ['Alabama unemployment', 'file for unemployment Alabama', 'Alabama Department of Workforce', 'weekly certification', 'Alabama benefit amount', 'Alabama unemployment appeal'],
+    readTime: '8 min read',
+    content: `
+**To file for unemployment in Alabama, apply through the Claimant Portal at workforce.alabama.gov or call 1-866-234-5382, the same week you lose work.** Alabama pays $45 to $275 a week, and most new claims currently last up to 14 weeks. After you apply, you also have to certify every week by Friday at 5 p.m. Central, or you may not be paid for that week.
+
+*This is general information, not legal advice. It was checked against state sources on December 28, 2026. Rules change, so confirm the details of your own claim with the Alabama Department of Workforce.*
+
+Losing a paycheck is stressful, and Alabama's benefits are short. The good news is that the application itself takes most people about 45 minutes, according to the state's claimant handbook. Here is the whole process in six steps.
+
+## Step 1: Do I qualify?
+
+The state looks at three things.
+
+**Why you're out of work.** You generally qualify if you were laid off or your hours were cut because there wasn't enough work. If you quit, it's up to you to show a good reason connected to the work. If you were fired, the state says your employer must show it was for a work-connected cause.
+
+**What you earned.** You need wages from covered jobs in at least two quarters of your "base period." Your total base period wages must also be at least one and a half times your highest quarter.
+
+**Whether you can work now.** You must be able to work, available for work and looking for work each week you claim.
+
+If you're not sure, apply anyway and explain what happened truthfully. You'll get a written decision that you can appeal.
+
+### Which wages count if I file around New Year's?
+
+Your base period is the first four of the last five completed calendar quarters. The handbook says quarters begin on the first Sunday of the new quarter, so the switch comes on January 3, 2027:
+
+- **File by Saturday, January 2, 2027:** the state looks at July 2025 through June 2026
+- **File from Sunday, January 3, 2027:** the state looks at October 2025 through September 2026
+
+Waiting usually just delays your money, because claims aren't normally backdated. If you're told your wages were too low, though, ask when your base period changes. The state says you can file again then.
+
+## Step 2: What do I need before I start?
+
+- Your Social Security number
+- Your driver's license or Alabama ID number
+- Names, full addresses, phone numbers and work dates for your last two employers
+- Your work authorization or alien registration number, if you're not a U.S. citizen
+- Papers for any military, federal or out-of-state work in the past 18 months
+- Your bank routing and account numbers, for direct deposit
+
+Direct deposit is worth setting up now. Without it, you'll be paid on a prepaid debit card that isn't mailed until your claim is approved. The handbook says that can delay your first payment by up to 10 days.
+
+## Step 3: How do I file the claim?
+
+You have two options:
+
+- **Online:** go to workforce.alabama.gov and open the Claimant Portal. The handbook lists it as available Sunday through Friday.
+- **By phone:** call 1-866-234-5382 and choose option 2, Monday through Friday, 7 a.m. to 5 p.m. Central. The state suggests a landline if you have one, because dropped calls can lose your information.
+
+No computer or phone? Alabama Career Centers have both for you to use.
+
+**File right away.** Your claim starts on the Sunday of the week you file. The handbook warns that claims won't be backdated, and state rules allow only a few exceptions. Don't wait for your last paycheck.
+
+If your layoff is temporary, ask your employer whether it's filing for you. Some Alabama employers file partial claims for their workers.
+
+## Step 4: How much will I get, and for how long?
+
+A day after you file, the state mails a **monetary determination**. It lists your wages by employer, your weekly amount and your total. Check it carefully. If wages are missing, call 1-800-361-4524.
+
+Under state law, your weekly amount is based on your two highest quarters in the base period. Average the two, then divide by 26.
+
+### Example: from wages to a weekly check
+
+Here's a made-up example. Marcus earned $7,000 in his best quarter and $6,000 in his second best.
+
+- The average is $6,500
+- $6,500 divided by 26 is **$250 a week**
+
+You reach the $275 maximum once your two best quarters add up to a little over $14,274. That works out to about $550 a week in pay, so many full-time workers hit the cap.
+
+### How many weeks can I collect?
+
+It depends on the state's unemployment rate. A 2019 law set 14 weeks when the average rate is 6.5% or lower, rising to 20 weeks if it reaches 9.5%. The law uses the average for July, August and September. The state reported rates of 3.4% for August and 3.5% for September 2026, far below the line for extra weeks.
+
+There's a second limit. Your total can't be more than one-fourth of your base period wages. In Marcus's case:
+
+- **If he worked all year and earned $25,000,** he can get the full 14 weeks, or $3,500
+- **If he only worked those two quarters and earned $13,000,** his total is capped at $3,250, or 13 weeks
+
+People in state-approved job training may qualify for five more weeks.
+
+For a quick estimate, try our [unemployment benefits calculator](/unemployment-benefits-calculator). Our [Alabama unemployment benefits page](/unemployment-benefits-alabama) has a shorter overview.
+
+## Step 5: What do I have to do every week?
+
+### Certify by Friday at 5 p.m.
+
+You certify for the week that just ended, Sunday through Saturday. The window opens at 12:01 a.m. Sunday and closes at **5 p.m. Central on Friday**.
+
+Do it online, or call:
+
+- **Birmingham:** 205-458-2282
+- **Montgomery:** 334-954-4094
+- **Everywhere else:** 1-800-752-7389
+
+January 1, 2027 falls on a Friday, so it's safer to certify earlier that week. If you stop for two weeks or more, you'll have to reopen your claim.
+
+**Your first eligible week is unpaid.** It's called the waiting week. You still have to certify for it, or it won't count. The handbook says a first payment most likely comes within three weeks if everything is in order.
+
+### Contact three employers
+
+Alabama requires **three work search contacts each week**, unless the state tells you that you don't need to search. You report them when you certify. State rules say you can't list the same employer again unless it has told you since then that it's hiring.
+
+You also need to register at AlabamaWorks or a Career Center. That registration expires after 90 days, so set a reminder to renew it.
+
+### Report any pay
+
+You can work part-time and still get something, as long as you earn less than your weekly amount. Report gross pay, before taxes, for the week you **did the work**, even if you haven't been paid yet.
+
+A 2015 state law lets you earn up to one-third of your weekly amount before your check shrinks. After that, it drops dollar for dollar. If your weekly amount is $240 and you earn $140:
+
+- One-third of $240 is $80, so the first $80 doesn't count
+- The other $60 comes off your check
+- You'd get $180, plus your $140 in pay
+
+Some older state rule documents still mention a $15 limit instead. If your payment doesn't match this math, call 1-800-361-4524 and ask how your pay was counted.
+
+Benefits are taxable, too. You can ask the state to withhold 10% for federal tax. If you didn't in 2026, see our guide to [the January 15 estimated tax payment](/articles/no-taxes-withheld-from-unemployment-january-15-estimated-payment-2027).
+
+## Step 6: What if I'm denied?
+
+You have **15 calendar days from the mailing date** on the decision to appeal. If the decision was handed to you in person, you have only **7 days**. If the last day is a weekend or state holiday, it moves to the next business day.
+
+You can appeal:
+
+- **Online,** using the Document ID in the top right corner of your determination letter
+- **By fax,** to 334-956-5891
+- **By mail or in person,** at Hearings and Appeals Division, 50 N. Ripley Street, Montgomery, AL 36130
+
+On a written appeal, include your full name, the last four digits of your Social Security number, why you disagree, and your signature. Our [sample appeal letter](/unemployment-appeal-letter-example) can help you get started.
+
+**Keep certifying every week while you wait.** If you win, you're only paid for the weeks you certified on time.
+
+Most hearings are by phone and last 30 to 60 minutes. The state says decisions usually go out within 10 business days after. If you lose, you have 15 calendar days from the mailing date to get an appeal to the Board of Appeals.
+
+You don't need a lawyer, but you can have one. If your claim was denied, you can look for legal aid or an employment attorney through [BenefitsPath's Alabama legal help page](/legal-help/alabama). Our guide to [appealing an unemployment denial](/how-to-appeal-unemployment-denial) walks through the process.
+
+## Frequently asked questions
+
+### How do I talk to a person about my claim?
+
+Call 1-800-361-4524 to book a callback for the next business day. The state's FAQ says to call after 5 p.m., Sunday through Thursday, and that you can have one callback a week. If the slots are gone, try again the next day. Keep your phone close all day when you're expecting the call.
+
+### Can I get unemployment in Alabama if I quit?
+
+Sometimes. You need a good reason connected to the work, such as unsafe conditions. There are a few exceptions, including moving because of a military spouse's permanent change of station. If you're disqualified for quitting, state law generally requires you to earn at least 10 times your weekly amount at a new job, then lose that job through no fault of your own, before you can be paid.
+
+### Will a payout for unused vacation reduce my benefits?
+
+State rules say accrued vacation or sick pay doesn't affect benefits for people who are permanently separated from the job. It can count if you're still attached to the employer, such as during a temporary layoff. Report the payout either way.
+
+### What if I worked in another state?
+
+You may be able to combine those wages with your Alabama wages. Mention any out-of-state work from the past 18 months when you file, and ask which option pays you the most.
+
+### What if I'm overpaid?
+
+You'll get a notice with the amount and reason. If it wasn't your fault and didn't involve unreported earnings, you can ask for a waiver by calling 334-956-4000. Repayment plans may also be available.
+
+## Sources
+
+- Alabama Department of Workforce, Benefit Rights and Responsibilities handbook (current edition): https://labor.alabama.gov/docs/guides/uc_brr.pdf
+- Alabama Department of Workforce, Benefit Rights and Responsibilities, large print (revised October 2025): https://adol.alabama.gov/wp-content/uploads/2024/07/2025-11-Online-BRI-Eng-Lrg-Font.pdf
+- Alabama Department of Workforce, Unemployment overview and contacts (2026): https://workforce.alabama.gov/unemployment/
+- Alabama Department of Workforce, Unemployment FAQ (2026): https://workforce.alabama.gov/unemployment/faq/
+- Alabama Department of Workforce, Hearings and Appeals (2026): https://workforce.alabama.gov/unemployment/hearings-appeals/
+- Alabama Department of Labor, three weekly work search contacts: https://www.labor.alabama.gov/Message.aspx
+- Alabama Legislature, SB193 (2019), benefit amounts, weeks and disqualifications: https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2019RS/PrintFiles/SB193-Enr.pdf
+- Alabama Legislature, HB19 (2015), part-time earnings: https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2015RS/PrintFiles/HB19-Enr.pdf
+- National Employment Law Project, explanation of the part-time earnings change: https://www.nelp.org/new-alabama-unemployment-insurance-law-makes-work-pay/
+- Alabama Administrative Code, Chapter 480-4-3, benefits rules: https://admincode.legislature.state.al.us/api/chapter/480-4-3
+- Alabama Department of Workforce, September 2026 unemployment rate: https://workforce.alabama.gov/news/2026/10/alabamas-prime-age-labor-force-participation-rate-increases/
+`,
+  },
+  {
     slug: 'no-taxes-withheld-from-unemployment-january-15-estimated-payment-2027',
     title: 'No Taxes Taken Out of Your Unemployment? What to Do Before January 15, 2027',
     description: 'No tax withheld from your 2026 unemployment? See if you need a January 15 estimated payment, how to figure it, and what to do if you cannot pay the IRS.',
@@ -165,7 +346,7 @@ It depends on when you repaid them. See [how to handle a repaid overpayment on y
 
 ### My claim was denied. Does any of this apply to me?
 
-Not if you received no benefits. But if you win an appeal and get back pay, that money is taxable too. Here's [how to appeal an unemployment denial](/how-to-appeal-unemployment-denial). You can also look for an employment attorney through [BenefitsPath's legal help page](/legal-help).
+Not if you received no benefits. But if you win an appeal and get back pay, that money is taxable too. Here's [how to appeal an unemployment denial](/how-to-appeal-unemployment-denial). You can also look for an employment attorney through [BenefitsPath's Alabama legal help page](/legal-help/alabama).
 
 ## Sources
 
@@ -312,7 +493,7 @@ Consider getting legal help before you give a statement if:
 
 Some states can prosecute unemployment fraud, and what you say in an appeal may be used elsewhere. A lawyer can help you decide what to say and when.
 
-You can look for an employment attorney through [BenefitsPath's legal help page](/legal-help). If you can't afford one, the Legal Services Corporation has a free online tool for finding legal aid near you. In New York, the state's Claimant Advocate Office offers free, confidential help preparing for a hearing at 855-528-5618, though its advocates can't represent you.
+You can look for an employment attorney through [BenefitsPath's Alabama legal help page](/legal-help/alabama). If you can't afford one, the Legal Services Corporation has a free online tool for finding legal aid near you. In New York, the state's Claimant Advocate Office offers free, confidential help preparing for a hearing at 855-528-5618, though its advocates can't represent you.
 
 ## What happens if I ignore the letter?
 
@@ -475,7 +656,7 @@ Read the reason on the notice and check the appeal deadline right away. In a shu
 - Holiday or vacation pay was counted in the wrong week
 - The state doesn't have your return date
 
-A note from your employer may help clear these up. If you disagree with the decision, our guide on [how to appeal an unemployment denial](/how-to-appeal-unemployment-denial) covers the steps. You can also look for an employment attorney through [BenefitsPath's legal help page](/legal-help).
+A note from your employer may help clear these up. If you disagree with the decision, our guide on [how to appeal an unemployment denial](/how-to-appeal-unemployment-denial) covers the steps. You can also look for an employment attorney through [BenefitsPath's Alabama legal help page](/legal-help/alabama).
 
 ## Frequently asked questions
 
@@ -661,7 +842,7 @@ Include your Social Security or customer ID number, the letter ID, the decision 
 
 **Keep filing weekly claims while you wait.** If you win, the state pays only for weeks you claimed on time and were otherwise eligible for.
 
-Our guide on [how to appeal an unemployment denial](/how-to-appeal-unemployment-denial) covers the general process. If your claim was denied and you'd like help, you can look for an employment attorney through [BenefitsPath's legal help page](/legal-help).
+Our guide on [how to appeal an unemployment denial](/how-to-appeal-unemployment-denial) covers the general process. If your claim was denied and you'd like help, you can look for an employment attorney through [BenefitsPath's Alabama legal help page](/legal-help/alabama).
 
 ## Frequently asked questions
 
@@ -844,7 +1025,7 @@ Our guide on [covering rent, utilities and bills while you wait for your first p
 
 Read the notice closely and check the appeal deadline. If the outage caused the delay, say so in your appeal, and include your log and screenshots. Don't wait for the website to come back if your state accepts appeals by mail or fax.
 
-Our page on [how to appeal an unemployment denial](/how-to-appeal-unemployment-denial) walks through the process. If you'd like help, you can look for an employment attorney through [BenefitsPath's legal help page](/legal-help).
+Our page on [how to appeal an unemployment denial](/how-to-appeal-unemployment-denial) walks through the process. If you'd like help, you can look for an employment attorney through [BenefitsPath's Alabama legal help page](/legal-help/alabama).
 
 ## Frequently asked questions
 
@@ -1004,7 +1185,7 @@ Reviews can take months. While yours is pending:
 
 ## What if my unemployment claim was denied?
 
-A denial makes this harder, because you may have no income at all while your support amount stays the same. You can usually appeal an unemployment denial, but deadlines are short. Our guide on [how to appeal an unemployment denial](/how-to-appeal-unemployment-denial) walks through the steps. If you'd like help from a lawyer with the denial, you can find an employment attorney through [BenefitsPath's legal help page](/legal-help). For child support itself, a family law attorney, legal aid office or court self-help center is the right place to ask.
+A denial makes this harder, because you may have no income at all while your support amount stays the same. You can usually appeal an unemployment denial, but deadlines are short. Our guide on [how to appeal an unemployment denial](/how-to-appeal-unemployment-denial) walks through the steps. If you'd like help from a lawyer with the denial, you can find an employment attorney through [BenefitsPath's Alabama legal help page](/legal-help/alabama). For child support itself, a family law attorney, legal aid office or court self-help center is the right place to ask.
 
 ## Frequently asked questions
 
@@ -1500,7 +1681,7 @@ Keep requesting weekly payments while you appeal. DEED says you may lose payment
 
 After you appeal, an unemployment law judge holds a hearing. Under Minn. Stat. 268.105, the notice must go out at least 10 calendar days before the hearing date. If you filed the appeal, you must take part personally. The law says a written statement alone doesn't count, and the judge may dismiss your appeal if you don't participate.
 
-To get ready, read [how to appeal an unemployment denial](/how-to-appeal-unemployment-denial). If your claim was denied and you want help, you can also find an employment attorney through [BenefitsPath's legal help page](/legal-help). For an overview of Minnesota rules, see our [Minnesota unemployment benefits page](/unemployment-benefits-minnesota).
+To get ready, read [how to appeal an unemployment denial](/how-to-appeal-unemployment-denial). If your claim was denied and you want help, you can also find an employment attorney through [BenefitsPath's Alabama legal help page](/legal-help/alabama). For an overview of Minnesota rules, see our [Minnesota unemployment benefits page](/unemployment-benefits-minnesota).
 
 ## Quick checklist for laid-off Minnesotans
 
@@ -2804,7 +2985,7 @@ Even then, there's no guaranteed answer. Other things also affect when you get p
 
 ## What if my claim is denied?
 
-Filing early also gives you more time to fix problems. If your claim is denied, the notice will list a deadline to appeal, often a short one. Our step-by-step guide on [how to appeal an unemployment denial](/how-to-appeal-unemployment-denial) explains what to do, and if your claim was denied, you can also find an employment attorney through [BenefitsPath's legal help page](/legal-help).
+Filing early also gives you more time to fix problems. If your claim is denied, the notice will list a deadline to appeal, often a short one. Our step-by-step guide on [how to appeal an unemployment denial](/how-to-appeal-unemployment-denial) explains what to do, and if your claim was denied, you can also find an employment attorney through [BenefitsPath's Alabama legal help page](/legal-help/alabama).
 
 ## Frequently asked questions
 
@@ -5114,7 +5295,7 @@ If you see a deduction you do not recognize, log in to your state account and lo
 1. **Get the details in writing.** Ask the agency, bank or child support office for the order or decision behind the deduction.
 2. **Check your deadlines.** Overpayment decisions and refund-offset notices come with appeal or response deadlines. Missing them can limit your options.
 3. **File an appeal if the overpayment is wrong.** Our guide on [how to appeal an unemployment decision](/how-to-appeal-unemployment-denial) explains the process step by step.
-4. **Get help.** Local legal aid offices often help with garnishments and bank freezes for free. If your claim was denied or you are fighting an overpayment, you can also find an employment attorney through [BenefitsPath's legal help page](/legal-help).
+4. **Get help.** Local legal aid offices often help with garnishments and bank freezes for free. If your claim was denied or you are fighting an overpayment, you can also find an employment attorney through [BenefitsPath's Alabama legal help page](/legal-help/alabama).
 5. **Complain if needed.** The CFPB (2026) says you can submit a complaint if you believe your benefits were garnished improperly by a financial company.
 
 ## Frequently Asked Questions
@@ -5293,7 +5474,7 @@ The Appeals Tribunal mails a Notice of Hearing with the date, time, issues and w
 - **Witnesses:** Bring people with firsthand knowledge. Secondhand stories carry little weight.
 - **Time zone:** Your hearing officer may be in a different part of the state, so check whether the time on your notice is Central or Eastern.
 
-You can have a lawyer, though you are not required to. If you cannot afford one, the state notes that free or low-cost help may be available through your local bar association or a legal services organization. You can also find an employment attorney through [BenefitsPath's legal help page](/legal-help).
+You can have a lawyer, though you are not required to. If you cannot afford one, the state notes that free or low-cost help may be available through your local bar association or a legal services organization. You can also find an employment attorney through [BenefitsPath's Alabama legal help page](/legal-help/alabama).
 
 ### What if I lose the hearing?
 
