@@ -14679,174 +14679,202 @@ If a former employer is waving a non-compete at you, take a breath. Find out wha
 
   {
     slug: 'unemployment-phone-interview-how-to-prepare-2026',
-    title: 'Unemployment Phone Interview: How to Prepare and What to Say in 2026',
-    description: "Got a fact-finding call from your state unemployment office? Learn what to expect, what to say, what documents to have ready, and how to protect your benefits in 2026.",
+    title: 'Unemployment Phone Interview: How to Prepare and What to Say (2026-2027)',
+    description: "Have an unemployment phone interview? See what the state may ask, what to say, which documents to gather, how to spot scam calls and what happens next.",
     author: 'BenefitsPath Editorial Team',
     publishedAt: '2026-05-25',
-    updatedAt: '2026-05-25',
+    updatedAt: '2026-12-29',
     category: 'Unemployment Claims',
     tags: ['unemployment phone interview', 'fact-finding interview', 'unemployment hearing', 'unemployment eligibility', 'claim adjudication', 'unemployment tips'],
-    readTime: '11 min read',
+    readTime: '9 min read',
     content: `
-## What Is an Unemployment Phone Interview?
+**To prepare for an unemployment phone interview, read your notice to find the question the state is asking, write a short timeline with exact dates, and keep your documents next to you. On the call, answer truthfully, stick to what you saw and did, and say "I don't know" instead of guessing. The interview is not a denial. It is your chance to give your side before the state decides.**
 
-You filed for unemployment, hit submit, and waited for payment. Then a letter — or an email, or a text — showed up telling you that the state needs to **interview you by phone** before your claim can be approved. Your heart sinks. Did you do something wrong? Are you about to lose the benefits you were counting on?
+*Every state runs its own program, and the rules below differ from place to place. This is general information, so confirm the details with your state unemployment agency.*
 
-Take a breath. A phone interview, often called a **fact-finding interview** or **adjudication interview**, is a routine part of how most state unemployment agencies decide claims. It does not mean you have been denied. It means the state has a **question about your separation, your eligibility, or your weekly certifications** and needs to hear directly from you (and usually from your former employer) before it makes a decision.
+## Why does the unemployment office want to interview me?
 
-This guide walks through exactly what to expect, what the interviewer will ask, what documents you should pull together, what to say, what **not** to say, and what to do if you miss the call or get a decision you disagree with. It is written for real workers — not lawyers — in plain English.
+The state has a question it must answer before it can decide whether to pay you. The interview may be called a fact-finding, eligibility, claims examiner or adjudication interview. Common reasons include:
 
-## Why the State Wants to Talk to You
+- You quit or were fired, or your employer disagrees with your reason for leaving.
+- There is a question about whether you are able to work, available for work or looking for work.
+- You reported severance, vacation pay, a pension or part-time earnings.
+- You turned down a job offer.
 
-Most unemployment claims are paid without any phone interview. The state pulls wages from its database, confirms that you were laid off, and starts payments. A fact-finding interview is triggered when something on your claim does not have a clean, automatic answer. Common triggers include:
+It does not mean you did something wrong. In Iowa, for example, a claim is automatically treated as protested if you say you quit or were fired from your most recent job (Iowa Workforce Development, 2026).
 
-- Your employer reported that you **quit** or were **fired for misconduct** — not laid off.
-- You were paid **severance**, **vacation payout**, **PTO**, or **a pension** when you left.
-- You worked while certifying weekly and the state wants to confirm the hours and earnings.
-- You are **self-employed** or doing **gig work** on the side.
-- You **moved to another state**, **went to school full time**, or were **out of the country** during a week you claimed.
-- You **refused a job offer** or did not meet the **work search requirement**.
-- Your **identity** was flagged for verification.
-- Your employer **protested** your claim and the state needs both sides of the story.
+## How will I be contacted?
 
-The interview is the state's way of giving you a chance to explain — in your own words — what actually happened. If you handle it well, the call often ends with the examiner saying, "Thanks, that clears it up." If you handle it poorly, it can cost you weeks or months of benefits.
+It depends on your state, and it may not start with a phone call.
 
-## When and How the Interview Happens
+- **California** may email an online questionnaire, mail a form, or schedule a phone interview. An interview notice (form DE 4800) gives the date and time and lists questions you will likely be asked (California EDD, 2026).
+- **New Jersey** emails most online applicants a link to a secure form, called e-Adjudication. An examiner may also call without notice on a weekday from 7am to 7pm (New Jersey Department of Labor, 2026).
+- **Washington** sends a questionnaire first, and you generally have 10 days to respond. If the state contacts you again for more information, you have 2 business days (Washington Employment Security Department, 2025).
+- **Iowa** sends you and your former employer a notice with the date, time and phone numbers for a scheduled call (Iowa Workforce Development, 2026).
 
-Each state runs interviews a little differently, but the general pattern is the same.
+Check your online account, email, spam folder and paper mail often. Make sure the phone number on your claim is right.
 
-### How You'll Be Notified
+### What will the caller ID say?
 
-You will get a notice — often by mail, but increasingly by email, secure message in your claimant portal, or text — telling you:
+It varies. California says it may show "St of CA EDD" or 1-800-300-5616. New Jersey says its number may appear as private, spam or unknown. Hawaii says the call may come from a restricted number. Turn off call blocking on interview day, and keep your schedule open. New Jersey asks people to be available for two hours after the scheduled time.
 
-- The **date and time** of the call
-- The **phone number** the state will be calling from (often a blocked or 800 number)
-- The **topics** to be discussed (sometimes called "issues")
-- A reminder that **failure to participate may result in denial of benefits**
+## How do I know the call is real and not a scam?
 
-Read the notice carefully. The "issues" section tells you exactly what the examiner wants to talk about — separation reason, severance, work search, whatever it is. That is your study guide.
+This matters more than usual right now. In August 2026, Michigan's Unemployment Insurance Agency warned about callers who claimed to work for the agency and asked for a fee to release benefits. The Texas Workforce Commission warned the same month about robot calls, first found in North Dakota, that promise money and then ask for your Social Security number or bank details.
 
-### How Long the Call Takes
+A real examiner may need to confirm who you are. To stay safe:
 
-Most fact-finding interviews run **15 to 30 minutes**. Some are shorter. Complex separations — long employment history, multiple jobs, contested misconduct — can run an hour. The examiner controls the pace.
+- **Match the call to your notice.** Compare the date, time and topic with the letter or the message in your online account.
+- **If the call is unexpected, don't share your Social Security number, bank details or password.** Say you will call back, then use the number on your state's official website. Do this the same day so you don't miss a deadline.
+- **Don't trust caller ID by itself.** Texas warns that scammers can fake a local number.
+- **Never pay a fee.** Michigan says it does not charge a fee to release benefits.
 
-### Will Your Former Employer Be on the Call?
+If your state's website is down, see our guide to [filing when the unemployment system is offline](/articles/state-unemployment-website-down-cyberattack-how-to-file-december-2026).
 
-Usually not. In most states, fact-finding interviews are **one-sided**: the state interviews you and your employer **separately**, then weighs the evidence. A few states use a **three-way call**. Your notice will tell you which format applies. If your employer will be on the line, you have every right to **also be there with notes prepared** — see the prep section below.
+## Will my former employer be on the call?
 
-## What to Do Before the Call
+Sometimes. Read your notice, because states handle this differently.
 
-The single biggest predictor of a good outcome is **preparation**. Workers who walk into a fact-finding interview without notes lose far more often than workers who walked in ready.
+- In **Iowa**, the interviewer asks both you and your former employer questions, and both sides can present witnesses and evidence.
+- In **New Jersey**, if the interview is about your job, your employer is notified and has the right to participate. You can give your questions for the employer to the examiner, who decides whether to ask them.
+- In **California**, the state may contact former employers or witnesses to check what you said. You may dispute what they say.
 
-### Step 1: Re-read the Notice and Identify the Issue
+If your employer is on the line, let them finish. Write down anything you disagree with, then ask the interviewer for time to respond.
 
-Look at the "issues" listed on your notice. If it says *"voluntary quit without good cause,"* you know the conversation will be about why you left. If it says *"discharge for misconduct,"* it will be about what your employer claims you did. Match your prep to the issue listed.
+## What should I do before the interview?
 
-### Step 2: Pull Together Your Documents
+### 1. Find the issue on your notice
 
-Have these in front of you on the day of the call:
+Look for the topic. "Voluntary quit" means the call is about why you left. "Discharge" or "misconduct" means it is about why you were let go. "Able and available" is about whether you could have taken a job that week. Prepare for that question first.
 
-- Your **separation notice**, **termination letter**, or **layoff notice** if you have one
-- Your **last few pay stubs** and your **W-2** if available
-- Any **severance agreement** or **PTO payout statement**
-- **Emails or texts** between you and your manager around the time of separation
-- Your **employee handbook** or written **company policy** if misconduct is alleged
-- Your **work search log** if work search is the issue
-- Any **doctor's notes**, **medical leave paperwork**, or **disability records** if health is involved
-- A **timeline** you wrote out yourself: when you were hired, when you got each promotion or transfer, when problems started, when the final incident occurred, and the exact date you separated
+### 2. Write a one-page timeline
 
-### Step 3: Write a Short Statement
+List your start date, your last day worked, key events near the end, who said what, and when. Exact dates are easier to give when they are in front of you.
 
-Before the call, write out — in two or three short paragraphs — **exactly what happened and why you believe you qualify for unemployment**. Read it out loud once. You will not read it word-for-word during the call, but having it in front of you keeps you from rambling, contradicting yourself, or forgetting key dates.
+### 3. Gather your proof
 
-### Step 4: Pick a Quiet Spot and a Reliable Phone
+- Termination, layoff or resignation letter
+- Emails and texts with your manager
+- Written warnings, and the policy you were accused of breaking
+- Severance or vacation payout papers
+- Doctor's notes, if health is involved
+- Your job search log
+- Names and phone numbers of people who saw what happened
 
-Sit somewhere quiet. Use a phone with a strong signal. Have water, your notes, and a pen ready. If the examiner calls from a blocked number and your phone normally screens those, **temporarily turn off call screening** the morning of the interview.
+New Jersey also asks people with phone appointments to have a list of employers from the 18 months before they filed, with addresses, phone numbers, dates and proof of employment.
 
-### Step 5: Decide Whether You Need an Attorney
+Ask how to send documents, and keep copies.
 
-For routine layoffs, you do not need a lawyer for a fact-finding interview. For higher-stakes situations — contested misconduct firings, claims that overlap with a wrongful termination or discrimination case, large severance disputes — talking to an employment attorney **before** the call can be the best money you ever spend. Many offer free initial consultations.
+### 4. Ask for more time or help if you need it
 
-## What the Interviewer Will Ask
+California's notice says you can ask for more time to prepare, submit evidence, present witnesses and have someone represent you at your own expense. You must contact EDD at least one day before the interview to reschedule, and changes depend on open time slots. New Jersey also lets you ask for a postponement and be represented by an attorney or a non-attorney. In other states, ask what is allowed.
 
-Examiners follow a script tied to the issue listed on your notice. Expect questions like:
+If your firing is disputed, or the job loss may involve discrimination or retaliation, you can [look for an employment attorney through BenefitsPath](/legal-help) before the call.
 
-- "Please state your name, address, and the last four digits of your Social Security number."
-- "Who was your last employer and what was your job title?"
-- "When did you start working there and what was your last day?"
-- "In your own words, why did your job end?"
-- "Did you give a written resignation? Did you receive a written termination notice?"
-- "Were you offered another position before you left?"
-- "Did your employer follow its written disciplinary policy?"
-- "Have you received any severance, vacation pay, PTO payout, or pension?"
-- "Are you currently working, including part-time or self-employment?"
-- "Are you able and available to work full time?"
-- "What jobs have you applied for in the last few weeks?"
+## What questions will they ask?
 
-Answer each question **directly and briefly**. Then stop talking. Silence is the examiner's tool, not yours.
+Questions depend on your issue. These are examples to practice with, not an official list.
 
-## What to Say — and What Not to Say
+- **Any job loss:** What was your last day? Who told you the job was ending? What reason did they give?
+- **If you quit:** What made you leave on that day? Did you tell your employer about the problem? What did you try before quitting?
+- **If you were fired:** What was the final incident? Did you know the rule? Had you been warned?
+- **If it's about availability:** Could you have started a job that week? Do you have transportation and child care?
+- **If it's about pay:** What did you receive, how much, and what was it for?
 
-This is where workers most often hurt themselves. A few simple rules:
+### Who has to prove what?
 
-### Do
+Knowing this helps you focus. California's guide for its interviewers says that, in practice, the employer must show a firing was for misconduct, while a worker who quit must show a real, substantial and compelling reason for leaving. The test is whether something is more likely true than not (California EDD, Benefit Determination Guide). Other states may word this differently.
 
-- **Tell the truth.** Unemployment fraud is a serious offense and the state cross-checks your answers against employer records, wages, and even bank deposits.
-- **Stick to facts and dates.** "On April 12 my supervisor told me my position was eliminated effective April 26."
-- **Frame your separation in the state's language** when it honestly fits. Workers who were laid off should say "laid off." Workers whose hours were cut to zero should say "hours were reduced to zero" or "my position was eliminated."
-- **Pause before answering** when a question surprises you. It is fine to say, "Let me think for a second."
-- **Ask the examiner to repeat** any question you do not understand.
-- **Have your timeline in front of you** so dates come out right.
+So if you quit, be ready to explain the reason and what you did to fix the problem first. Our guides on [quitting](/articles/can-you-collect-unemployment-if-you-quit-your-job) and [being fired for misconduct](/articles/fired-for-misconduct-can-you-collect-unemployment-2026) go deeper.
 
-### Don't
+## What should I say during the call?
 
-- **Don't volunteer information that wasn't asked.** If the examiner asks why you left, do not also explain that you were already job hunting before you quit. Answer the question and stop.
-- **Don't guess at dates.** "I think it was sometime in March" can sink your claim. Look at your notes.
-- **Don't argue, swear, or insult your employer.** Examiners are trained to discount emotional testimony. Stick to facts.
-- **Don't say "I quit"** if you were forced out, constructively discharged, or laid off. The legal label of your separation matters. If the company eliminated your role, that is a layoff — not a quit, even if you signed a resignation letter under pressure.
-- **Don't admit to misconduct you did not commit** just to keep the call short. Misconduct findings can disqualify you for the entire benefit year.
-- **Don't joke about side income, side hustles, or "under the table" work.** Even joking comments are written into the examiner's notes.
+- **Tell the truth, including the hard parts.** In California, giving incorrect information or failing to report information can mean losing benefits, repaying them and a 30 percent penalty (California EDD, 2026).
+- **Answer the question, then add facts that matter.** You don't need to tell your whole work history. But don't leave out something important, such as a new job, side income or a warning you received.
+- **Say what you saw, heard and did.** "On April 12, my supervisor told me my position was cut" is stronger than "They never liked me."
+- **Describe what happened, not just the label.** If you signed a resignation letter because you were told to resign or be fired, say exactly that.
+- **Say "I don't know" or "Let me check my notes"** instead of guessing.
+- **Ask for a question to be repeated** if it isn't clear. Ask for an interpreter if you need one. California offers translation at no cost.
+- **Respond to the other side.** Ask, "Did my employer say anything I should answer?"
 
-## What If You Miss the Call?
+Before you hang up, ask these questions:
 
-This happens more than you would think. Phones get blocked. Voicemails get filled. Notices get lost in spam folders. If you miss the interview:
+- Do you need any documents from me? How do I send them, and by when?
+- Is there any other issue on my claim?
+- How will I get the decision?
 
-- **Call the state agency the same day** the call was scheduled, if at all possible.
-- Ask the agency to **reschedule the interview** and explain what happened.
-- Get the name of the person you spoke with and write down the date and time.
-- If you receive a denial because you missed the call, **file an appeal immediately**. Most states give you only 10 to 30 days to appeal.
+Write down the interviewer's name, the date and the answers.
 
-A missed interview is one of the most common reasons claims get denied. It is also one of the most fixable — if you act fast.
+## What if I miss the call?
 
-## After the Interview: How the Decision Is Made
+Contact the agency the same day. California says you can call back that day and a representative can help. If you don't take part, California and Iowa both say they will decide using the information they have, which can lead to a denial.
 
-You will not get a yes-or-no answer on the call. The examiner is gathering information, not making a ruling on the spot. Within a few days to a few weeks, you will receive a **written determination** in the mail or in your claimant portal. The determination will:
+Follow our steps for a [missed unemployment phone interview](/articles/missed-unemployment-phone-interview-what-to-do-2026).
 
-- State whether you are **eligible** or **ineligible**
-- Explain the **reason** in writing
-- Show the **weekly benefit amount** and **maximum benefit amount** if eligible
-- Include **appeal rights** and a **deadline** if ineligible
+## What happens after the interview?
 
-Read the determination carefully. Even an "approved" determination can have hidden issues — a wrong base period, a misstated weekly benefit, or a non-monetary issue still pending.
+You will get a written decision. Timing varies a lot:
 
-## If You Are Denied — Appeal Right Away
+- Iowa says it issues a decision within a few days of the interview.
+- Washington says it can't estimate how long a decision will take, because some issues need more research.
+- The Texas handbook says looking into a job loss can take a minimum of four weeks (Texas Workforce Commission, handbook dated September 2024).
 
-Most workers who win unemployment after an initial denial win it on appeal, not on the first phone interview. Appeals are scheduled as **hearings**, which are more formal than fact-finding interviews and are run by an administrative law judge or hearing officer. You can present evidence, call witnesses, and cross-examine your former employer.
+**Keep filing your weekly or biweekly claims while you wait.** Iowa says it won't pay for weeks you didn't file, even if you are later found eligible. New Jersey gives a similar warning.
 
-If you receive a denial, do three things immediately:
+You may get more than one decision. Washington and Texas both decide each issue separately, so one approval does not always mean you will be paid. Read every notice. If you are still waiting, see [what a pending claim means](/articles/unemployment-claim-pending-issue-on-hold-what-to-do-2026).
 
-1. **Note the appeal deadline.** It is short — usually 10, 15, or 30 days from the date on the notice.
-2. **File the appeal in writing** through the state's portal or by mailing the form. A short, dated statement that you disagree with the determination is enough to preserve your rights.
-3. **Consider hiring or consulting an employment attorney** for the hearing, especially if your case involves a contested firing, large severance, or potential discrimination.
+## What if I'm denied after the interview?
 
-## How BenefitsPath Can Help
+You can appeal, but the time limit is short and depends on your state:
 
-A fact-finding phone interview should not be the thing that decides whether you can pay rent next month. Going in prepared makes the difference between losing your benefits and being approved within days.
+- **Iowa:** 10 calendar days from the mailing date
+- **Texas:** 14 days from the mailing date
+- **Pennsylvania:** 21 calendar days from the determination date
+- **California:** 30 days from the mailing date
 
-[BenefitsPath](https://www.benefitspath.org) helps unemployed Americans understand their rights, estimate their benefits, and get connected with the right help. Our [eligibility tool](https://www.benefitspath.org/unemployment-benefits-calculator) gives you a quick estimate of your weekly unemployment payment based on your state and recent earnings. Our [articles library](https://www.benefitspath.org/articles) walks through severance, work search rules, misconduct firings, appeals, and state-specific filing tips. And our [attorney directory](https://www.benefitspath.org/attorneys) connects you with experienced employment lawyers in your state — many of whom handle fact-finding interviews and appeal hearings on a free-consultation basis.
+Use the deadline printed on your own notice. An appeal usually leads to a hearing, which is more formal than the interview. In Iowa, for example, everyone is sworn in, the hearing is recorded, and the judge hears new statements even if you already gave one.
 
-If a phone interview is on your calendar, do not go into it cold. Read the notice. Pull your documents. Write your timeline. Take the call from a quiet room. Tell the truth, stick to facts, and stop talking when you have answered the question. That is almost always all it takes.
-    `.trim(),
+Start with [how to appeal an unemployment denial](/how-to-appeal-unemployment-denial) and our [sample appeal letter](/unemployment-appeal-letter-example). If your claim was denied, you can also [find an employment attorney through BenefitsPath](/legal-help).
+
+## Frequently asked questions
+
+### Does a phone interview mean I will be denied?
+
+No. It means the state needs more information before it decides. Your answers and documents are part of that decision.
+
+### Can I have a lawyer or someone else on the call?
+
+In some states, yes. California and New Jersey both say you can be represented at your own expense. Check your notice or ask your agency before the interview.
+
+### Can I reschedule my unemployment interview?
+
+Often, but ask early. California requires at least one day's notice and an open time slot. New Jersey takes postponement requests through its call centers. A new date can delay your payments.
+
+### Can I use notes during the interview?
+
+It's a phone call, so keep your timeline and documents in front of you. If you need a moment to find a date, say so.
+
+### What if I remember something after the call?
+
+Contact the agency right away through your online account or by phone, and correct or add to your answer. Keep a copy of what you send.
+
+## Sources
+
+- California EDD, Unemployment Determinations and Eligibility: https://edd.ca.gov/en/claim-status
+- California EDD, Eligibility Interview Notice (DE 4800 sample): https://edd.ca.gov/pdf_pub_ctr/de4800.pdf
+- California EDD, Benefit Determination Guide, Preface PR 10: https://edd.ca.gov/en/UIBDG/Preface_PR_10
+- California EDD, Unemployment Insurance Appeals: https://edd.ca.gov/en/unemployment/appeals
+- New Jersey Department of Labor, Appointments, fact-finding hearings and e-Adjudication: https://www.nj.gov/labor/myunemployment/apply/appointments
+- Iowa Workforce Development, Information on Protesting a Claim: https://workforce.iowa.gov/unemployment/resources/protested-ui-claim
+- Iowa Workforce Development, Claimant Handbook, Non-Monetary Issues: https://workforce.iowa.gov/unemployment/resources/unemployment-insurance-claimant-handbook/non-monetary-issues
+- Washington Employment Security Department, When we have questions about your claim: https://esd.wa.gov/node/1097
+- Washington Employment Security Department, When your claim has an "issue": https://esd.wa.gov/node/1056
+- Hawaii Unemployment Insurance Division, UI Adjudication: https://labor.hawaii.gov/ui/ui-adjudication
+- Texas Workforce Commission, Unemployment Benefits Handbook: https://www.twc.texas.gov/files/jobseekers/unemployment-benefits-handbook-twc.pdf
+- Texas Workforce Commission, Watch Out for Scams (August 2026): https://www.twc.texas.gov/sites/default/files/fdcm/docs/claim-hijacking-ai-phone-scam-august-2026-twc.docx
+- Michigan Unemployment Insurance Agency, phone scam warning (August 20, 2026): https://www.michigan.gov/leo/news/2026/08/20/uia-warns-of-phone-scam-promising-unpaid-benefits-for-a-fee
+- Pennsylvania Department of Labor and Industry, Appealing a Service Center Determination: https://www.pa.gov/agencies/dli/programs-services/unemployment/appeals/appealing-a-determination-to-a-uc-referee.html
+`.trim(),
   },
 
 
