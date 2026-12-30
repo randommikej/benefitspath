@@ -4,6 +4,175 @@
 
 export const articles = [
   {
+    slug: 'job-offer-rescinded-after-you-quit-can-you-get-unemployment-2026',
+    title: 'New Job Offer Fell Through After You Quit? When You Can Still Get Unemployment',
+    description: 'Quit for a new job and the offer was withdrawn? See when you can still get unemployment, what counts as a firm offer, and what to do before your last day.',
+    author: 'BenefitsPath Editorial Team',
+    publishedAt: '2026-12-30',
+    updatedAt: '2026-12-30',
+    category: 'Unemployment Eligibility',
+    tags: ['job offer rescinded', 'quit for a new job', 'unemployment eligibility', 'good cause to quit', 'firm job offer', 'New Jersey unemployment'],
+    readTime: '9 min read',
+    content: `
+**Often, yes. If you quit because you had a firm job offer and the new employer pulled it through no fault of yours, many states' rules let you qualify for unemployment.** Two things usually decide it: how definite the offer was when you gave notice, and whether you tried to keep your old job once you knew. File a claim right away, because the state will look at your exact facts.
+
+*This is general information, not legal advice. It was checked against state sources on December 30, 2026. Each state sets its own rules, so confirm the details with your state unemployment agency.*
+
+You did what people do every day. You found something better, gave notice, and then got a call saying the job is gone. You didn't do anything wrong by taking a chance on a better job, and "but you quit" isn't always the end of the story.
+
+## What should I do first?
+
+It depends on when you found out.
+
+### I found out before my last day at my old job
+
+**Ask your old employer, in writing, if you can stay.** Do it the same day if you can. This step can decide your claim.
+
+In one California case the state still uses as a guide, a designer resigned for a job paying 21% more. The new company then said it didn't have the money to hire him. He knew this before his last day, but he never told his supervisor the job had fallen through. The appeals board said he'd had a good reason to resign, but denied benefits because his employer would have kept him if he had asked (California EDD, Benefit Determination Guide, VQ 365).
+
+A short message is enough: "The job I was leaving for has been withdrawn. I'd like to take back my resignation and keep working. Is that possible?" Save the reply. If the answer is no, that reply may help you.
+
+### I found out after my last day
+
+File for unemployment now, in the same week if possible. In many states your claim starts from the week you file, not the week you lost work. New Jersey, for example, says a claim is usually dated the Sunday of the week you filed.
+
+It's still worth asking your old employer if you can come back. If they say yes to a job you'd reasonably take, you may not need the claim. If they say no, keep the message.
+
+### I was already on unemployment when I accepted the offer
+
+You didn't quit anything, so this is a different situation. If you never started the job, keep certifying and answer every question truthfully, including any about job offers. If you stopped certifying because you expected to start work, contact your state and ask how to reopen your claim. Our guide to [reopening an unemployment claim](/articles/how-to-reopen-or-reactivate-unemployment-claim-2026-guide) covers that step.
+
+## What counts as a firm job offer?
+
+States use different words, such as "definite," "firm" or "bona fide." They tend to ask about the same things:
+
+- **A start date.** This one comes up again and again.
+- **Clear terms,** such as pay, hours and duties
+- **An offer from someone with the authority to hire you**
+- **No open conditions,** such as a background check or drug test you hadn't cleared yet
+- **A job that's at least as good** as the one you left
+
+The conditions catch many people. An offer letter that says "contingent on a background check" may not count as firm until you've cleared the check. If yours had conditions, look for proof that you met them before you gave notice.
+
+"We'd love to have you" isn't an offer. Neither is a strong interview.
+
+## What do different states say?
+
+Here are six examples from state rules and court decisions. If your state isn't listed, search its agency website for "quit to accept other work."
+
+### California
+
+You need a definite assurance of a job that is "substantially better" and at least as permanent, including a definite start date. State guidance says that if other factors are equal, a pay increase of more than 10% is usually substantial. EDD's own decision wording covers people whose better job "did not materialize" through no fault of their own, and it treats them as eligible.
+
+### New Jersey
+
+In 2019, the state Supreme Court ruled for two workers whose offers were pulled before they started (McClain v. Board of Review). Under that ruling, you can qualify if:
+
+- You would have qualified for benefits at your old job when you left
+- The new job was set to start within seven days of leaving the old one
+- The offer was withdrawn through no fault of yours
+
+State law also says the new job's weekly hours or pay can't be less than the old job's.
+
+**A change may be coming.** On December 17, 2026, the Assembly voted 76-0 for a bill, S1253, that would write this ruling into state law and stretch the seven days to 10. The Senate had passed it 38-0 in February. When we checked on December 30, the Legislature's website didn't show that the governor had signed it, so treat seven days as the rule for now.
+
+One more tip: the state's website describes this exception as a job "which you began within 7 days." If you're denied because you never started, mention the McClain decision in your appeal.
+
+### New York
+
+A firm offer matters here, especially the start date. In May 2025, a state appeals court upheld a denial for a worker who had started nursing school and resigned expecting a new role with the same employer, before that role had been approved or posted. The court said leaving "without a firm job offer," most importantly a start date, isn't good cause (Matter of Watts).
+
+### Oregon
+
+The offer must be definite, and the job must start as soon as is reasonable. It also has to be expected to continue, and must pay more than your old job or at least your weekly benefit amount.
+
+A 2024 Oregon appeals decision shows how this can work. A restaurant server making $14.20 an hour accepted a full-time job at $21. The offer was pulled the day before her last scheduled day. She was denied at first and lost her hearing, but **won at the next level**. The board found that the offer had been definite and that her old employer probably wouldn't have let her stay.
+
+### Pennsylvania
+
+Accepting a firm offer can be a good enough reason to quit. The state looks at how firm the offer was **on the day you resigned**, not your last day of work.
+
+An April 2026 court decision about a worker who quit for a better-paying job shows why proof matters. She skipped her phone hearing and relied on the papers she had emailed. The court said the offer letter alone wasn't enough proof. It added that the letter had no start date and depended on background and reference checks, so it wouldn't have counted as firm anyway (Finger v. Unemployment Compensation Board of Review).
+
+### Washington
+
+The state lists quitting to take another job as a possible good reason. Its rule says you need a definite offer from someone you reasonably believed could make it, with a start date and terms you both agreed on. You also need to have stayed at your old job as long as was reasonable.
+
+## What proof should I gather?
+
+Save these now, before you lose access to an old email account or phone:
+
+1. The offer letter, email or text, showing the pay, hours and start date
+2. Your acceptance
+3. Proof that you cleared any background check, drug test or reference check
+4. Your resignation letter, with the date you sent it
+5. The message withdrawing the offer. If they told you by phone, email them: "I'm confirming that you told me today the position is no longer available."
+6. Your request to stay at your old job, and the answer
+7. Your last pay stub, to compare the two jobs
+
+## What do I say on the application?
+
+Be truthful and specific. You did quit, so don't say you were laid off by your old employer. A wrong answer can cause bigger problems than the quit itself.
+
+If there's room to explain, stick to the facts and dates. For example:
+
+"I resigned on December 4 to accept a full-time job at higher pay. My last day was December 18, and the new job had a set start date of December 21. On December 16, the new employer withdrew the offer because of a hiring freeze. I asked my old employer to let me stay, and they said my position was filled."
+
+The state may call you with questions. Our guide to the [unemployment phone interview](/articles/unemployment-phone-interview-how-to-prepare-2026) can help you prepare. To see roughly what you might receive, try the [benefits calculator](/unemployment-benefits-calculator).
+
+## What if I'm denied?
+
+Don't assume the first answer is right. The Oregon worker and both New Jersey workers were turned down more than once before they won.
+
+- **Check the deadline on your notice today.** It can be short. California gives you 30 days from the mailing date, and other states may give you less.
+- **Appeal in writing.** Say that you left for a firm offer, that it was withdrawn through no fault of yours, and that you tried to keep your job if you did.
+- **Go to the hearing.** Sending documents isn't the same as testifying, as the Pennsylvania case shows. If you can't make the date, ask for a new one in writing.
+- **Keep certifying while you wait,** so you don't lose weeks if you win.
+
+Our page on [how to appeal an unemployment denial](/how-to-appeal-unemployment-denial) goes step by step, and there's a [sample appeal letter](/unemployment-appeal-letter-example) you can adapt. If your claim was denied, you can also look for an employment attorney through [BenefitsPath's legal help page](/legal-help).
+
+## Frequently asked questions
+
+### What if my start date was pushed back instead of canceled?
+
+You may still have a claim. In another California case, a bookkeeper left her job for a set start date, then learned the position wasn't open yet. The appeals board found she had good cause to leave. Get the new date in writing if there is one, and tell your state about it.
+
+### What if I started the new job and was let go after a few days?
+
+Report both jobs. The state may look at why you left the first and why the second ended. Our guide on being [let go during a probation period](/articles/fired-during-probation-or-new-job-can-you-get-unemployment-2026) covers this in more detail.
+
+### What if my old employer walked me out when I gave notice?
+
+That can change things, because the state may see it as a firing for the days you had planned to work. See our guide on [giving two weeks' notice and being let go early](/articles/gave-two-weeks-notice-employer-let-me-go-early-can-i-get-unemployment-2026).
+
+### What if I only had a verbal offer?
+
+Apply anyway. A verbal offer is harder to prove, so gather anything that backs it up: texts, call logs, onboarding emails, or the name of the person who hired you.
+
+### Can I take action against the company that pulled the offer?
+
+That's a separate question from unemployment, and it depends on your state and what you were promised. An employment attorney can tell you if you have options, especially if you moved or turned down other work for the job.
+
+## Sources
+
+- California Employment Development Department, Benefit Determination Guide, Voluntary Quit VQ 365: https://edd.ca.gov/en/UIBDG/Voluntary_Quit_VQ_365
+- California Employment Development Department, VQ 365 Reason for Decision: https://edd.ca.gov/en/UIBDG/Voluntary_Quit_VQ_365_-_Reason_for_Decision
+- California Employment Development Department, Unemployment appeals: https://edd.ca.gov/en/unemployment/Appeals/
+- New Jersey Supreme Court, McClain v. Board of Review and Blake v. Board of Review (2019): https://www.njcourts.gov/system/files/court-opinions/2019/a_52_65_17.pdf
+- New Jersey Legislature, S1253 bill text (2026): https://pub.njleg.gov/Bills/2026/S1500/1253_I1.HTM
+- New Jersey Legislature, S1253 Assembly Labor Committee statement (December 7, 2026): https://pub.njleg.gov/Bills/2026/S1500/1253_S2.HTM
+- New Jersey Legislature, S1253 bill history (checked December 30, 2026): https://www.njleg.state.nj.us/bill-search/2026/S1253
+- New Jersey Department of Labor and Workforce Development, Who is not eligible: https://www.nj.gov/labor/myunemployment/before/about/who/ineligible.shtml
+- New Jersey Department of Labor and Workforce Development, General FAQs: https://nj.gov/labor/myunemployment/help/faqs/general.shtml
+- New York Appellate Division, Matter of Watts (Commissioner of Labor) (2025): https://nycourts.gov/reporter/3dseries/2025/2025_02981.htm
+- Oregon Administrative Rule 471-030-0038: https://oregon.public.law/rules/oar_471-030-0038
+- Oregon Employment Appeals Board, Decision 2024-EAB-0407 (2024): https://roboprode.emp.state.or.us/eab/decisions/2024/24RAB0407.pdf
+- Pennsylvania Commonwealth Court, Finger v. Unemployment Compensation Board of Review (April 23, 2026): https://wwwsecure.pacourts.us/assets/opinions/Commonwealth/out/1801CD24_4-23-26.pdf
+- Washington Administrative Code 192-150-050: https://app.leg.wa.gov/wac/default.aspx?cite=192-150-050
+- Washington Employment Security Department, You quit your job: https://esd.wa.gov/get-financial-help/unemployment-benefits/basic-eligibility-requirements/you-quit-your-job
+`,
+  },
+  {
     slug: 'how-to-file-unemployment-alabama-2026-guide',
     title: 'How to File for Unemployment in Alabama: 6 Steps, With Real Pay Examples (2026-2027)',
     description: 'File for Alabama unemployment in 6 steps. See what you could get, up to $275 a week, how many weeks it lasts, and the Friday 5 p.m. deadline to know.',
