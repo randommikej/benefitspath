@@ -13258,153 +13258,222 @@ Take the time to plan for taxes today, and unemployment becomes one less thing s
   },
   {
     slug: 'how-to-file-unemployment-new-jersey-2026-guide',
-    title: 'How to File for Unemployment in New Jersey: 2026 Step-by-Step Guide',
-    description: "Lost your job in New Jersey? Learn how to file an NJDOL unemployment claim, what documents you need, weekly benefit amounts, work search rules, and how to avoid delays.",
+    title: 'How to File for Unemployment in New Jersey: 2027 Step-by-Step Guide',
+    description: 'How to file for unemployment in New Jersey in 2027: who qualifies, the new $937 weekly maximum, what to do each week, and the 21-day appeal deadline.',
     author: 'BenefitsPath Editorial Team',
     publishedAt: '2026-05-11',
-    updatedAt: '2026-05-11',
+    updatedAt: '2027-01-02',
     category: 'State Guides',
     tags: ['new jersey unemployment', 'NJDOL', 'file for unemployment', 'unemployment benefits new jersey', 'state guides', 'work search'],
-    readTime: '12 min read',
+    readTime: '10 min read',
     content: `
-## Filing for Unemployment in New Jersey: What You Need to Know
+**File online at myunemployment.nj.gov, or by phone at 732-761-2020, in the first week you're out of work.** New Jersey pays about 60% of your average weekly wage, up to $937 a week for claims that start in 2027, for up to 26 weeks. If you're denied, you have 21 calendar days from the mailing date to appeal.
 
-Losing a job in New Jersey — whether it's a layoff in Newark, a warehouse closure in Edison, or a shift ending at the Shore — is stressful. The state's unemployment insurance (UI) program is built to give you a financial bridge while you look for new work. The **New Jersey Department of Labor and Workforce Development (NJDOL)** runs the program, and most claimants now file and certify entirely online.
+*This is general information, not legal advice. It was checked against the sources below on January 2, 2027. Rules can change, so confirm details with the New Jersey Department of Labor and Workforce Development (NJDOL).*
 
-This guide walks through every step of filing for New Jersey unemployment in 2026: confirming eligibility, gathering documents, filing the application, certifying weekly, and dealing with common holds and denials. It is written for real workers dealing with a real loss of income — not for HR departments or attorneys.
+## What changed for 2027?
 
-## Before You File: Do You Qualify?
+NJDOL announced these numbers on December 21, 2026:
 
-New Jersey UI rules are set by state statute and administered by NJDOL. Before you start an application, it helps to confirm you are likely eligible.
+- **Maximum weekly benefit:** $937, up from $905
+- **Base week amount:** $319, up from $310
+- **Alternative earnings test:** $16,000, up from $15,500
 
-### The Basic Requirements
+The new maximum applies to claims that start on or after January 1, 2027. If your claim started in 2026, your weekly rate doesn't go up. NJDOL says the rate stays the same for the life of the claim, even if you stop and reopen it.
 
-To qualify for New Jersey unemployment benefits, you generally must meet all of the following:
+**The website is working again.** NJDOL took its online systems down on December 2, 2026 after a cybersecurity incident. It says the unemployment site was fully restored on December 17. If you already had an account, sign in with your old password and reset it when asked.
 
-- **You are unemployed through no fault of your own.** This typically means you were laid off, your hours were significantly reduced, your position was eliminated, or you quit for a reason New Jersey recognizes as good cause attributable to the work.
-- **You earned enough wages during your base period.** The standard New Jersey base period is the first four of the last five completed calendar quarters before you filed. You generally need at least **20 base weeks** of covered employment (a base week is a week you earned at least the state minimum, which is updated each year) **or** total base period earnings above the annual threshold set by NJDOL.
-- **You are physically able to work.** If you cannot work because of illness, injury, or pregnancy, you may need to look at **Temporary Disability Insurance (TDI)** instead.
-- **You are available for work.** You can accept a suitable job if one is offered — transportation, childcare, and any required licensing are in place.
-- **You are actively searching for work** and keeping a record of your weekly efforts.
-- **You are legally authorized to work in the United States.**
+## Do I qualify for unemployment in New Jersey?
 
-If you don't qualify under the standard base period, NJDOL may use an **alternate base period** — the four most recently completed quarters — to give recently re-entering workers a chance to qualify.
+You generally need to meet all of these:
 
-### What Counts as "Good Cause" to Quit in New Jersey
+- **You lost work through no fault of your own,** such as a layoff or a cut in hours.
+- **You earned enough.** For claims starting in 2027, you need 20 weeks of at least $319 each, or at least $16,000 in total, during your base year.
+- **You're able to work, available for work, and looking for work.**
+- **You were authorized to work** when you earned the wages, and you're authorized to work now.
 
-New Jersey is one of the more claimant-friendly states on voluntary quits, but the reason still has to be **attributable to the work**. Common examples that often qualify:
+### What is my base year?
 
-- A substantial unilateral change in your pay, hours, duties, or work location
-- Unsafe working conditions your employer refused to correct
-- Documented harassment, discrimination, or retaliation
-- A medical reason verified by a healthcare provider
-- Caring for a seriously ill family member where leave was not granted
-- Domestic violence, stalking, or sexual assault
-- A military spouse relocation
-- A forced retirement or unilateral pension cutback
+It's the first four of the last five completed calendar quarters before you file. If you file between January and March 2027, your regular base year is October 1, 2025 through September 30, 2026.
 
-Every situation is fact-specific. If your reason for leaving is in a gray area, file anyway and let NJDOL review it. You can always appeal a denial.
+If that doesn't work, NJDOL can check two alternate base years that count more recent wages. Staff do this when they review your claim. If wages are missing, see [what to do if you're told you're monetarily ineligible](/articles/monetarily-ineligible-for-unemployment-missing-wages-what-to-do-2026).
 
-## What Documents and Information to Gather
+### What if I quit?
 
-Having everything ready before you log in keeps the application moving. NJDOL will ask for:
+You may still qualify, but you have to show "good cause connected with the work." NJDOL says the reason must be tied to your job and so compelling that you had no choice but to leave. Reasons it may accept include:
 
-- Your Social Security number
-- A valid New Jersey driver's license or state-issued ID
-- Names, addresses, and phone numbers of every employer you worked for in the last 18 months
-- The first and last dates you worked at each employer
-- The reason your job ended at each employer
-- Recent pay stubs or W-2s to verify wages
-- Your bank account and routing numbers for direct deposit
-- For non-citizens: your Alien Registration Number or work authorization document
-- For dependents: the name, Social Security number, and date of birth of any dependent spouse or child you plan to claim
+- Unsafe or unhealthy working conditions that left you no choice
+- A change in your job's terms that meant you couldn't continue
+- Domestic violence
+- Moving because your spouse or civil union partner, an active military member, was transferred out of state
+- Leaving for a comparable or better job that starts within seven days
 
-If you served in the military or worked for the federal government in the last 18 months, also pull your **DD-214** or federal earnings statement (SF-8 or SF-50).
+**Health reasons have limits.** Under state rules, you can qualify if the job caused your condition or made it worse, and no other suitable work was available that you could do. You need medical certification. A condition that has nothing to do with the job usually isn't enough by itself.
 
-## How to File Your New Jersey Unemployment Claim
+**Leaving to care for a family member is often denied,** because the state treats it as a personal reason. You may be able to get Family Leave Insurance instead.
 
-NJDOL offers two main ways to start a UI claim. Online is faster and strongly recommended.
+### What if I was fired?
 
-### Option 1: File Online Through myunemployment.nj.gov
+Being fired doesn't always rule you out. If the state finds misconduct, you're disqualified for the week it happened and the next five weeks. Gross misconduct, meaning an act that counts as a crime under New Jersey law, has a much longer penalty. Our guide to being [fired for misconduct](/articles/fired-for-misconduct-can-you-collect-unemployment-2026) explains more.
 
-Most New Jerseyans file online. The steps look like this:
+## What do I need before I apply?
 
-1. Go to **myunemployment.nj.gov** and select **Apply for Unemployment**.
-2. Set up or sign in to your **ID.me** account. New Jersey uses ID.me for identity verification, and most application delays trace back to a stalled or incomplete ID.me step.
-3. Verify your identity through ID.me, including the photo ID and selfie step. Use good lighting and a clean copy of your ID.
-4. Start the new claim application and answer every question carefully — rushed answers often trigger eligibility holds.
-5. Review and submit. Save your confirmation number and screenshot the final page.
+- Social Security number
+- New Jersey driver's license or non-driver ID number
+- Alien Registration Number, if you aren't a U.S. citizen
+- For each employer in the last 18 months: name, address, phone number, your job, start and end dates, and why you left
+- Details of any severance, pension or 401(k) payments
+- Recall date, if you expect to be called back
+- Bank account and routing numbers for direct deposit
+- Form DD-214 (military) or SF-8 or SF-50 (federal jobs), if they apply
 
-You can usually file online 24 hours a day. Filing late in the evening or early in the morning often avoids midday slowdowns.
+## How do I file, step by step?
 
-### Option 2: File by Phone
+1. **Create an account** at myunemployment.nj.gov. NJDOL emails you a link that expires after 60 minutes.
+2. **Fill out the application.** You can save it and finish later. It's offered in English and Spanish.
+3. **Verify your identity with ID.me.** Use the same email address as your application if you can. You can do this online, by video chat, at a One-Stop Career Center, or at some UPS stores. NJDOL can take up to five business days to process it.
+4. **Watch your email and mail.** If NJDOL has questions, it may email you a link to an online form. You have up to 10 days to answer.
+5. **Claim your benefits every week,** even if your claim is still under review.
 
-If you cannot file online, NJDOL operates **Reemployment Call Centers** organized by region. Call the number listed for your area on the NJDOL website during posted hours. Wait times can be long, so have your documents ready when you call.
+### Can I file by phone?
 
-### Effective Date of Your Claim
+Yes. Call the Reemployment Call Center for your area:
 
-Your claim usually starts on the **Sunday of the week you file**, not the day you actually lost your job. New Jersey **no longer requires an unpaid waiting week**, so the first eligible week can be paid. Filing as soon as you are out of work helps you avoid losing benefits.
+- **North Jersey:** 201-601-4100
+- **Central Jersey:** 732-761-2020
+- **South Jersey:** 856-507-2340
+- **Calling from an out-of-state area code:** 888-795-6672
+- **New Jersey Relay:** 711
 
-## After You File: The Weekly Certification
+NJDOL lists regular hours as weekdays, 8 a.m. to 3:30 p.m. It announced longer hours in December 2026, so check the website before you call.
 
-A new claim is not the same as a paid claim. To keep getting paid, you have to **certify** weekly (NJDOL calls it "claiming" your weekly benefits). Certification is where you confirm:
+You must file by phone if you live outside the United States or were a maritime employee in the last 18 months.
 
-- You were able and available to work each week
-- You looked for work and kept records of your search
-- You did not refuse any suitable work offered to you
-- You report any earnings (gross, before taxes) for the week the work was done — not the week you were paid
+### When should I file?
 
-You will receive a scheduled day to certify based on your claim record. Missing a certification can stop your payments and create extra paperwork to restart them.
+File in the first week you're out of work. Your claim is dated the Sunday of the week you file, as long as you file by Saturday at midnight. If you worked a full week and your last day was Friday or Saturday, NJDOL says to wait until Sunday.
 
-### Work Search Requirements
+Don't wait for severance to run out. NJDOL says to file as soon as you stop working full time. Severance based on years of service doesn't delay benefits, but salary continuation and pay in lieu of notice can.
 
-New Jersey requires most claimants to make at least **three job-search activities per week** and to be registered with the state's **Jobs4Jersey** system. Acceptable activities include applying for a job, attending an interview, attending a hiring event, taking a state-approved reemployment workshop, or completing a resume review with a One-Stop Career Center.
+## When will I get my first payment?
 
-Keep a written log of each contact: the date, employer name, position, contact method, and outcome. Save confirmation emails. NJDOL can audit your records up to a year after your claim ends.
+Your first chance to claim benefits is a Wednesday, 17 days after the Sunday your claim is dated. If you're eligible, NJDOL says payment normally arrives within two business days after you certify. New Jersey has no unpaid waiting week.
 
-## How Much You'll Receive and How Long
+Claims with open questions take longer. See [what "pending" means and what to do while you wait](/articles/unemployment-claim-pending-issue-on-hold-what-to-do-2026).
 
-Your **weekly benefit amount (WBA)** in New Jersey is roughly **60% of your average weekly wage** during the base year, up to a state maximum that is updated every January. New Jersey's maximum is among the highest in the country, but most claimants do not hit the cap — your WBA depends entirely on your earnings.
+## How much will I get, and for how long?
 
-New Jersey also offers a **dependency benefit** — extra weekly money if you have a non-working spouse or dependent child and no one else is collecting unemployment on the same dependents. The dependency add-on is a small percentage of your WBA for the first dependent and less for additional dependents, capped at three.
+NJDOL pays 60% of the average weekly wage you earned in your base year, up to the maximum. Here's how that works out for claims starting in 2027:
 
-Standard claims pay up to **26 weeks** of benefits within a one-year benefit period. Federal extensions only kick in during periods of very high unemployment, so do not plan around them.
+- Average wage of $700 a week: about **$420**
+- Average wage of $1,000 a week: about **$600**
+- Average wage of $1,600 a week: **$937** (60% would be $960, so the cap applies)
 
-### Tax Withholding
+**How many weeks:** You get one week of benefits for each week you worked in your base year, up to 26. If you worked 20 weeks, you can get up to 20 weeks of benefits. NJDOL says no extensions are available right now.
 
-Unemployment is **taxable income at the federal level**. New Jersey is one of the few states that **does not tax unemployment benefits** at the state level — a meaningful break compared with neighbors like New York and Pennsylvania. When you set up your claim, choose to have **10% federal tax withheld** if you can afford it. Otherwise, set aside money each week for federal taxes — too many claimants are surprised in April by a bill they cannot pay.
+Want a rough estimate first? Try our [unemployment benefits calculator](/unemployment-benefits-calculator).
 
-## Common Reasons Your New Jersey Claim Gets Delayed or Denied
+### Can I get extra money for my children or spouse?
 
-Most claim problems in New Jersey fall into a few familiar buckets:
+Possibly. Dependency benefits add 7% of your weekly rate for the first dependent and 4% for each of the next two, up to 15%. They can't push you past the weekly maximum.
 
-- **Identity verification issues.** ID.me's photo and selfie verification can fail with poor lighting or a damaged ID. Try again in good light, follow the on-screen instructions exactly, or escalate to ID.me's live video agent option.
-- **Reason-for-separation disputes.** If your employer reports that you quit or were fired for misconduct, NJDOL will pause your claim and investigate. Respond to every notice — silence is treated as agreement with the employer.
-- **Missed certifications.** Skip a claim week and your payments stop. You may have to call your Reemployment Call Center to restart them.
-- **Work search documentation.** If you cannot produce a log when asked, NJDOL can deny the affected weeks and recover any money already paid.
-- **Unreported earnings.** Cash, gig, side work, vacation pay, and severance can all affect your benefit amount. Report everything to avoid a fraud finding.
-- **Severance and pay-in-lieu-of-notice.** New Jersey treats severance differently depending on how it is paid out and characterized. Large lump-sum severance is usually not deducted, but pay-in-lieu-of-notice or continued salary continuation can delay the start of your benefits.
+Two rules catch people out. You can't get them if your spouse or civil union partner was working the week you filed. You also have to apply and send proof **within six weeks** of your claim date.
 
-## What to Do If Your Claim Is Denied
+### Can I work part time?
 
-A denial is not the end of the road. New Jersey law gives you the right to **appeal** within a strict deadline — usually **10 calendar days** from the mail date on your determination letter, or 7 days from personal delivery. New Jersey's appeal window is shorter than most states, so do not wait.
+Yes, if you work no more than 80% of the usual full-time hours for your job. That means 32 hours or less in a 40-hour job.
 
-The first level of appeal is a hearing before the **Appeal Tribunal**, often held by phone. You can present documents, call witnesses, and testify under oath. If you lose at that stage, you can appeal to the **Board of Review**, and from there to the New Jersey Superior Court, Appellate Division.
+NJDOL adds 20% to your weekly rate, then subtracts what you earned. Say your rate is $600. Your partial rate is $720, so if you earn $200 that week, you'd get $520. You never get more than your full weekly rate. Report your pay before taxes for the week you earned it, not the week you were paid.
 
-You can represent yourself, but New Jersey UI hearings often turn on technical legal issues — what counts as misconduct, whether your reason for leaving was attributable to the work, how severance and earnings should be apportioned. Working with an employment attorney can make a real difference, especially at the Appeal Tribunal stage where the factual record is built.
+### Will I owe taxes?
 
-## How BenefitsPath Can Help
+New Jersey doesn't tax unemployment benefits, but the federal government does. You can have 10% withheld for federal tax and change that choice in your online account at any time.
 
-Filing for unemployment in New Jersey is doable, but the stakes are high when rent, groceries, and bills are stacking up.
+## What do I have to do each week?
 
-**Start with our free eligibility tool.** It walks through your situation in a few minutes and tells you whether you likely qualify for New Jersey UI, how much you may receive, and what to watch for in your specific case.
+**Certify every week.** You'll confirm that you were able to work, available and looking, and report any work, pay or job offers you turned down.
 
-**If your claim has been denied, your employer is contesting it, or you are preparing for an Appeal Tribunal hearing**, our attorney directory connects you with employment lawyers in New Jersey who handle unemployment matters. Many offer free initial consultations, so you can understand your options without committing to anything.
+**Do at least one work search activity a week, and keep a record.** That's the minimum on NJDOL's current work search form. An older state form said three employer contacts, so follow any instructions you get for your own claim. The current form counts:
 
-**Explore our other guides** for help understanding what to do if your employer contests your claim, how to handle an overpayment notice, and how to navigate the appeals process step by step.
+- Contacting an employer or applying for a job
+- Going to a job fair, hiring event, networking activity, or resume or interview class
+- A reemployment (RESEA) workshop or One-Stop Career Center activity
+- Signing up for Job Source at jobsource.nj.gov
 
-New Jersey's UI system is built to support workers in transition — but you have to know how to use it. BenefitsPath is here to help you move from confusion to a clear plan.
-    `.trim(),
+Write down the date, employer, position, and how you made contact. NJDOL can ask for proof at any time during your claim.
+
+**Keep every appointment.** If NJDOL schedules a call, be free for two hours after the set time. The caller ID may say private or unknown.
+
+## What if my claim is denied?
+
+**You have 21 calendar days from the date the decision was mailed to appeal.** If the last day falls on a weekend or legal holiday, the next business day counts. You can appeal online, or by mail to Appeal Tribunal, PO Box 907, Trenton, NJ 08625-0907.
+
+**If a letter says benefits you already receive will be cut or stopped, act within seven days.** State law says that if you appeal within that time, your payments continue until the appeal is decided. If you lose, you may have to pay that money back.
+
+Then:
+
+1. **Keep certifying every week.** If you win, you're only paid for weeks you claimed.
+2. **Register for your hearing** by 3 p.m. the business day before. Hearings may be by phone or in person.
+3. **If you lose, you can appeal again** to the Board of Review within 20 days of the date the decision was mailed.
+
+You can represent yourself. Our guides cover [how to appeal a denial](/how-to-appeal-unemployment-denial) and [when a lawyer is worth it](/articles/do-you-need-a-lawyer-for-unemployment-appeal-cost-free-help-2027). If your claim was denied and you want help, you can also find an employment attorney through BenefitsPath.
+
+Not sure where you stand? Our [free eligibility check](/) takes a few minutes.
+
+## FAQ
+
+### How much is unemployment in New Jersey in 2027?
+
+It's 60% of your average weekly wage in your base year, up to $937 a week for claims starting on or after January 1, 2027.
+
+### How long do I have to appeal in New Jersey?
+
+Workers have 21 calendar days from the date the decision was mailed. Employers have a shorter deadline.
+
+### Can I file before my last day of work?
+
+No. NJDOL says claims filed while you're still employed full time aren't valid. File once your job ends or your hours are cut.
+
+### What if I forgot to file right away?
+
+File now, then call NJDOL and ask for your claim to be backdated. They'll set up an interview to decide whether it can be.
+
+### I got a job and lost it again. Do I start over?
+
+Usually not. If you filed within the past year and received payments, reopen that claim. Our guide to [reopening a claim](/articles/how-to-reopen-or-reactivate-unemployment-claim-2026-guide) has more.
+
+## Sources
+
+- NJDOL, New Benefit Rates for 2027 (December 21, 2026): https://www.nj.gov/labor/lwdhome/press/2026/20261221_benefit_rates.shtml
+- NJDOL, Notice of Proposal 58 N.J.R. 1978(a), 2027 Maximum Weekly Benefit Rates (2026): https://www.nj.gov/labor/assets/PDFs/Legal%20Notices/Notices%20of%20Proposal/58%20N.J.R.%201978_a_.pdf
+- NJDOL, Unemployment Insurance platform restored (December 18, 2026): https://www.nj.gov/labor/lwdhome/press/2026/20261218_uirestored.shtml
+- NJDOL, Your Rights and Responsibilities, PR-94 (July 2026): https://www.nj.gov/labor/myunemployment/assets/pdfs/PR-94.pdf
+- NJDOL, Who is eligible for benefits: https://www.nj.gov/labor/myunemployment/before/about/who/index.shtml
+- NJDOL, Alternate base years: https://www.nj.gov/labor/myunemployment/before/about/who/alternatebaseyears.shtml
+- NJDOL, What if you quit or were fired: https://www.nj.gov/labor/myunemployment/before/about/who/quitfired.shtml
+- NJDOL, Reasons for ineligibility: https://www.nj.gov/labor/myunemployment/before/about/who/ineligible.shtml
+- NJDOL, Information you'll need to apply: https://www.nj.gov/labor/myunemployment/before/about/howtoapply/infoneeded.shtml
+- NJDOL, Create an online account: https://www.nj.gov/labor/myunemployment/before/createaccount
+- NJDOL, Verifying your identity: https://www.nj.gov/labor/myunemployment/before/about/identity/
+- NJDOL, Contact us: https://www.nj.gov/labor/myunemployment/help/contact-us/index.shtml
+- NJDOL, How to apply by phone: https://www.nj.gov/labor/myunemployment/before/about/howtoapply/applybyphone.shtml
+- NJDOL, How to certify for benefits online: https://www.nj.gov/labor/myunemployment/before/about/howtoapply/howtocertify.shtml
+- NJDOL, How we calculate benefits: https://www.nj.gov/labor/myunemployment/before/about/calculator/index.shtml
+- NJDOL, How you'll get your money: https://www.nj.gov/labor/myunemployment/before/about/payment/index.shtml
+- NJDOL, Dependency benefits: https://www.nj.gov/labor/myunemployment/before/about/howtoapply/dependencybenefits.shtml
+- NJDOL, Federal income taxes on benefits: https://www.nj.gov/labor/myunemployment/before/about/howtoapply/taxes.shtml
+- NJDOL, Appointments and e-adjudication: https://www.nj.gov/labor/myunemployment/before/about/howtoapply/appointments_ol.shtml
+- NJDOL, Record of Work Search Activities form (November 2026): https://nj.gov/labor/forms_pdfs/ui/work_search_record.pdf
+- NJDOL, Extended benefits status: https://www.nj.gov/labor/myunemployment/apply/extensions
+- NJDOL, Reopening or reapplying: https://www.nj.gov/labor/myunemployment/labor/myunemployment/apply/reopen.shtml
+- NJDOL, General FAQs: https://www.nj.gov/labor/myunemployment/help/faqs/general.shtml
+- NJDOL, Your right to appeal: https://www.nj.gov/labor/myunemployment/appeals/claimant/
+- NJDOL, Appeals FAQs: https://www.nj.gov/labor/myunemployment/help/faqs/appeals.shtml
+- NJDOL, About the Appeal Tribunal: https://www.nj.gov/labor/myunemployment/appeals/tribunal
+- New Jersey Unemployment Compensation Law, sections 43:21-4, 43:21-5 and 43:21-6: https://www.nj.gov/labor/myunemployment/assets/pdfs/UI_statute.pdf
+- N.J.A.C. 12:17-9.1, Voluntarily leaving work: https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-12-17-9-1
+- N.J.A.C. 12:17-9.3, Leaving for health reasons: https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-12-17-9-3
+`.trim(),
   },
   {
     slug: 'partial-unemployment-benefits-hours-cut-2026-guide',
